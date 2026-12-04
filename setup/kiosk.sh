@@ -35,6 +35,8 @@ grep -q hub10-kiosk "$HOME/.config/labwc/autostart" || echo "$HOME/bin/hub10-kio
 if [ -f "$HOME/.config/wayfire.ini" ] && ! grep -q hub10-kiosk "$HOME/.config/wayfire.ini"; then
   printf '\n[autostart]\nhub10 = %s/bin/hub10-kiosk.sh\n' "$HOME" >> "$HOME/.config/wayfire.ini"
 fi
+# Bild 1080p, Mauszeiger unsichtbar
+curl -sfL https://hub10ch.github.io/hub10-tv/setup/display.sh | bash || true
 # Desktop-Autologin, kein Bildschirmschoner
 sudo raspi-config nonint do_boot_behaviour B4 || true
 sudo raspi-config nonint do_blanking 1 || true
