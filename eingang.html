@@ -1,0 +1,102 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="google" content="notranslate"><title>HUB10 Eingang</title>
+<style>
+@font-face{font-family:Anton;src:url(assets/Anton_400.woff2)}
+@font-face{font-family:Barlow;font-weight:500;src:url(assets/Barlow_500.woff2)}
+@font-face{font-family:Barlow;font-weight:700;src:url(assets/Barlow_700.woff2)}
+@font-face{font-family:BC;font-weight:800;src:url(assets/BarlowCondensed_800.woff2)}
+:root{--y:#E4FF1A}
+html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-family:Barlow,sans-serif}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:#0a0a0a}
+#media{position:absolute;left:0;top:0;width:1440px;height:810px;background:#000;overflow:hidden}
+.s{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .8s}.s.on{opacity:1}
+#today{position:absolute;left:0;top:810px;width:1440px;height:270px;box-sizing:border-box;padding:34px 56px;border-top:6px solid var(--y)}
+#today h2{margin:0 0 18px;font:800 28px BC,sans-serif;letter-spacing:.18em;color:var(--y)}
+#chips{display:flex;gap:16px;flex-wrap:nowrap}
+.chip{flex:1 1 0;min-width:0;border:2px solid #333;padding:16px 18px 14px;position:relative}
+.chip .t{font:400 54px/1 Anton,sans-serif}
+.chip .p{font:700 20px Barlow;text-transform:uppercase;letter-spacing:.12em;color:#aaa;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip.past{opacity:.28}
+.chip.next{border-color:var(--y);background:var(--y);color:#000}.chip.next .p{color:#000}
+.chip.now{border-color:var(--y)}.chip.now .t{color:var(--y)}
+.chip .tag{position:absolute;top:-14px;left:14px;background:#000;color:var(--y);font:800 16px BC;letter-spacing:.16em;padding:0 8px}
+.chip.next .tag{background:var(--y);color:#000;border:2px solid #000}
+#none{font:500 30px Barlow;color:#888}
+#side{position:absolute;left:1440px;top:0;width:480px;height:1080px;box-sizing:border-box;padding:56px 48px;background:#000;border-left:6px solid var(--y);display:flex;flex-direction:column}
+#logo{width:230px}
+#wk{margin-top:44px;font:800 30px BC;letter-spacing:.2em;color:var(--y)}
+#wk2{font:400 74px/0.95 Anton,sans-serif;margin-top:6px}
+#clock{margin-top:44px;font:400 120px/1 Anton,sans-serif;letter-spacing:.01em}
+#date{font:700 26px Barlow;text-transform:uppercase;letter-spacing:.14em;color:#aaa;margin-top:10px}
+#hint{margin-top:auto;position:relative;height:300px}
+.h{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+.h.on{opacity:1;transform:none}
+.h .k{font:800 22px BC;letter-spacing:.2em;color:var(--y)}
+.h .ti{font:400 56px/1.02 Anton,sans-serif;margin-top:12px}
+.h .tx{font:500 28px/1.3 Barlow;color:#ccc;margin-top:16px}
+#dots{display:flex;gap:8px;margin-top:22px}#dots i{width:26px;height:5px;background:#333}#dots i.on{background:var(--y)}
+</style></head><body>
+<div id="stage">
+ <div id="media"></div>
+ <div id="today"><h2 id="th">HEUTE IM HUB10</h2><div id="chips"></div></div>
+ <div id="side">
+  <img id="logo" src="assets/logo.svg" alt="HUB10">
+  <div id="wk">HERZLICH</div><div id="wk2">WILLKOMMEN</div>
+  <div id="clock">--:--</div><div id="date"></div>
+  <div id="hint"></div><div id="dots"></div>
+ </div>
+</div>
+<script>
+const DAYS=['so','mo','di','mi','do','fr','sa'];
+const TZ='Europe/Zurich';
+function zNow(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:TZ,weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+ return {day:DAYS[['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday)], min:(+p.hour%24)*60+(+p.minute), hm:p.hour%24+':'+p.minute};}
+function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);const st=document.getElementById('stage');st.style.transform=`scale(${s})`;st.style.left=(innerWidth-1920*s)/2+'px';st.style.top=(innerHeight-1080*s)/2+'px';}
+addEventListener('resize',fit);fit();
+let lounge=null, info=null;
+async function getJSON(u,key){try{const r=await fetch(u+'?t='+Date.now(),{cache:'no-store'});const j=await r.json();try{localStorage.setItem(key,JSON.stringify(j))}catch(e){}return j;}catch(e){try{return JSON.parse(localStorage.getItem(key))}catch(_){return null}}}
+async function load(){
+ const l=await getJSON('lounge.json','hub10L'), e=await getJSON('eingang.json','hub10E');
+ if((lounge&&l&&l.version!==lounge.version)||(info&&e&&e.version!==info.version)){location.reload();return;}
+ lounge=l||lounge; info=e||info; renderToday();
+}
+// Uhr + Datum
+function tick(){const d=new Date();
+ document.getElementById('clock').textContent=new Intl.DateTimeFormat('de-CH',{timeZone:TZ,hour:'2-digit',minute:'2-digit'}).format(d);
+ document.getElementById('date').textContent=new Intl.DateTimeFormat('de-CH',{timeZone:TZ,weekday:'long',day:'numeric',month:'long'}).format(d);}
+setInterval(()=>{tick();renderToday();},15000);tick();
+// Klassen heute
+function renderToday(){ if(!info) return; const n=zNow(); const L=(info.klassen[n.day]||[]);
+ const c=document.getElementById('chips'); c.innerHTML='';
+ if(!L.length){c.innerHTML='<div id="none">Heute keine Klassen – Open Gym nach Absprache.</div>';return;}
+ const mins=L.map(([t])=>{const[h,m]=t.split(':');return +h*60+ +m;});
+ const dur=p=>p==='HYROX'&&n.day==='sa'?90:60;
+ let nextIdx=mins.findIndex(m=>m>n.min);
+ L.forEach(([t,p],i)=>{const el=document.createElement('div');el.className='chip';
+  const running=n.min>=mins[i]&&n.min<mins[i]+dur(p);
+  if(running){el.classList.add('now');el.innerHTML='<span class="tag">LÄUFT</span>';}
+  else if(i===nextIdx||(nextIdx>=0&&mins[i]===mins[nextIdx])){el.classList.add('next');el.innerHTML='<span class="tag">ALS NÄCHSTES</span>';}
+  else if(mins[i]+dur(p)<=n.min) el.classList.add('past');
+  el.innerHTML+=`<div class="t">${t}</div><div class="p">${p}</div>`; c.appendChild(el);});
+}
+// Hinweise rechts
+let hi=0;
+function hint(){ if(!info||!info.hinweise.length) return; const H=info.hinweise; const box=document.getElementById('hint');
+ const it=H[hi%H.length]; const el=document.createElement('div'); el.className='h';
+ el.innerHTML=`<div class="k">HINWEIS</div><div class="ti">${it.titel}</div><div class="tx">${it.text}</div>`;
+ box.appendChild(el); requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('on')));
+ [...box.children].slice(0,-1).forEach(o=>{o.classList.remove('on');setTimeout(()=>o.remove(),800)});
+ document.getElementById('dots').innerHTML=H.map((_,i)=>`<i class="${i===hi%H.length?'on':''}"></i>`).join('');
+ hi++;}
+setInterval(hint,9000);
+// Medien links (wie Lounge)
+let idx=0,cur=null,timer=null;
+function show(){clearTimeout(timer);const L=(lounge&&lounge.days&&lounge.days[zNow().day])||[];
+ if(!L.length){timer=setTimeout(show,10000);return;} if(idx>=L.length)idx=0; const it=L[idx++]; let el; const next=()=>show();
+ if(it.type==='video'){el=document.createElement('video');el.muted=true;el.playsInline=true;el.autoplay=true;el.src=it.src;el.onended=next;el.onerror=()=>{timer=setTimeout(next,500)};timer=setTimeout(next,((it.dur||30)+5)*1000);}
+ else{el=document.createElement('img');el.src=it.src;el.onerror=()=>{clearTimeout(timer);timer=setTimeout(next,500)};timer=setTimeout(next,(it.dur||15)*1000);}
+ el.className='s';document.getElementById('media').appendChild(el);
+ const reveal=()=>{el.classList.add('on');const o=cur;cur=el;if(o){o.classList.remove('on');setTimeout(()=>o.remove(),900)}};
+ if(it.type==='video')el.addEventListener('playing',reveal,{once:true});else el.onload=reveal;}
+(async()=>{await load();show();hint();setInterval(load,120000);})();
+setInterval(()=>{if(zNow().hm==='4:00')location.reload();},60000);
+</script></body></html>

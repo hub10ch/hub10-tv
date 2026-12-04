@@ -15,6 +15,7 @@ cat > "$HOME/bin/hub10-kiosk.sh" <<EOK
 #!/bin/bash
 sleep 8
 pkill -f wf-panel-pi; pkill -f pcmanfm
+for o in HDMI-A-1 HDMI-A-2; do wlr-randr --output \$o --custom-mode 1920x1080@60Hz 2>/dev/null; done
 while true; do
   SCREEN=\$(cat "$HOME/.hub10-screen" 2>/dev/null || echo $SCREEN)
   rm -rf "$HOME/.config/chromium/Singleton"* 2>/dev/null

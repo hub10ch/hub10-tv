@@ -1,0 +1,20 @@
+{
+ "version": "2026-12-04-1",
+ "hinweise": [
+  {"titel": "Strassenschuhe aus", "text": "Bitte nur saubere Indoor-Schuhe in der Halle."},
+  {"titel": "Taschen in die Garderobe", "text": "Jacken und Taschen bleiben draussen – die Halle bleibt frei."},
+  {"titel": "Neu hier?", "text": "Melde dich beim Coach. Wir zeigen dir alles."},
+  {"titel": "Aufräumen", "text": "Material nach dem Training zurück an seinen Platz."},
+  {"titel": "Handtuch dabei?", "text": "Bitte Handtuch auf Bänke und Matten legen."},
+  {"titel": "Folge uns", "text": "Instagram @hub10.ch"}
+ ],
+ "klassen": {
+  "mo": [["06:00","CrossFit"],["12:00","CrossFit"],["17:00","CrossFit"],["18:15","CrossFit"],["18:15","HYROX"],["19:30","CrossFit"]],
+  "di": [["17:00","Endurance"],["18:15","CrossFit"],["18:15","Endurance"]],
+  "mi": [["06:00","CrossFit"],["09:30","CrossFit"],["12:00","CrossFit"],["17:00","CrossFit"],["18:15","CrossFit"],["18:15","HYROX"],["19:30","CrossFit"]],
+  "do": [["17:00","Endurance"]],
+  "fr": [["06:00","CrossFit"],["09:30","CrossFit"],["12:00","CrossFit"],["17:00","CrossFit"],["18:15","CrossFit"]],
+  "sa": [["08:30","HYROX"]],
+  "so": [["08:30","CrossFit"],["09:45","CrossFit"],["11:00","CrossFit"]]
+ }
+}
