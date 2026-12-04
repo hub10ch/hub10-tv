@@ -4,6 +4,9 @@
 set -e
 SCREEN="${1:-bar}"
 URL="https://hub10ch.github.io/hub10-tv/${SCREEN}.html"
+if ! command -v chromium >/dev/null && ! command -v chromium-browser >/dev/null; then
+  echo "Installiere Chromium ..."; sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq chromium
+fi
 BIN="$(command -v chromium || command -v chromium-browser)"
 [ -z "$BIN" ] && { echo "Chromium fehlt"; exit 1; }
 echo "$SCREEN" > "$HOME/.hub10-screen"
