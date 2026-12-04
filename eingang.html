@@ -27,10 +27,10 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 #wk2{font:400 74px/0.95 Anton,sans-serif;margin-top:6px}
 #clock{margin-top:44px;font:400 120px/1 Anton,sans-serif;letter-spacing:.01em}
 #date{font:700 26px Barlow;text-transform:uppercase;letter-spacing:.14em;color:#aaa;margin-top:10px}
-#wx{margin-top:34px;display:flex;align-items:baseline;gap:18px}
+#wx{margin-top:26px;white-space:nowrap;display:flex;align-items:baseline;gap:18px}
 #wx .tp{font:400 64px/1 Anton,sans-serif;color:var(--y)}
 #wx .ds{font:700 24px Barlow;letter-spacing:.12em;text-transform:uppercase;color:#aaa}
-#hint{margin-top:auto;position:relative;height:400px}
+#hint{margin-top:auto;position:relative;height:370px}
 .h.q .ti{font:500 38px/1.25 Barlow;font-style:italic;color:#fff}
 .h.q .ti{border-left:6px solid var(--y);padding-left:22px;font-size:34px}
 .h .au{margin:18px 0 0 28px;font:400 40px/1 Anton,sans-serif}.h .au span{display:block;font:800 20px BC;letter-spacing:.2em;color:var(--y);text-transform:uppercase;margin-top:8px}
@@ -98,7 +98,7 @@ function hint(){ if(!info||!info.hinweise.length) return; const sp=spruch();
 setInterval(hint,9000);
 const WMO={0:'sonnig',1:'meist sonnig',2:'teils bewölkt',3:'bewölkt',45:'Nebel',48:'Nebel',51:'Niesel',53:'Niesel',55:'Niesel',61:'Regen',63:'Regen',65:'starker Regen',66:'Eisregen',67:'Eisregen',71:'Schnee',73:'Schnee',75:'starker Schnee',77:'Schnee',80:'Schauer',81:'Schauer',82:'starke Schauer',85:'Schneeschauer',86:'Schneeschauer',95:'Gewitter',96:'Gewitter',99:'Gewitter'};
 async function wx(){try{const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=47.567&longitude=9.107&current=temperature_2m,weather_code&timezone=Europe%2FZurich');const j=await r.json();
- document.getElementById('wx').innerHTML=`<span class="tp">${Math.round(j.current.temperature_2m)}°</span><span class="ds">${WMO[j.current.weather_code]||''} · Weinfelden</span>`;}catch(e){}}
+ document.getElementById('wx').innerHTML=`<span class="tp">${Math.round(j.current.temperature_2m)}°</span><span class="ds">${WMO[j.current.weather_code]||''}</span>`;}catch(e){}}
 wx();setInterval(wx,900000);
 // Medien links (wie Lounge)
 let idx=0,cur=null,timer=null;
