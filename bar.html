@@ -1,0 +1,6 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><title>HUB10 Bar</title>
+<style>html,body{margin:0;height:100%;background:#000;color:#E4FF1A;font:700 64px system-ui,sans-serif;display:grid;place-items:center;cursor:none}small{display:block;color:#fff;font-size:28px;font-weight:400;margin-top:20px}</style>
+<body><div>HUB10 BAR<small id="t"></small></div>
+<script>
+setInterval(()=>{document.getElementById('t').textContent=new Date().toLocaleTimeString('de-CH',{timeZone:'Europe/Zurich'})},1000);
+</script></body></html>
