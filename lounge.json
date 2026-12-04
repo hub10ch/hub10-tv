@@ -1,5 +1,5 @@
 {
- "version": "2026-12-04-1",
+ "version": "2026-12-04-2",
  "days": {
   "mo": [
    {
@@ -107,7 +107,7 @@
   ],
   "fr": [
    {
-    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/bf71a4065eaa4872b7fabf4af5d122ba/1/original.png",
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/815b13adb4fa45089c5335bf79ffd577/1/original.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild fr"
