@@ -1,0 +1,187 @@
+{
+ "version": "2026-12-04-1",
+ "days": {
+  "mo": [
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/b60a3b2f8f394eaca2a2cdec0ac57028/1/original.png",
+    "type": "image",
+    "dur": 30,
+    "name": "Tagesbild mo"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
+    "type": "video",
+    "dur": 29,
+    "name": "HUB10 Intro"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/f93a517421d84d96ae63fc4a61baea21/1/original.png",
+    "type": "image",
+    "dur": 15,
+    "name": "Physiosprechstunde 7. Dezember"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4",
+    "type": "video",
+    "dur": 11,
+    "name": "AD Promotion Ad"
+   }
+  ],
+  "di": [
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/951ddf09de32490e87fadd36d5f0d5bf/1/original.png",
+    "type": "image",
+    "dur": 30,
+    "name": "Tagesbild di"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
+    "type": "video",
+    "dur": 29,
+    "name": "HUB10 Intro"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/f93a517421d84d96ae63fc4a61baea21/1/original.png",
+    "type": "image",
+    "dur": 15,
+    "name": "Physiosprechstunde 7. Dezember"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4",
+    "type": "video",
+    "dur": 11,
+    "name": "AD Promotion Ad"
+   }
+  ],
+  "mi": [
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/8bc98e5b28f24704a4e889e0a6aa1fa4/1/original.png",
+    "type": "image",
+    "dur": 30,
+    "name": "Tagesbild mi"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
+    "type": "video",
+    "dur": 29,
+    "name": "HUB10 Intro"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/f93a517421d84d96ae63fc4a61baea21/1/original.png",
+    "type": "image",
+    "dur": 15,
+    "name": "Physiosprechstunde 7. Dezember"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4",
+    "type": "video",
+    "dur": 11,
+    "name": "AD Promotion Ad"
+   }
+  ],
+  "do": [
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/3db142fe93cc4e5e8ec1faed2b104227/1/original.png",
+    "type": "image",
+    "dur": 30,
+    "name": "Tagesbild do"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
+    "type": "video",
+    "dur": 29,
+    "name": "HUB10 Intro"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/f93a517421d84d96ae63fc4a61baea21/1/original.png",
+    "type": "image",
+    "dur": 15,
+    "name": "Physiosprechstunde 7. Dezember"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4",
+    "type": "video",
+    "dur": 11,
+    "name": "AD Promotion Ad"
+   }
+  ],
+  "fr": [
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/bf71a4065eaa4872b7fabf4af5d122ba/1/original.png",
+    "type": "image",
+    "dur": 30,
+    "name": "Tagesbild fr"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
+    "type": "video",
+    "dur": 29,
+    "name": "HUB10 Intro"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/f93a517421d84d96ae63fc4a61baea21/1/original.png",
+    "type": "image",
+    "dur": 15,
+    "name": "Physiosprechstunde 7. Dezember"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4",
+    "type": "video",
+    "dur": 11,
+    "name": "AD Promotion Ad"
+   }
+  ],
+  "sa": [
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a4e85dc398834a95a9c65d4adb6305f4/1/original.png",
+    "type": "image",
+    "dur": 30,
+    "name": "Tagesbild sa"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
+    "type": "video",
+    "dur": 29,
+    "name": "HUB10 Intro"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/f93a517421d84d96ae63fc4a61baea21/1/original.png",
+    "type": "image",
+    "dur": 15,
+    "name": "Physiosprechstunde 7. Dezember"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4",
+    "type": "video",
+    "dur": 11,
+    "name": "AD Promotion Ad"
+   }
+  ],
+  "so": [
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/4e47ba2416a8447b861f3f1cc634c073/1/original.png",
+    "type": "image",
+    "dur": 30,
+    "name": "Tagesbild so"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
+    "type": "video",
+    "dur": 29,
+    "name": "HUB10 Intro"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/f93a517421d84d96ae63fc4a61baea21/1/original.png",
+    "type": "image",
+    "dur": 15,
+    "name": "Physiosprechstunde 7. Dezember"
+   },
+   {
+    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4",
+    "type": "video",
+    "dur": 11,
+    "name": "AD Promotion Ad"
+   }
+  ]
+ }
+}
