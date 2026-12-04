@@ -1,5 +1,5 @@
 {
- "version": "2026-12-04-4",
+ "version": "2026-12-04-5",
  "hinweise": [
   {
    "titel": "Hallenschuhe, bitte",
@@ -288,7 +288,7 @@
   },
   {
    "titel": "Sauber hinterlassen",
-   "text": "Abfall in den Kübel, PET separat. Danke!"
+   "text": "Abfall in den Kübel, PET und Alu separat. Danke!"
   },
   {
    "titel": "Neu hier?",
