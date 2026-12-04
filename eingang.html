@@ -53,6 +53,7 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 </div>
 <script>
 const DAYS=['so','mo','di','mi','do','fr','sa'];
+const ORT=new URLSearchParams(location.search).get('ort')||'eingang';
 const TZ='Europe/Zurich';
 function zNow(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:TZ,weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));
  return {day:DAYS[['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday)], min:(+p.hour%24)*60+(+p.minute), hm:p.hour%24+':'+p.minute};}
@@ -87,8 +88,8 @@ function renderToday(){ if(!info) return; const n=zNow(); const L=(info.klassen[
 // Hinweise rechts
 let hi=0;
 function spruch(){const S=(info&&info.zitate)||[]; if(!S.length) return null; const d=new Date(); const doy=Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5); return S[doy%S.length];}
-function hint(){ if(!info||!info.hinweise.length) return; const sp=spruch();
- const H=sp?[...info.hinweise.slice(0,2),{q:sp},...info.hinweise.slice(2),{q:sp}]:info.hinweise; const box=document.getElementById('hint');
+function hint(){ const HI=(ORT==='lounge'&&info&&info.hinweise_lounge)||(info&&info.hinweise); if(!HI||!HI.length) return; const sp=spruch();
+ const H=sp?[...HI.slice(0,2),{q:sp},...HI.slice(2),{q:sp}]:HI; const box=document.getElementById('hint');
  const it=H[hi%H.length]; const el=document.createElement('div'); el.className='h'+(it.q?' q':'');
  el.innerHTML=it.q?`<div class="k">ZITAT DES TAGES</div><div class="ti">${it.q.text}</div><div class="au">${it.q.name}<span>${it.q.sport}</span></div>`:`<div class="k">HINWEIS</div><div class="ti">${it.titel}</div><div class="tx">${it.text}</div>`;
  box.appendChild(el); requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('on')));

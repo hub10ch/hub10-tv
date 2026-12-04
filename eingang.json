@@ -1,5 +1,5 @@
 {
- "version": "2026-12-04-3",
+ "version": "2026-12-04-4",
  "hinweise": [
   {
    "titel": "Hallenschuhe, bitte",
@@ -271,6 +271,32 @@
    "text": "Schwebe wie ein Schmetterling, stich wie eine Biene.",
    "name": "Muhammad Ali",
    "sport": "Boxen"
+  }
+ ],
+ "hinweise_lounge": [
+  {
+   "titel": "Alles an seinen Platz",
+   "text": "Bitte alles wieder dorthin zurück, wo du es geholt hast."
+  },
+  {
+   "titel": "Tassen & Gläser",
+   "text": "Nach dem Gebrauch bitte zurück an die Bar."
+  },
+  {
+   "titel": "Material zurück",
+   "text": "Hanteln, Bälle und Boxen gehören nach dem Training wieder an ihren Platz."
+  },
+  {
+   "titel": "Sauber hinterlassen",
+   "text": "Abfall in den Kübel, PET separat. Danke!"
+  },
+  {
+   "titel": "Neu hier?",
+   "text": "Sprich uns an. Wir zeigen dir alles."
+  },
+  {
+   "titel": "Folge uns",
+   "text": "Instagram @hub10.ch"
   }
  ]
 }
