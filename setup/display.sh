@@ -15,4 +15,7 @@ PY
 mkdir -p ~/.config/labwc
 touch ~/.config/labwc/environment
 grep -q XCURSOR_THEME ~/.config/labwc/environment || printf 'XCURSOR_THEME=hub10-blank\nXCURSOR_SIZE=24\n' >> ~/.config/labwc/environment
+# Chromium: keine Uebersetzungs-Leiste, keine Hinweise
+sudo mkdir -p /etc/chromium/policies/managed
+echo '{"TranslateEnabled":false,"PromotionsEnabled":false,"DefaultNotificationsSetting":2,"PasswordManagerEnabled":false,"AutofillAddressEnabled":false}' | sudo tee /etc/chromium/policies/managed/hub10.json >/dev/null
 echo "display ok"
