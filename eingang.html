@@ -30,9 +30,10 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 #wx{margin-top:34px;display:flex;align-items:baseline;gap:18px}
 #wx .tp{font:400 64px/1 Anton,sans-serif;color:var(--y)}
 #wx .ds{font:700 24px Barlow;letter-spacing:.12em;text-transform:uppercase;color:#aaa}
-#hint{margin-top:auto;position:relative;height:330px}
+#hint{margin-top:auto;position:relative;height:400px}
 .h.q .ti{font:500 38px/1.25 Barlow;font-style:italic;color:#fff}
-.h.q .ti{border-left:6px solid var(--y);padding-left:22px}
+.h.q .ti{border-left:6px solid var(--y);padding-left:22px;font-size:34px}
+.h .au{margin:18px 0 0 28px;font:400 40px/1 Anton,sans-serif}.h .au span{display:block;font:800 20px BC;letter-spacing:.2em;color:var(--y);text-transform:uppercase;margin-top:8px}
 .h{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
 .h.on{opacity:1;transform:none}
 .h .k{font:800 22px BC;letter-spacing:.2em;color:var(--y)}
@@ -85,11 +86,11 @@ function renderToday(){ if(!info) return; const n=zNow(); const L=(info.klassen[
 }
 // Hinweise rechts
 let hi=0;
-function spruch(){const S=(info&&info.sprueche)||[]; if(!S.length) return null; const d=new Date(); const doy=Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5); return S[doy%S.length];}
+function spruch(){const S=(info&&info.zitate)||[]; if(!S.length) return null; const d=new Date(); const doy=Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5); return S[doy%S.length];}
 function hint(){ if(!info||!info.hinweise.length) return; const sp=spruch();
  const H=sp?[...info.hinweise.slice(0,2),{q:sp},...info.hinweise.slice(2),{q:sp}]:info.hinweise; const box=document.getElementById('hint');
  const it=H[hi%H.length]; const el=document.createElement('div'); el.className='h'+(it.q?' q':'');
- el.innerHTML=it.q?`<div class="k">SPRUCH DES TAGES</div><div class="ti">${it.q}</div>`:`<div class="k">HINWEIS</div><div class="ti">${it.titel}</div><div class="tx">${it.text}</div>`;
+ el.innerHTML=it.q?`<div class="k">ZITAT DES TAGES</div><div class="ti">${it.q.text}</div><div class="au">${it.q.name}<span>${it.q.sport}</span></div>`:`<div class="k">HINWEIS</div><div class="ti">${it.titel}</div><div class="tx">${it.text}</div>`;
  box.appendChild(el); requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('on')));
  [...box.children].slice(0,-1).forEach(o=>{o.classList.remove('on');setTimeout(()=>o.remove(),800)});
  document.getElementById('dots').innerHTML=H.map((_,i)=>`<i class="${i===hi%H.length?'on':''}"></i>`).join('');
