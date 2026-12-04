@@ -27,7 +27,12 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 #wk2{font:400 74px/0.95 Anton,sans-serif;margin-top:6px}
 #clock{margin-top:44px;font:400 120px/1 Anton,sans-serif;letter-spacing:.01em}
 #date{font:700 26px Barlow;text-transform:uppercase;letter-spacing:.14em;color:#aaa;margin-top:10px}
-#hint{margin-top:auto;position:relative;height:300px}
+#wx{margin-top:34px;display:flex;align-items:baseline;gap:18px}
+#wx .tp{font:400 64px/1 Anton,sans-serif;color:var(--y)}
+#wx .ds{font:700 24px Barlow;letter-spacing:.12em;text-transform:uppercase;color:#aaa}
+#hint{margin-top:auto;position:relative;height:330px}
+.h.q .ti{font:500 38px/1.25 Barlow;font-style:italic;color:#fff}
+.h.q .ti{border-left:6px solid var(--y);padding-left:22px}
 .h{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
 .h.on{opacity:1;transform:none}
 .h .k{font:800 22px BC;letter-spacing:.2em;color:var(--y)}
@@ -41,7 +46,7 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
  <div id="side">
   <img id="logo" src="assets/logo.svg" alt="HUB10">
   <div id="wk">HERZLICH</div><div id="wk2">WILLKOMMEN</div>
-  <div id="clock">--:--</div><div id="date"></div>
+  <div id="clock">--:--</div><div id="date"></div><div id="wx"></div>
   <div id="hint"></div><div id="dots"></div>
  </div>
 </div>
@@ -74,20 +79,26 @@ function renderToday(){ if(!info) return; const n=zNow(); const L=(info.klassen[
  L.forEach(([t,p],i)=>{const el=document.createElement('div');el.className='chip';
   const running=n.min>=mins[i]&&n.min<mins[i]+dur(p);
   if(running){el.classList.add('now');el.innerHTML='<span class="tag">LÄUFT</span>';}
-  else if(i===nextIdx||(nextIdx>=0&&mins[i]===mins[nextIdx])){el.classList.add('next');el.innerHTML='<span class="tag">ALS NÄCHSTES</span>';}
+  else if(i===nextIdx||(nextIdx>=0&&mins[i]===mins[nextIdx])){el.classList.add('next');const d=mins[i]-n.min; el.innerHTML=`<span class="tag">${d<=60?'IN '+d+' MIN':'ALS NÄCHSTES'}</span>`;}
   else if(mins[i]+dur(p)<=n.min) el.classList.add('past');
   el.innerHTML+=`<div class="t">${t}</div><div class="p">${p}</div>`; c.appendChild(el);});
 }
 // Hinweise rechts
 let hi=0;
-function hint(){ if(!info||!info.hinweise.length) return; const H=info.hinweise; const box=document.getElementById('hint');
- const it=H[hi%H.length]; const el=document.createElement('div'); el.className='h';
- el.innerHTML=`<div class="k">HINWEIS</div><div class="ti">${it.titel}</div><div class="tx">${it.text}</div>`;
+function spruch(){const S=(info&&info.sprueche)||[]; if(!S.length) return null; const d=new Date(); const doy=Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5); return S[doy%S.length];}
+function hint(){ if(!info||!info.hinweise.length) return; const sp=spruch();
+ const H=sp?[...info.hinweise.slice(0,2),{q:sp},...info.hinweise.slice(2),{q:sp}]:info.hinweise; const box=document.getElementById('hint');
+ const it=H[hi%H.length]; const el=document.createElement('div'); el.className='h'+(it.q?' q':'');
+ el.innerHTML=it.q?`<div class="k">SPRUCH DES TAGES</div><div class="ti">${it.q}</div>`:`<div class="k">HINWEIS</div><div class="ti">${it.titel}</div><div class="tx">${it.text}</div>`;
  box.appendChild(el); requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('on')));
  [...box.children].slice(0,-1).forEach(o=>{o.classList.remove('on');setTimeout(()=>o.remove(),800)});
  document.getElementById('dots').innerHTML=H.map((_,i)=>`<i class="${i===hi%H.length?'on':''}"></i>`).join('');
  hi++;}
 setInterval(hint,9000);
+const WMO={0:'sonnig',1:'meist sonnig',2:'teils bewölkt',3:'bewölkt',45:'Nebel',48:'Nebel',51:'Niesel',53:'Niesel',55:'Niesel',61:'Regen',63:'Regen',65:'starker Regen',66:'Eisregen',67:'Eisregen',71:'Schnee',73:'Schnee',75:'starker Schnee',77:'Schnee',80:'Schauer',81:'Schauer',82:'starke Schauer',85:'Schneeschauer',86:'Schneeschauer',95:'Gewitter',96:'Gewitter',99:'Gewitter'};
+async function wx(){try{const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=47.567&longitude=9.107&current=temperature_2m,weather_code&timezone=Europe%2FZurich');const j=await r.json();
+ document.getElementById('wx').innerHTML=`<span class="tp">${Math.round(j.current.temperature_2m)}°</span><span class="ds">${WMO[j.current.weather_code]||''} · Weinfelden</span>`;}catch(e){}}
+wx();setInterval(wx,900000);
 // Medien links (wie Lounge)
 let idx=0,cur=null,timer=null;
 function show(){clearTimeout(timer);const L=(lounge&&lounge.days&&lounge.days[zNow().day])||[];

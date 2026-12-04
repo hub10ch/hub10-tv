@@ -1,20 +1,181 @@
 {
- "version": "2026-12-04-1",
+ "version": "2026-12-04-2",
  "hinweise": [
-  {"titel": "Strassenschuhe aus", "text": "Bitte nur saubere Indoor-Schuhe in der Halle."},
-  {"titel": "Taschen in die Garderobe", "text": "Jacken und Taschen bleiben draussen – die Halle bleibt frei."},
-  {"titel": "Neu hier?", "text": "Melde dich beim Coach. Wir zeigen dir alles."},
-  {"titel": "Aufräumen", "text": "Material nach dem Training zurück an seinen Platz."},
-  {"titel": "Handtuch dabei?", "text": "Bitte Handtuch auf Bänke und Matten legen."},
-  {"titel": "Folge uns", "text": "Instagram @hub10.ch"}
+  {
+   "titel": "Hallenschuhe, bitte",
+   "text": "Danke, dass du deine Strassenschuhe beim Eingang lässt."
+  },
+  {
+   "titel": "Taschen in die Garderobe",
+   "text": "So bleibt die Halle frei für alle."
+  },
+  {
+   "titel": "Neu hier?",
+   "text": "Melde dich beim Coach. Wir zeigen dir alles."
+  },
+  {
+   "titel": "Aufräumen",
+   "text": "Material nach dem Training zurück an seinen Platz."
+  },
+  {
+   "titel": "Handtuch dabei?",
+   "text": "Bitte Handtuch auf Bänke und Matten legen."
+  },
+  {
+   "titel": "Folge uns",
+   "text": "Instagram @hub10.ch"
+  }
  ],
  "klassen": {
-  "mo": [["06:00","CrossFit"],["12:00","CrossFit"],["17:00","CrossFit"],["18:15","CrossFit"],["18:15","HYROX"],["19:30","CrossFit"]],
-  "di": [["17:00","Endurance"],["18:15","CrossFit"],["18:15","Endurance"]],
-  "mi": [["06:00","CrossFit"],["09:30","CrossFit"],["12:00","CrossFit"],["17:00","CrossFit"],["18:15","CrossFit"],["18:15","HYROX"],["19:30","CrossFit"]],
-  "do": [["17:00","Endurance"]],
-  "fr": [["06:00","CrossFit"],["09:30","CrossFit"],["12:00","CrossFit"],["17:00","CrossFit"],["18:15","CrossFit"]],
-  "sa": [["08:30","HYROX"]],
-  "so": [["08:30","CrossFit"],["09:45","CrossFit"],["11:00","CrossFit"]]
- }
+  "mo": [
+   [
+    "06:00",
+    "CrossFit"
+   ],
+   [
+    "12:00",
+    "CrossFit"
+   ],
+   [
+    "17:00",
+    "CrossFit"
+   ],
+   [
+    "18:15",
+    "CrossFit"
+   ],
+   [
+    "18:15",
+    "HYROX"
+   ],
+   [
+    "19:30",
+    "CrossFit"
+   ]
+  ],
+  "di": [
+   [
+    "17:00",
+    "Endurance"
+   ],
+   [
+    "18:15",
+    "CrossFit"
+   ],
+   [
+    "18:15",
+    "Endurance"
+   ]
+  ],
+  "mi": [
+   [
+    "06:00",
+    "CrossFit"
+   ],
+   [
+    "09:30",
+    "CrossFit"
+   ],
+   [
+    "12:00",
+    "CrossFit"
+   ],
+   [
+    "17:00",
+    "CrossFit"
+   ],
+   [
+    "18:15",
+    "CrossFit"
+   ],
+   [
+    "18:15",
+    "HYROX"
+   ],
+   [
+    "19:30",
+    "CrossFit"
+   ]
+  ],
+  "do": [
+   [
+    "17:00",
+    "Endurance"
+   ]
+  ],
+  "fr": [
+   [
+    "06:00",
+    "CrossFit"
+   ],
+   [
+    "09:30",
+    "CrossFit"
+   ],
+   [
+    "12:00",
+    "CrossFit"
+   ],
+   [
+    "17:00",
+    "CrossFit"
+   ],
+   [
+    "18:15",
+    "CrossFit"
+   ]
+  ],
+  "sa": [
+   [
+    "08:30",
+    "HYROX"
+   ]
+  ],
+  "so": [
+   [
+    "08:30",
+    "CrossFit"
+   ],
+   [
+    "09:45",
+    "CrossFit"
+   ],
+   [
+    "11:00",
+    "CrossFit"
+   ]
+  ]
+ },
+ "sprueche": [
+  "Der schwerste Rep ist der Weg zur Tür. Den hast du schon geschafft.",
+  "Heute schwitzen, morgen erzählen.",
+  "Burpees sind wie Steuern: niemand mag sie, alle machen sie.",
+  "Dein Sofa vermisst dich. Lass es.",
+  "Scaled ist auch ein Workout. Und zwar ein gutes.",
+  "Kreide ist kein Make-up. Aber fast.",
+  "Langsam ist auch schnell – Hauptsache, du bist da.",
+  "Muskelkater ist nur dein Körper, der Danke sagt.",
+  "Kein Netflix-Abo der Welt macht dich so müde wie ein Chipper.",
+  "Wer lacht, hat noch Luft für eine Runde mehr.",
+  "Das Wetter draussen ist egal. Drinnen sind 20 Grad und gute Laune.",
+  "Plan B: Plan A nochmals, aber mit mehr Kaffee.",
+  "Fortschritt ist leise. Die Musik ist es nicht.",
+  "Nicht die Uhr zählt. Du zählst.",
+  "Das Gewicht wird nicht leichter. Du wirst stärker.",
+  "Rest Day ist ein Gerücht.",
+  "Heute ist ein guter Tag für eine PR. Oder für ein Lächeln. Beides geht.",
+  "Wall Balls fallen immer nach unten. Du gehst trotzdem wieder hoch.",
+  "Komm für das Training, bleib für die Leute.",
+  "Abgelegte Hanteln haben Gefühle. Bring sie nach Hause.",
+  "Atmen nicht vergessen. Ist im Preis inbegriffen.",
+  "Jede Legende hat mal mit dem leeren Stock angefangen.",
+  "Wenn es leicht wäre, hiesse es Yoga. – Sorry, Yogis.",
+  "Starke Menschen räumen ihre Gewichte selber weg.",
+  "Ein Rep mehr als gestern reicht völlig.",
+  "Coach sagt drei Runden. Coach meint drei Runden.",
+  "Du bist nicht müde. Du bist im Aufwärmen.",
+  "Die beste Zeit zu trainieren war gestern. Die zweitbeste ist jetzt.",
+  "Partner-WOD: geteiltes Leid ist halbes Leid. Meistens.",
+  "Gute Laune ist ansteckend. Schweiss zum Glück nicht."
+ ]
 }
