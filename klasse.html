@@ -84,6 +84,12 @@ html,body{margin:0;width:100%;height:100%;background:#0a0a0a;overflow:hidden}
 #pre.cd .pr-sub{display:block;position:absolute;left:0;right:0;top:895px;text-align:center;font:600 34px Barlow;letter-spacing:.12em;text-transform:uppercase;color:#9a9a9a}
 #pre.go .pr-big{color:var(--neon);animation:pulse 1s infinite}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+#pre.thx .tx-big{position:absolute;left:0;right:0;top:230px;text-align:center;font:400 380px/1 Anton,sans-serif;color:var(--neon);letter-spacing:.01em}
+#pre.thx .tx-sub{position:absolute;left:0;right:0;top:640px;text-align:center;font:400 96px/1 Anton,sans-serif;color:#fff}
+#pre.thx .tx-line{position:absolute;left:0;right:0;top:790px;text-align:center;font:600 34px Barlow;letter-spacing:.14em;text-transform:uppercase;color:#9a9a9a}
+#pre.thx .tx-line em{color:var(--neon);font-style:normal;margin:0 16px}
+#pre.thx .tx-next{position:absolute;left:0;right:0;bottom:70px;text-align:center;font:700 32px Barlow;letter-spacing:.12em;text-transform:uppercase;color:#fff}
+#pre.thx .pr-stripe{left:50%;top:50%;width:1300px;height:1300px;margin:-650px 0 0 -650px;border-color:#121212}
 #pre .pr-stripe{position:absolute;right:-200px;top:-200px;width:900px;height:900px;border:60px solid #151515;border-radius:50%}
 #pre.cd .pr-stripe{left:50%;top:50%;width:1300px;height:1300px;margin:-650px 0 0 -650px;border-color:#121212}
 .card .scheme{font-size:30px;padding-bottom:16px}
@@ -107,7 +113,13 @@ function pick(n){
   const today=DATA.map((e,i)=>({e,i})).filter(x=>x.e.dow===n.dow);
   let act=[];
   for(const x of today) for(const s of x.e.starts){const st=toSec(s); if(n.sec>=st && n.sec<st+x.e.total*60) act.push({...x,el:n.sec-st});}
-  if(act.length){act.sort((a,b)=>(a.e.program==='CrossFit'?0:1)-(b.e.program==='CrossFit'?0:1)); return act[0];}
+  if(act.length){act.sort((a,b)=>(a.e.program==='CrossFit'?0:1)-(b.e.program==='CrossFit'?0:1));
+    const a=act[0]; if(a.e.total*60-a.el<=90) return {...a,thanks:true}; return a;}
+  // bis 3 Min nach Klassenende: Danke (ausser der Countdown der naechsten Klasse laeuft schon)
+  let ended=null;
+  for(const x of today) for(const s of x.e.starts){const en=toSec(s)+x.e.total*60; if(n.sec>=en && n.sec<en+180) ended={...x,el:x.e.total*60};}
+  let nextSt=null; for(const x of today) for(const s of x.e.starts){const st=toSec(s); if(st>n.sec && (nextSt===null||st<nextSt)) nextSt=st;}
+  if(ended && !(nextSt!==null && nextSt-n.sec<=600)) return {...ended,thanks:true};
   let soon=[];
   for(const x of today) for(const s of x.e.starts){const st=toSec(s); if(st>n.sec && st-n.sec<=20*60) soon.push({...x,el:0,st,s});}
   if(soon.length){soon.sort((a,b)=>(a.st-b.st)||((a.e.program==='CrossFit'?0:1)-(b.e.program==='CrossFit'?0:1)));
@@ -141,6 +153,7 @@ function tick(){
   const n=(window.__FAKE_NOW__)?window.__FAKE_NOW__():zurichNow();
   const p=pick(n); const st=document.getElementById('stage');
   if(!p){ if(shown!=='idle'){st.innerHTML='<div id="idle"><img src="logo.svg"><img id="qv2" src="quivelda.png"></div>'; shown='idle';} return; }
+  if(p.thanks){ thanksScreen(p,n); return; }
   if(p.pre){ preScreen(p); return; }
   const e=p.e, el=Math.min(p.el, e.total*60-1);
   let pi=0; e.phases.forEach((ph,k)=>{if(el>=ph[1]*60) pi=k;});
@@ -171,6 +184,26 @@ function preScreen(p){
   if(cd){ const m=Math.floor(L/60), s=L%60; big.textContent=m+':'+String(s).padStart(2,'0');
     pre.classList.toggle('go',L<=10); document.getElementById('pbar').style.width=(1920*L/600)+'px'; }
   else { big.innerHTML=Math.ceil(L/60)+'<small>MIN</small>'; document.getElementById('pbar').style.width=(1920*(L-600)/300)+'px'; }
+}
+function nextClassText(n){
+  const today=DATA.filter(e=>e.dow===n.dow); let best=null;
+  for(const e of today) for(const s of e.starts){const st=toSec(s); if(st>n.sec && (!best||st<best.st)) best={st,s,p:e.program};}
+  if(best) return 'Nächste Klasse heute: '+best.p+' '+best.s;
+  for(let k=1;k<=7;k++){const d=(n.dow+k)%7; const L=DATA.filter(e=>e.dow===d); let b=null;
+    for(const e of L) for(const s of e.starts){const st=toSec(s); if(!b||st<b.st) b={st,s,p:e.program,wd:e.weekday};}
+    if(b) return (k===1?'Morgen':b.wd)+': '+b.p+' '+b.s;}
+  return '';
+}
+function thanksScreen(p,n){
+  const st=document.getElementById('stage'); const key='thx:'+p.i;
+  if(shown===key) return;
+  st.innerHTML=`<div id="pre" class="thx"><div class="pr-stripe"></div><img class="pr-lg" src="logo.svg"><img id="qv" src="quivelda.png">
+    <div class="pr-dt"><b>${esc(p.e.weekday)}</b>${esc(p.e.date)} · ${esc(p.e.program)}</div>
+    <div class="tx-big">DANKE!</div>
+    <div class="tx-sub">Schön, dass du da warst.</div>
+    <div class="tx-line">Gewichte zurück <em>/</em> Wasser trinken <em>/</em> gut erholen</div>
+    <div class="tx-next">${esc(nextClassText(n))}</div></div>`;
+  shown=key;
 }
 window.addEventListener('resize',scale);
 document.fonts.ready.then(()=>{scale(); tick(); setInterval(tick,1000);});
