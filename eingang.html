@@ -105,7 +105,7 @@ wx();setInterval(wx,900000);
 let idx=0,cur=null,timer=null;
 function show(){clearTimeout(timer);const L=(lounge&&lounge.days&&lounge.days[zNow().day])||[];
  if(!L.length){timer=setTimeout(show,10000);return;} if(idx>=L.length)idx=0; const it=L[idx++]; let el; const next=()=>show();
- if(it.type==='video'){el=document.createElement('video');el.muted=true;el.playsInline=true;el.autoplay=true;el.src=it.src;el.onended=next;el.onerror=()=>{timer=setTimeout(next,500)};timer=setTimeout(next,((it.dur||30)+5)*1000);}
+ if(it.type==='video'){el=document.createElement('video');el.muted=true;el.playsInline=true;el.autoplay=true;el.src=(ORT!=='lounge'&&it.hq)?it.hq:it.src;el.onended=next;el.onerror=()=>{timer=setTimeout(next,500)};timer=setTimeout(next,((it.dur||30)+5)*1000);}
  else{el=document.createElement('img');el.src=it.src;el.onerror=()=>{clearTimeout(timer);timer=setTimeout(next,500)};timer=setTimeout(next,(it.dur||15)*1000);}
  el.className='s';document.getElementById('media').appendChild(el);
  const reveal=()=>{el.classList.add('on');const o=cur;cur=el;if(o){o.classList.remove('on');setTimeout(()=>o.remove(),900)}};

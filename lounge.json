@@ -1,5 +1,5 @@
 {
- "version": "2026-12-05-1",
+ "version": "2026-12-05-2",
  "days": {
   "mo": [
    {
@@ -12,7 +12,8 @@
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
-    "name": "HUB10 Intro"
+    "name": "HUB10 Intro",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
     "src": "media/physio_2026-12-07.jpg",
@@ -24,7 +25,8 @@
     "src": "media/ad.mp4",
     "type": "video",
     "dur": 11,
-    "name": "AD Promotion Ad"
+    "name": "AD Promotion Ad",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4"
    }
   ],
   "di": [
@@ -38,7 +40,8 @@
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
-    "name": "HUB10 Intro"
+    "name": "HUB10 Intro",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
     "src": "media/physio_2026-12-07.jpg",
@@ -50,7 +53,8 @@
     "src": "media/ad.mp4",
     "type": "video",
     "dur": 11,
-    "name": "AD Promotion Ad"
+    "name": "AD Promotion Ad",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4"
    }
   ],
   "mi": [
@@ -64,7 +68,8 @@
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
-    "name": "HUB10 Intro"
+    "name": "HUB10 Intro",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
     "src": "media/physio_2026-12-07.jpg",
@@ -76,7 +81,8 @@
     "src": "media/ad.mp4",
     "type": "video",
     "dur": 11,
-    "name": "AD Promotion Ad"
+    "name": "AD Promotion Ad",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4"
    }
   ],
   "do": [
@@ -90,7 +96,8 @@
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
-    "name": "HUB10 Intro"
+    "name": "HUB10 Intro",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
     "src": "media/physio_2026-12-07.jpg",
@@ -102,7 +109,8 @@
     "src": "media/ad.mp4",
     "type": "video",
     "dur": 11,
-    "name": "AD Promotion Ad"
+    "name": "AD Promotion Ad",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4"
    }
   ],
   "fr": [
@@ -116,7 +124,8 @@
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
-    "name": "HUB10 Intro"
+    "name": "HUB10 Intro",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
     "src": "media/physio_2026-12-07.jpg",
@@ -128,7 +137,8 @@
     "src": "media/ad.mp4",
     "type": "video",
     "dur": 11,
-    "name": "AD Promotion Ad"
+    "name": "AD Promotion Ad",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4"
    }
   ],
   "sa": [
@@ -142,7 +152,8 @@
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
-    "name": "HUB10 Intro"
+    "name": "HUB10 Intro",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
     "src": "media/physio_2026-12-07.jpg",
@@ -154,7 +165,8 @@
     "src": "media/ad.mp4",
     "type": "video",
     "dur": 11,
-    "name": "AD Promotion Ad"
+    "name": "AD Promotion Ad",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4"
    }
   ],
   "so": [
@@ -168,7 +180,8 @@
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
-    "name": "HUB10 Intro"
+    "name": "HUB10 Intro",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
     "src": "media/physio_2026-12-07.jpg",
@@ -180,7 +193,8 @@
     "src": "media/ad.mp4",
     "type": "video",
     "dur": 11,
-    "name": "AD Promotion Ad"
+    "name": "AD Promotion Ad",
+    "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a22cfb90080d496092773947b85fa770/1/1080p.mp4"
    }
   ]
  }
