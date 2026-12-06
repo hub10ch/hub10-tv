@@ -1,12 +1,12 @@
 {
- "version": "2026-12-05-2",
+ "version": "2026-12-06-1",
  "days": {
   "mo": [
    {
-    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/b60a3b2f8f394eaca2a2cdec0ac57028/1/original.png",
+    "src": "media/2026-12-07_Mo_Lounge.png",
     "type": "image",
     "dur": 30,
-    "name": "Tagesbild mo"
+    "name": "Tagesbild"
    },
    {
     "src": "media/intro.mp4",
@@ -31,10 +31,10 @@
   ],
   "di": [
    {
-    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/951ddf09de32490e87fadd36d5f0d5bf/1/original.png",
+    "src": "media/2026-12-08_Di_Lounge.png",
     "type": "image",
     "dur": 30,
-    "name": "Tagesbild di"
+    "name": "Tagesbild"
    },
    {
     "src": "media/intro.mp4",
@@ -59,10 +59,10 @@
   ],
   "mi": [
    {
-    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/8bc98e5b28f24704a4e889e0a6aa1fa4/1/original.png",
+    "src": "media/2026-12-09_Mi_Lounge.png",
     "type": "image",
     "dur": 30,
-    "name": "Tagesbild mi"
+    "name": "Tagesbild"
    },
    {
     "src": "media/intro.mp4",
@@ -87,10 +87,10 @@
   ],
   "do": [
    {
-    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/3db142fe93cc4e5e8ec1faed2b104227/1/original.png",
+    "src": "media/2026-12-10_Do_Lounge.png",
     "type": "image",
     "dur": 30,
-    "name": "Tagesbild do"
+    "name": "Tagesbild"
    },
    {
     "src": "media/intro.mp4",
@@ -115,10 +115,10 @@
   ],
   "fr": [
    {
-    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/815b13adb4fa45089c5335bf79ffd577/1/original.png",
+    "src": "media/2026-12-11_Fr_Lounge.png",
     "type": "image",
     "dur": 30,
-    "name": "Tagesbild fr"
+    "name": "Tagesbild"
    },
    {
     "src": "media/intro.mp4",
@@ -143,10 +143,10 @@
   ],
   "sa": [
    {
-    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/a4e85dc398834a95a9c65d4adb6305f4/1/original.png",
+    "src": "media/2026-12-12_Sa_Lounge.png",
     "type": "image",
     "dur": 30,
-    "name": "Tagesbild sa"
+    "name": "Tagesbild"
    },
    {
     "src": "media/intro.mp4",
@@ -171,10 +171,10 @@
   ],
   "so": [
    {
-    "src": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/4e47ba2416a8447b861f3f1cc634c073/1/original.png",
+    "src": "media/2026-12-13_So_Lounge.png",
     "type": "image",
     "dur": 30,
-    "name": "Tagesbild so"
+    "name": "Tagesbild"
    },
    {
     "src": "media/intro.mp4",
