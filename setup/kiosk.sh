@@ -42,8 +42,8 @@ curl -sfL https://hub10ch.github.io/hub10-tv/setup/display.sh | bash || true
 sudo raspi-config nonint do_boot_behaviour B4 || true
 sudo raspi-config nonint do_blanking 1 || true
 # Mauszeiger verstecken (Theme ohne sichtbaren Cursor ist nicht noetig: Zeiger an den Rand)
-# Taeglicher Neustart 04:30
-( sudo crontab -l 2>/dev/null | grep -v hub10-reboot ; echo "30 4 * * * /sbin/reboot # hub10-reboot" ) | sudo crontab -
+# Watchdog, Log, Neustart 04:30, Bild-Waechter
+curl -sfL https://hub10ch.github.io/hub10-tv/setup/watchdog.sh | bash || true
 echo "HUB10 Kiosk eingerichtet: $SCREEN -> $URL"
 echo "Neustart in 5 Sekunden ..."
 sleep 5
