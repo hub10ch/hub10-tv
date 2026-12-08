@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06-1",
+ "version": "2026-12-08-1",
  "days": {
   "mo": [
    {
@@ -16,10 +16,10 @@
     "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
-    "src": "media/physio_2026-12-07.jpg",
+    "src": "media/physio_2027-01-04.jpg",
     "type": "image",
     "dur": 15,
-    "name": "Physiosprechstunde 7. Dezember"
+    "name": "Physiosprechstunde 4. Januar"
    },
    {
     "src": "media/ad.mp4",
@@ -44,10 +44,10 @@
     "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
-    "src": "media/physio_2026-12-07.jpg",
+    "src": "media/physio_2027-01-04.jpg",
     "type": "image",
     "dur": 15,
-    "name": "Physiosprechstunde 7. Dezember"
+    "name": "Physiosprechstunde 4. Januar"
    },
    {
     "src": "media/ad.mp4",
@@ -72,10 +72,10 @@
     "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
-    "src": "media/physio_2026-12-07.jpg",
+    "src": "media/physio_2027-01-04.jpg",
     "type": "image",
     "dur": 15,
-    "name": "Physiosprechstunde 7. Dezember"
+    "name": "Physiosprechstunde 4. Januar"
    },
    {
     "src": "media/ad.mp4",
@@ -100,10 +100,10 @@
     "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
-    "src": "media/physio_2026-12-07.jpg",
+    "src": "media/physio_2027-01-04.jpg",
     "type": "image",
     "dur": 15,
-    "name": "Physiosprechstunde 7. Dezember"
+    "name": "Physiosprechstunde 4. Januar"
    },
    {
     "src": "media/ad.mp4",
@@ -128,10 +128,10 @@
     "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
-    "src": "media/physio_2026-12-07.jpg",
+    "src": "media/physio_2027-01-04.jpg",
     "type": "image",
     "dur": 15,
-    "name": "Physiosprechstunde 7. Dezember"
+    "name": "Physiosprechstunde 4. Januar"
    },
    {
     "src": "media/ad.mp4",
@@ -156,10 +156,10 @@
     "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
-    "src": "media/physio_2026-12-07.jpg",
+    "src": "media/physio_2027-01-04.jpg",
     "type": "image",
     "dur": 15,
-    "name": "Physiosprechstunde 7. Dezember"
+    "name": "Physiosprechstunde 4. Januar"
    },
    {
     "src": "media/ad.mp4",
@@ -184,10 +184,10 @@
     "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4"
    },
    {
-    "src": "media/physio_2026-12-07.jpg",
+    "src": "media/physio_2027-01-04.jpg",
     "type": "image",
     "dur": 15,
-    "name": "Physiosprechstunde 7. Dezember"
+    "name": "Physiosprechstunde 4. Januar"
    },
    {
     "src": "media/ad.mp4",
