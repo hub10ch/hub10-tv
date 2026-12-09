@@ -114,10 +114,10 @@ function pick(n){
   let act=[];
   for(const x of today) for(const s of x.e.starts){const st=toSec(s); if(n.sec>=st && n.sec<st+x.e.total*60) act.push({...x,el:n.sec-st});}
   if(act.length){act.sort((a,b)=>(a.e.program==='CrossFit'?0:1)-(b.e.program==='CrossFit'?0:1));
-    const a=act[0]; if(a.e.total*60-a.el<=90) return {...a,thanks:true}; return a;}
-  // bis 3 Min nach Klassenende: Danke (ausser der Countdown der naechsten Klasse laeuft schon)
+    const a=act[0]; if(a.e.total*60-a.el<=120) return {...a,thanks:true}; return a;}
+  // bis 5 Min nach Klassenende: Danke (ausser der Countdown der naechsten Klasse laeuft schon)
   let ended=null;
-  for(const x of today) for(const s of x.e.starts){const en=toSec(s)+x.e.total*60; if(n.sec>=en && n.sec<en+180) ended={...x,el:x.e.total*60};}
+  for(const x of today) for(const s of x.e.starts){const en=toSec(s)+x.e.total*60; if(n.sec>=en && n.sec<en+300) ended={...x,el:x.e.total*60};}
   let nextSt=null; for(const x of today) for(const s of x.e.starts){const st=toSec(s); if(st>n.sec && (nextSt===null||st<nextSt)) nextSt=st;}
   if(ended && !(nextSt!==null && nextSt-n.sec<=600)) return {...ended,thanks:true};
   let soon=[];
