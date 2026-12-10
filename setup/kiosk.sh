@@ -44,6 +44,8 @@ sudo raspi-config nonint do_blanking 1 || true
 # Mauszeiger verstecken (Theme ohne sichtbaren Cursor ist nicht noetig: Zeiger an den Rand)
 # Watchdog, Log, Neustart 04:30, Bild-Waechter
 curl -sfL https://hub10ch.github.io/hub10-tv/setup/watchdog.sh | bash || true
+# TV automatisch auf den Pi-Eingang schalten (HDMI-CEC)
+curl -sfL https://hub10ch.github.io/hub10-tv/setup/cec.sh | bash || true
 echo "HUB10 Kiosk eingerichtet: $SCREEN -> $URL"
 echo "Neustart in 5 Sekunden ..."
 sleep 5
