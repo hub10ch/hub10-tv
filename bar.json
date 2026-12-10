@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10-1",
+ "version": "2026-12-10-2",
  "stand": "Donnerstag, 10. Dezember",
  "news": [
   {
@@ -36,11 +36,26 @@
   }
  ],
  "danke": [
-  {"gross": "Danke, dass du da bist.", "klein": "Ohne euch wäre das HUB10 nur eine Halle."},
-  {"gross": "Jedes Training zählt.", "klein": "Danke für eure Energie – jeden Tag."},
-  {"gross": "Stark zusammen.", "klein": "Danke an unsere Members für diese Community."}
+  {
+   "gross": "Danke, dass du da bist.",
+   "klein": "Ohne euch wäre das HUB10 nur eine Halle."
+  },
+  {
+   "gross": "Jedes Training zählt.",
+   "klein": "Danke für eure Energie – jeden Tag."
+  },
+  {
+   "gross": "Stark zusammen.",
+   "klein": "Danke an unsere Members für diese Community."
+  }
  ],
  "eigene": [
-  {"src": "media/intro.mp4", "type": "video", "dur": 29, "name": "HUB10 Intro"}
+  {
+   "src": "media/intro.mp4",
+   "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
+   "type": "video",
+   "dur": 29,
+   "name": "HUB10 Intro"
+  }
  ]
 }
