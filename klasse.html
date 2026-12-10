@@ -84,10 +84,10 @@ html,body{margin:0;width:100%;height:100%;background:#0a0a0a;overflow:hidden}
 #pre.cd .pr-sub{display:block;position:absolute;left:0;right:0;top:895px;text-align:center;font:600 34px Barlow;letter-spacing:.12em;text-transform:uppercase;color:#9a9a9a}
 #pre.go .pr-big{color:var(--neon);animation:pulse 1s infinite}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
-#pre.thx .tx-big{position:absolute;left:0;right:0;top:230px;text-align:center;font:400 380px/1 Anton,sans-serif;color:var(--neon);letter-spacing:.01em}
+#pre.thx .tx-big{position:absolute;left:0;right:0;top:230px;text-align:center;font:400 380px/1 Anton,sans-serif;color:#fff;letter-spacing:.01em}#pre.thx .tx-bar{position:absolute;left:50%;top:606px;width:140px;height:8px;margin-left:-70px;background:var(--neon)}
 #pre.thx .tx-sub{position:absolute;left:0;right:0;top:640px;text-align:center;font:400 96px/1 Anton,sans-serif;color:#fff}
 #pre.thx .tx-line{position:absolute;left:0;right:0;top:790px;text-align:center;font:600 34px Barlow;letter-spacing:.14em;text-transform:uppercase;color:#9a9a9a}
-#pre.thx .tx-line em{color:var(--neon);font-style:normal;margin:0 16px}
+#pre.thx .tx-line em{color:#444;font-style:normal;margin:0 16px}
 #pre.thx .tx-next{position:absolute;left:0;right:0;bottom:70px;text-align:center;font:700 32px Barlow;letter-spacing:.12em;text-transform:uppercase;color:#fff}
 #pre.thx .pr-stripe{left:50%;top:50%;width:1300px;height:1300px;margin:-650px 0 0 -650px;border-color:#121212}
 #pre .pr-stripe{position:absolute;right:-200px;top:-200px;width:900px;height:900px;border:60px solid #151515;border-radius:50%}
@@ -199,7 +199,7 @@ function thanksScreen(p,n){
   if(shown===key) return;
   st.innerHTML=`<div id="pre" class="thx"><div class="pr-stripe"></div><img class="pr-lg" src="logo.svg"><img id="qv" src="quivelda.png">
     <div class="pr-dt"><b>${esc(p.e.weekday)}</b>${esc(p.e.date)} · ${esc(p.e.program)}</div>
-    <div class="tx-big">DANKE!</div>
+    <div class="tx-big">DANKE!</div><div class="tx-bar"></div>
     <div class="tx-sub">Schön, dass du da warst.</div>
     <div class="tx-line">Gewichte zurück <em>/</em> Wasser trinken <em>/</em> gut erholen</div>
     <div class="tx-next">${esc(nextClassText(n))}</div></div>`;
