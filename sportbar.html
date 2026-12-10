@@ -52,16 +52,17 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 .dk{position:absolute;inset:0;background:#0a0a0a;color:#fff}
 .dk .g{position:absolute;left:120px;top:230px;width:1250px;font:400 190px/1.02 Anton,sans-serif;text-transform:uppercase}
 .dk .k{position:absolute;left:126px;bottom:120px;font:700 44px Barlow;letter-spacing:.02em;color:#9a9a9a}
-.dk .lg{position:absolute;right:120px;top:120px;width:300px}
-.dk .qv{position:absolute;right:120px;top:300px;width:300px;padding-top:34px;border-top:1px solid #333;text-align:center}.dk .qv img{height:150px;opacity:.85}
+.dk .logos{position:absolute;right:120px;top:120px;width:320px;display:flex;flex-direction:column;align-items:center;gap:34px}
+.dk .logos img.h{width:300px}.dk .logos img.q{height:150px;opacity:.85}.dk .logos img.n{width:290px;opacity:.85}
+.dk .logos i{display:block;width:100%;height:1px;background:#333}
+.dk.hasimg .logos{right:auto;top:auto;left:126px;bottom:70px;width:auto;flex-direction:row;gap:40px}
+.dk.hasimg .logos img.h{width:230px}.dk.hasimg .logos img.q{height:110px}.dk.hasimg .logos img.n{width:250px}
+.dk.hasimg .logos i{width:1px;height:90px}
 .dk .hb{position:absolute;left:126px;top:170px;width:120px;height:8px;background:var(--y)}
 .dk .ghost{-webkit-text-stroke:2px rgba(255,255,255,.05);right:-20px;bottom:-90px;font-size:640px}
 body.isdk #dots i{background:rgba(0,0,0,.2)}body.isdk #dots i.on{background:#000}
 .dk.hasimg .g{width:1000px;font-size:170px}
 .dk.hasimg .k{bottom:250px}
-.dk.hasimg .lg{left:126px;right:auto;top:auto;bottom:80px;width:230px}
-.dk.hasimg .qv{left:400px;right:auto;top:auto;bottom:62px;width:auto;padding:0 0 0 40px;border-top:none;border-left:1px solid #333}
-.dk.hasimg .qv img{height:120px}
 /* Medien */
 body.isvid #slides{height:1080px;z-index:10}body.isvid #dots{display:none}
 .md{position:absolute;inset:0;background:#000}.md video,.md img{width:100%;height:100%;object-fit:contain}
@@ -131,7 +132,7 @@ function slideWx(){if(!wx||!wx.daily)return null;const c=wx.current,d=wx.daily,g
  return`${bgHtml('media/bg/wetter.jpg')}<div class="bar"></div><div class="in"><div class="ghost">Wetter</div><div class="hatch"></div><div class="wt-h">WETTER WEINFELDEN</div>
  <div class="wt-now">${icon(g)}<div class="t">${Math.round(c.temperature_2m)}°</div><div class="d">${WTX[g]}<small>Jetzt · Max ${Math.round(d.temperature_2m_max[0])}° / Min ${Math.round(d.temperature_2m_min[0])}°</small></div></div>
  <div class="wt-days">${days}</div></div>`;}
-function slideDanke(k){return`<div class="dk${k.bild?' hasimg':''}">${k.bild?bgHtml(k.bild,'dk'):''}<div class="in"><div class="ghost">HUB10</div><div class="hb"></div><img class="lg" src="assets/logo.svg"><div class="qv"><img src="quivelda.png" alt="CrossFit Quivelda"></div><div class="g">${esc(k.gross)}</div><div class="k">${esc(k.klein)}</div></div></div>`;}
+function slideDanke(k){return`<div class="dk${k.bild?' hasimg':''}">${k.bild?bgHtml(k.bild,'dk'):''}<div class="in"><div class="ghost">HUB10</div><div class="hb"></div><div class="logos"><img class="h" src="assets/logo.svg" alt="HUB10"><i></i><img class="q" src="quivelda.png" alt="CrossFit Quivelda"><i></i><img class="n" src="assets/physioniek.png" alt="Physio Niek"></div><div class="g">${esc(k.gross)}</div><div class="k">${esc(k.klein)}</div></div></div>`;}
 function playlist(){const N=(cfg&&cfg.news)||[],D=(cfg&&cfg.danke)||[],E=(cfg&&cfg.eigene)||[];const P=[];let di=0,ei=0;
  N.forEach((n,i)=>{P.push({k:'news',n,dur:13});
   if(i%2===1)P.push({k:'wx',dur:12});
