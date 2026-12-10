@@ -5,40 +5,40 @@
 @font-face{font-family:Barlow;font-weight:700;src:url(assets/Barlow_700.woff2)}
 @font-face{font-family:BC;font-weight:800;src:url(assets/BarlowCondensed_800.woff2)}
 :root{--y:#E4FF1A}
-html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-family:Barlow,sans-serif}
+html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-family:Barlow,Arial,sans-serif}
 #stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:#0a0a0a}
 #media{position:absolute;left:0;top:0;width:1440px;height:810px;background:#000;overflow:hidden}
 .s{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .8s}.s.on{opacity:1}
 #today{position:absolute;left:0;top:810px;width:1440px;height:270px;box-sizing:border-box;padding:34px 56px;border-top:1px solid #262626}
-#today h2{margin:0 0 18px;font:800 28px BC,sans-serif;letter-spacing:.18em;color:#8d8d88}
+#today h2{margin:0 0 18px;font:800 28px BC,Arial Narrow,sans-serif;letter-spacing:.18em;color:#8d8d88}
 #chips{display:flex;gap:16px;flex-wrap:nowrap}
 .chip{flex:1 1 0;min-width:0;max-width:300px;border:2px solid #333;padding:16px 18px 14px;position:relative}
-.chip .t{font:400 54px/1 Anton,sans-serif}
-.chip .p{font:700 20px Barlow;text-transform:uppercase;letter-spacing:.12em;color:#aaa;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip .t{font:400 54px/1 Anton,Impact,sans-serif}
+.chip .p{font:700 20px Barlow,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#aaa;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chip.past{opacity:.28}
 .chip.next{border-color:var(--y)}
 .chip.now{border-color:#fff}
-.chip .tag{position:absolute;top:-14px;left:14px;background:#000;color:var(--y);font:800 16px BC;letter-spacing:.16em;padding:0 8px}
+.chip .tag{position:absolute;top:-14px;left:14px;background:#000;color:var(--y);font:800 16px BC,Arial Narrow,sans-serif;letter-spacing:.16em;padding:0 8px}
 .chip.next .tag{color:var(--y)}
-#none{font:500 30px Barlow;color:#888}
+#none{font:500 30px Barlow,Arial,sans-serif;color:#888}
 #side{position:absolute;left:1440px;top:0;width:480px;height:1080px;box-sizing:border-box;padding:56px 48px;background:#000;border-left:1px solid #262626;display:flex;flex-direction:column}
 #logo{width:230px}
-#wk{margin-top:44px;font:800 30px BC;letter-spacing:.2em;color:#8d8d88}
-#wk2{font:400 74px/0.95 Anton,sans-serif;margin-top:6px}
-#clock{margin-top:44px;font:400 120px/1 Anton,sans-serif;letter-spacing:.01em}
-#date{font:700 26px Barlow;text-transform:uppercase;letter-spacing:.14em;color:#aaa;margin-top:10px}
+#wk{margin-top:44px;font:800 30px BC,Arial Narrow,sans-serif;letter-spacing:.2em;color:#8d8d88}
+#wk2{font:400 74px/0.95 Anton,Impact,sans-serif;margin-top:6px}
+#clock{margin-top:44px;font:400 120px/1 Anton,Impact,sans-serif;letter-spacing:.01em}
+#date{font:700 26px Barlow,Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:#aaa;margin-top:10px}
 #wx{margin-top:26px;white-space:nowrap;display:flex;align-items:baseline;gap:18px}
-#wx .tp{font:400 64px/1 Anton,sans-serif;color:#fff}
-#wx .ds{font:700 24px Barlow;letter-spacing:.12em;text-transform:uppercase;color:#aaa}
+#wx .tp{font:400 64px/1 Anton,Impact,sans-serif;color:#fff}
+#wx .ds{font:700 24px Barlow,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#aaa}
 #hint{margin-top:auto;position:relative;height:370px}
-.h.q .ti{font:500 38px/1.25 Barlow;font-style:italic;color:#fff}
+.h.q .ti{font:500 38px/1.25 Barlow,Arial,sans-serif;font-style:italic;color:#fff}
 .h.q .ti{border-left:4px solid #3a3a3a;padding-left:22px;font-size:34px}
-.h .au{margin:18px 0 0 28px;font:400 40px/1 Anton,sans-serif}.h .au span{display:block;font:800 20px BC;letter-spacing:.2em;color:#8d8d88;text-transform:uppercase;margin-top:8px}
+.h .au{margin:18px 0 0 28px;font:400 40px/1 Anton,Impact,sans-serif}.h .au span{display:block;font:800 20px BC,Arial Narrow,sans-serif;letter-spacing:.2em;color:#8d8d88;text-transform:uppercase;margin-top:8px}
 .h{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
 .h.on{opacity:1;transform:none}
-.h .k{font:800 22px BC;letter-spacing:.2em;color:var(--y)}
-.h .ti{font:400 56px/1.02 Anton,sans-serif;margin-top:12px}
-.h .tx{font:500 28px/1.3 Barlow;color:#ccc;margin-top:16px}
+.h .k{font:800 22px BC,Arial Narrow,sans-serif;letter-spacing:.2em;color:var(--y)}
+.h .ti{font:400 56px/1.02 Anton,Impact,sans-serif;margin-top:12px}
+.h .tx{font:500 28px/1.3 Barlow,Arial,sans-serif;color:#ccc;margin-top:16px}
 #dots{display:flex;gap:8px;margin-top:22px}#dots i{width:26px;height:5px;background:#333}#dots i.on{background:var(--y)}
 
 /* Laufschrift unten (nur wenn in eingang.json fuer diesen Ort gesetzt) */
@@ -49,7 +49,7 @@ body.lt #today h2{margin-bottom:14px}
 body.lt .chip{padding:12px 18px 10px}body.lt .chip .t{font-size:48px}
 body.lt #side{height:1008px;padding-bottom:36px}
 #tick .run{display:inline-block;will-change:transform;backface-visibility:hidden}
-#tick span{display:inline-block;font:400 44px/72px Anton,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding-right:60px}
+#tick span{display:inline-block;font:400 44px/72px Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding-right:60px}
 #tick span b{display:inline-block;width:14px;height:10px;width:10px;background:var(--y);transform:rotate(45deg);margin:0 0 6px 60px;vertical-align:middle}
 /* Sport-News in der Lounge (aus bar.json) */
 .nw{background:#0a0a0a;overflow:hidden;color:#fff}
@@ -57,16 +57,16 @@ body.lt #side{height:1008px;padding-bottom:36px}
 .nw .bgi:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.96) 0%,rgba(10,10,10,.86) 45%,rgba(10,10,10,.55) 100%),linear-gradient(0deg,rgba(10,10,10,.9) 0%,rgba(10,10,10,0) 40%)}
 .nw .bar{position:absolute;left:0;top:0;width:14px;height:100%;background:var(--y)}
 .nw .hb{position:absolute;left:72px;top:70px;width:120px;height:18px;background:repeating-linear-gradient(-55deg,var(--y) 0 6px,transparent 6px 13px)}
-.nw .kat{position:absolute;left:72px;top:112px;font:800 26px BC,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--y);border:2px solid var(--y);padding:3px 12px 1px}
-.nw .ti{position:absolute;left:72px;top:180px;width:860px;font:400 96px/0.98 Anton,sans-serif;text-transform:uppercase}
-.nw .tx{position:absolute;left:76px;top:520px;width:780px;font:500 31px/1.32 Barlow,sans-serif;color:#cfcfcf}
-.nw .src{position:absolute;left:76px;bottom:50px;font:800 18px BC,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#888}
+.nw .kat{position:absolute;left:72px;top:112px;font:800 26px BC,Arial Narrow,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--y);border:2px solid var(--y);padding:3px 12px 1px}
+.nw .ti{position:absolute;left:72px;top:180px;width:860px;font:400 96px/0.98 Anton,Impact,sans-serif;text-transform:uppercase}
+.nw .tx{position:absolute;left:76px;top:520px;width:780px;font:500 31px/1.32 Barlow,Arial,sans-serif;color:#cfcfcf}
+.nw .src{position:absolute;left:76px;bottom:50px;font:800 18px BC,Arial Narrow,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#888}
 .nw .src b{color:var(--y);margin-right:12px}
 .nw .big{position:absolute;right:80px;top:190px;width:420px;text-align:right}
 .nw .big:before{content:"";display:block;margin:0 0 24px auto;width:90px;height:8px;background:#fff}
-.nw .z{font:400 170px/0.9 Anton,sans-serif;color:var(--y)}
-.nw .zl{margin-top:16px;font:800 22px BC,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bbb}
-.nw .cr{position:absolute;right:28px;bottom:12px;font:500 13px Barlow;color:rgba(255,255,255,.55)}
+.nw .z{font:400 170px/0.9 Anton,Impact,sans-serif;color:var(--y)}
+.nw .zl{margin-top:16px;font:800 22px BC,Arial Narrow,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bbb}
+.nw .cr{position:absolute;right:28px;bottom:12px;font:500 13px Barlow,Arial,sans-serif;color:rgba(255,255,255,.55)}
 </style></head><body>
 <div id="stage">
  <div id="media"></div>
@@ -165,4 +165,8 @@ function show(){clearTimeout(timer);const L=(lounge&&lounge.days&&lounge.days[zN
  if(it.type==='video')el.addEventListener('playing',reveal,{once:true});else el.onload=reveal;}
 (async()=>{await load();show();hint();setInterval(load,120000);})();
 setInterval(()=>{if(zNow().hm==='4:00')location.reload();},60000);
+// Seite neu laden, wenn sie auf GitHub geaendert wurde
+let pageTag=null;
+async function pageCheck(){try{const r=await fetch(location.pathname+'?t='+Date.now(),{method:'HEAD',cache:'no-store'});const t=r.headers.get('etag')||r.headers.get('last-modified');if(!t)return;if(pageTag&&t!==pageTag){location.reload();return;}pageTag=t;}catch(e){}}
+pageCheck();setInterval(pageCheck,120000);
 </script></body></html>
