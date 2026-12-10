@@ -91,7 +91,7 @@ let lounge=null, info=null;
 async function getJSON(u,key){try{const r=await fetch(u+'?t='+Date.now(),{cache:'no-store'});const j=await r.json();try{localStorage.setItem(key,JSON.stringify(j))}catch(e){}return j;}catch(e){try{return JSON.parse(localStorage.getItem(key))}catch(_){return null}}}
 // Laufschrift unten
 let ltKey='';
-function laufschrift(){ let T=info&&info.laufschrift&&info.laufschrift[ORT]; if(Array.isArray(T)&&ORT==='eingang'&&bar&&bar.news&&bar.news.length){T=T.concat(bar.news.slice(0,2).map(n=>'Sport · '+n.kat+': '+n.titel));} const on=Array.isArray(T)&&T.length;
+function laufschrift(){ let T=info&&info.laufschrift&&info.laufschrift[ORT]; const on=Array.isArray(T)&&T.length;
  document.body.classList.toggle('lt',!!on); if(!on) return; const key=JSON.stringify(T); if(key===ltKey) return; ltKey=key;
  const run=document.getElementById('run'); const one=T.map(t=>`<span>${t}<b></b></span>`).join('');
  run.innerHTML=one; let w=run.scrollWidth; let reps=1; while(w*reps<1920*1.2){reps++;}
