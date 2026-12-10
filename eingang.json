@@ -1,5 +1,12 @@
 {
- "version": "2026-12-04-5",
+ "version": "2026-12-10-1",
+ "laufschrift": {
+  "eingang": [
+   "Strassenschuhe bitte hier ausziehen",
+   "Ab hier nur mit sauberen Hallenschuhen",
+   "Please take off your street shoes here"
+  ]
+ },
  "hinweise": [
   {
    "titel": "Hallenschuhe, bitte",
