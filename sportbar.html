@@ -24,6 +24,7 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 .bg i{position:absolute;inset:0;background-size:cover;background-position:center}
 .bg.dk{background:#E4FF1A}.bg.dk i{filter:grayscale(1) contrast(1.2);mix-blend-mode:multiply}
 .bg.dk:after{background:linear-gradient(90deg,#E4FF1A 0%,#E4FF1A 38%,rgba(228,255,26,.6) 58%,rgba(228,255,26,0) 80%)}
+.credit{position:absolute;right:40px;bottom:16px;font:500 16px Barlow;color:rgba(255,255,255,.55);text-align:right;max-width:700px}
 /* News */
 .kat{position:absolute;left:96px;top:150px;font:800 34px BC,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#000;background:var(--y);padding:6px 18px 4px}
 .ti{position:absolute;left:96px;top:236px;width:1120px;font:400 128px/0.98 Anton,sans-serif;text-transform:uppercase}
@@ -118,13 +119,13 @@ setInterval(ticker,7000);
 // Folien
 const WD=['So','Mo','Di','Mi','Do','Fr','Sa'];
 const BG={'ski alpin':'ski','ski':'ski','langlauf':'ski','biathlon':'ski','eishockey':'eishockey','unihockey':'unihockey','fussball':'fussball','tennis':'tennis','handball':'handball','leichtathletik':'leichtathletik','laufen':'leichtathletik'};
-function bgFor(n){const k=(n.bild||BG[String(n.kat||'').toLowerCase()]||'sport');return k.includes('/')?k:'media/bg/'+k+'.jpg';}
+function bgFor(n){if(n.bild)return n.bild;const k=(BG[String(n.kat||'').toLowerCase()]||'sport');return k.includes('/')?k:'media/bg/'+k+'.jpg';}
 function bgHtml(src,cls){return `<div class="bg ${cls||''}" data-src="${esc(src)}"><i></i></div>`;}
 function bgLoad(el){el.querySelectorAll('.bg[data-src]').forEach(b=>{const i=new Image();let fb=!b.classList.contains('dk');i.onload=()=>{b.firstChild.style.backgroundImage=`url("${i.src}")`;b.classList.add('ok')};i.onerror=()=>{if(fb){fb=false;i.src='media/bg/sport.jpg';}};i.src=b.dataset.src;});}
 function slideNews(n){return`${bgHtml(bgFor(n))}<div class="bar"></div><div class="in"><div class="ghost">${esc(n.kat)}</div><div class="hatch"></div>
  <div class="kat">${esc(n.kat)}</div><div class="ti">${esc(n.titel)}</div><div class="tx">${esc(n.text)}</div>
  ${n.zahl?`<div class="big"><div class="z">${esc(n.zahl)}</div><div class="zl">${esc(n.zahl_lab||'')}</div></div>`:''}
- <div class="src"><b>HUB10 SPORT</b>Quelle: ${esc(n.quelle||'')} · ${esc(cfg.stand||'')}</div></div>`;}
+ <div class="src"><b>HUB10 SPORT</b>Quelle: ${esc(n.quelle||'')} · ${esc(cfg.stand||'')}</div></div>${n.credit?`<div class="credit">${esc(n.credit)}</div>`:''}`;}
 function slideWx(){if(!wx||!wx.daily)return null;const c=wx.current,d=wx.daily,g=wgrp(c.weather_code);
  const days=d.time.map((t,i)=>{const dt=new Date(t+'T12:00:00');return`<div class="wd">${icon(wgrp(d.weather_code[i]))}<div><div class="n">${i===0?'Heute':WD[dt.getDay()]}</div><div class="r">${Math.round(d.temperature_2m_max[i])}°<span>${Math.round(d.temperature_2m_min[i])}°</span></div></div></div>`}).join('');
  return`${bgHtml('media/bg/wetter.jpg')}<div class="bar"></div><div class="in"><div class="ghost">Wetter</div><div class="hatch"></div><div class="wt-h">WETTER WEINFELDEN</div>
