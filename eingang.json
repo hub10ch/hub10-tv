@@ -1,10 +1,9 @@
 {
- "version": "2026-12-10-4",
+ "version": "2026-12-10-5",
  "laufschrift": {
   "eingang": [
    "Strassenschuhe bitte hier ausziehen",
    "Ab hier nur mit sauberen Hallenschuhen",
-   "Neu: Handtuch hier mitnehmen – nach dem Training in den Wäschekorb",
    "Please take off your street shoes here"
   ]
  },
@@ -24,10 +23,6 @@
   {
    "titel": "Aufräumen",
    "text": "Material nach dem Training zurück an seinen Platz."
-  },
-  {
-   "titel": "Neu: Handtücher beim Eingang",
-   "text": "Nimm dir eins mit – nach dem Training einfach in den Wäschekorb."
   },
   {
    "titel": "Folge uns",

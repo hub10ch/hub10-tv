@@ -42,7 +42,7 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 #dots{display:flex;gap:8px;margin-top:22px}#dots i{width:26px;height:5px;background:#333}#dots i.on{background:var(--y)}
 
 /* Laufschrift unten (nur wenn in eingang.json fuer diesen Ort gesetzt) */
-#tick{display:none;position:absolute;left:0;bottom:0;width:1920px;height:72px;background:#0d0d0d;color:#fff;border-top:1px solid #262626;box-sizing:border-box;overflow:hidden;white-space:nowrap;z-index:5;contain:strict;transform:translateZ(0)}
+#tick{display:none;position:absolute;left:0;bottom:0;width:1920px;height:72px;background:#0d0d0d;color:var(--y);border-top:1px solid #262626;box-sizing:border-box;overflow:hidden;white-space:nowrap;z-index:5;contain:strict;transform:translateZ(0)}
 body.lt #tick{display:block}
 body.lt #today{height:198px;padding:20px 56px}
 body.lt #today h2{margin-bottom:14px}
@@ -50,7 +50,7 @@ body.lt .chip{padding:12px 18px 10px}body.lt .chip .t{font-size:48px}
 body.lt #side{height:1008px;padding-bottom:36px}
 #tick .run{display:inline-block;will-change:transform;backface-visibility:hidden}
 #tick span{display:inline-block;font:400 44px/72px Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding-right:60px}
-#tick span b{display:inline-block;width:14px;height:10px;width:10px;background:var(--y);transform:rotate(45deg);margin:0 0 6px 60px;vertical-align:middle}
+#tick span b{display:inline-block;width:14px;height:10px;width:10px;background:#555;transform:rotate(45deg);margin:0 0 6px 60px;vertical-align:middle}
 /* Sport-News in der Lounge (aus bar.json) */
 .nw{background:#0a0a0a;overflow:hidden;color:#fff}
 .nw .bgi{position:absolute;inset:0;background-size:cover;background-position:center}
