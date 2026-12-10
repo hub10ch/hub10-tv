@@ -51,6 +51,22 @@ body.lt #side{height:1008px;padding-bottom:36px}
 #tick .run{display:inline-block;will-change:transform;backface-visibility:hidden}
 #tick span{display:inline-block;font:400 44px/72px Anton,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding-right:60px}
 #tick span b{display:inline-block;width:14px;height:10px;width:10px;background:var(--y);transform:rotate(45deg);margin:0 0 6px 60px;vertical-align:middle}
+/* Sport-News in der Lounge (aus bar.json) */
+.nw{background:#0a0a0a;overflow:hidden;color:#fff}
+.nw .bgi{position:absolute;inset:0;background-size:cover;background-position:center}
+.nw .bgi:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.96) 0%,rgba(10,10,10,.86) 45%,rgba(10,10,10,.55) 100%),linear-gradient(0deg,rgba(10,10,10,.9) 0%,rgba(10,10,10,0) 40%)}
+.nw .bar{position:absolute;left:0;top:0;width:14px;height:100%;background:var(--y)}
+.nw .hb{position:absolute;left:72px;top:70px;width:120px;height:18px;background:repeating-linear-gradient(-55deg,var(--y) 0 6px,transparent 6px 13px)}
+.nw .kat{position:absolute;left:72px;top:112px;font:800 26px BC,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--y);border:2px solid var(--y);padding:3px 12px 1px}
+.nw .ti{position:absolute;left:72px;top:180px;width:860px;font:400 96px/0.98 Anton,sans-serif;text-transform:uppercase}
+.nw .tx{position:absolute;left:76px;top:520px;width:780px;font:500 31px/1.32 Barlow,sans-serif;color:#cfcfcf}
+.nw .src{position:absolute;left:76px;bottom:50px;font:800 18px BC,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#888}
+.nw .src b{color:var(--y);margin-right:12px}
+.nw .big{position:absolute;right:80px;top:190px;width:420px;text-align:right}
+.nw .big:before{content:"";display:block;margin:0 0 24px auto;width:90px;height:8px;background:#fff}
+.nw .z{font:400 170px/0.9 Anton,sans-serif;color:var(--y)}
+.nw .zl{margin-top:16px;font:800 22px BC,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bbb}
+.nw .cr{position:absolute;right:28px;bottom:12px;font:500 13px Barlow;color:rgba(255,255,255,.55)}
 </style></head><body>
 <div id="stage">
  <div id="media"></div>
@@ -75,7 +91,7 @@ let lounge=null, info=null;
 async function getJSON(u,key){try{const r=await fetch(u+'?t='+Date.now(),{cache:'no-store'});const j=await r.json();try{localStorage.setItem(key,JSON.stringify(j))}catch(e){}return j;}catch(e){try{return JSON.parse(localStorage.getItem(key))}catch(_){return null}}}
 // Laufschrift unten
 let ltKey='';
-function laufschrift(){ const T=info&&info.laufschrift&&info.laufschrift[ORT]; const on=Array.isArray(T)&&T.length;
+function laufschrift(){ let T=info&&info.laufschrift&&info.laufschrift[ORT]; if(Array.isArray(T)&&ORT==='eingang'&&bar&&bar.news&&bar.news.length){T=T.concat(bar.news.slice(0,2).map(n=>'Sport · '+n.kat+': '+n.titel));} const on=Array.isArray(T)&&T.length;
  document.body.classList.toggle('lt',!!on); if(!on) return; const key=JSON.stringify(T); if(key===ltKey) return; ltKey=key;
  const run=document.getElementById('run'); const one=T.map(t=>`<span>${t}<b></b></span>`).join('');
  run.innerHTML=one; let w=run.scrollWidth; let reps=1; while(w*reps<1920*1.2){reps++;}
@@ -83,8 +99,9 @@ function laufschrift(){ const T=info&&info.laufschrift&&info.laufschrift[ORT]; c
 // genau 2 px pro Bild (60 Hz), ganze Pixel = ruhig auf dem Raspberry
 let ltW=0, ltX=0, ltRun=false;
 function ltStep(){ ltX-=2; if(ltX<=-ltW) ltX+=ltW; document.getElementById('run').style.transform='translate3d('+ltX+'px,0,0)'; requestAnimationFrame(ltStep);}
+let bar=null;
 async function load(){
- const l=await getJSON('lounge.json','hub10L'), e=await getJSON('eingang.json','hub10E');
+ const l=await getJSON('lounge.json','hub10L'), e=await getJSON('eingang.json','hub10E'); const b=await getJSON('bar.json','hub10B'); if(b) bar=b;
  if((lounge&&l&&l.version!==lounge.version)||(info&&e&&e.version!==info.version)){location.reload();return;}
  lounge=l||lounge; info=e||info; renderToday(); laufschrift();
 }
@@ -123,10 +140,24 @@ const WMO={0:'sonnig',1:'meist sonnig',2:'teils bewölkt',3:'bewölkt',45:'Nebel
 async function wx(){try{const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=47.567&longitude=9.107&current=temperature_2m,weather_code&timezone=Europe%2FZurich');const j=await r.json();
  document.getElementById('wx').innerHTML=`<span class="tp">${Math.round(j.current.temperature_2m)}°</span><span class="ds">${WMO[j.current.weather_code]||''}</span>`;}catch(e){}}
 wx();setInterval(wx,900000);
+const BGN={'ski alpin':'ski','ski':'ski','langlauf':'ski','biathlon':'ski','eishockey':'eishockey','unihockey':'unihockey','fussball':'fussball','tennis':'tennis','handball':'handball','leichtathletik':'leichtathletik','laufen':'leichtathletik'};
+const escH=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let ni=0;
+function newsEl(){const N=(bar&&bar.news)||[]; if(!N.length) return null; const n=N[ni++%N.length];
+ const src=n.bild||('media/bg/'+(BGN[String(n.kat||'').toLowerCase()]||'sport')+'.jpg');
+ const el=document.createElement('div'); el.className='s nw';
+ el.innerHTML=`<div class="bgi"></div><div class="bar"></div><div class="hb"></div><div class="kat">${escH(n.kat)}</div><div class="ti">${escH(n.titel)}</div><div class="tx">${escH(n.text)}</div>${n.zahl?`<div class="big"><div class="z">${escH(n.zahl)}</div><div class="zl">${escH(n.zahl_lab||'')}</div></div>`:''}<div class="src"><b>HUB10 SPORT</b>Quelle: ${escH(n.quelle||'')}</div>${n.credit?`<div class="cr">${escH(n.credit)}</div>`:''}`;
+ const i=new Image(); let fb=true; i.onload=()=>{el.firstChild.style.backgroundImage=`url("${i.src}")`}; i.onerror=()=>{if(fb){fb=false;i.src='media/bg/sport.jpg'}}; i.src=src;
+ return el;}
 // Medien links (wie Lounge)
+let cnt=0;
 let idx=0,cur=null,timer=null;
 function show(){clearTimeout(timer);const L=(lounge&&lounge.days&&lounge.days[zNow().day])||[];
- if(!L.length){timer=setTimeout(show,10000);return;} if(idx>=L.length)idx=0; const it=L[idx++]; let el; const next=()=>show();
+ if(!L.length){timer=setTimeout(show,10000);return;}
+ // Lounge: nach je 2 eigenen Inhalten eine Sport-News (12 s)
+ if(ORT==='lounge'&&cnt>=2){const nw=newsEl(); if(nw){cnt=0; document.getElementById('media').appendChild(nw); requestAnimationFrame(()=>requestAnimationFrame(()=>{nw.classList.add('on');const o=cur;cur=nw;if(o){o.classList.remove('on');setTimeout(()=>o.remove(),900)}})); timer=setTimeout(show,12000); return;}}
+ cnt++;
+ if(idx>=L.length)idx=0; const it=L[idx++]; let el; const next=()=>show();
  if(it.type==='video'){el=document.createElement('video');el.muted=true;el.playsInline=true;el.autoplay=true;el.src=(ORT!=='lounge'&&it.hq)?it.hq:it.src;el.onended=next;el.onerror=()=>{timer=setTimeout(next,500)};timer=setTimeout(next,((it.dur||30)+5)*1000);}
  else{el=document.createElement('img');el.src=it.src;el.onerror=()=>{clearTimeout(timer);timer=setTimeout(next,500)};timer=setTimeout(next,(it.dur||15)*1000);}
  el.className='s';document.getElementById('media').appendChild(el);
