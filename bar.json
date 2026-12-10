@@ -1,0 +1,46 @@
+{
+ "version": "2026-12-10-1",
+ "stand": "Donnerstag, 10. Dezember",
+ "news": [
+  {
+   "kat": "Unihockey",
+   "titel": "Nati direkt im WM-Viertelfinal",
+   "text": "Finnland schlägt Lettland 7:2 – damit zieht die Schweiz als Gruppenzweite ohne Umweg in die Viertelfinals ein.",
+   "zahl": "7:2",
+   "zahl_lab": "Finnland – Lettland",
+   "quelle": "SRF Sport"
+  },
+  {
+   "kat": "Ski alpin",
+   "titel": "Speed-Wochenende in Beaver Creek",
+   "text": "Die Frauen fahren in Colorado um die ersten Abfahrtspunkte. Priska Ming-Nufer gibt nach ihrer Verletzung ihr Comeback.",
+   "zahl": "USA",
+   "zahl_lab": "Beaver Creek",
+   "quelle": "SRF Sport"
+  },
+  {
+   "kat": "Tennis",
+   "titel": "Schweizer Meisterschaften in Biel",
+   "text": "Bis Sonntag spielen die besten Schweizerinnen und Schweizer um die nationalen Titel der Aktiven.",
+   "zahl": "9.–13.",
+   "zahl_lab": "Dezember, Biel",
+   "quelle": "Swiss Tennis"
+  },
+  {
+   "kat": "Handball",
+   "titel": "Kriens-Luzern bleibt das Mass",
+   "text": "Nach 14 Runden führt Kriens-Luzern die NLA mit dem Punktemaximum an, Kadetten Schaffhausen folgt mit vier Punkten Rückstand.",
+   "zahl": "28",
+   "zahl_lab": "Punkte aus 14 Spielen",
+   "quelle": "SRF Sport"
+  }
+ ],
+ "danke": [
+  {"gross": "Danke, dass du da bist.", "klein": "Ohne euch wäre das HUB10 nur eine Halle."},
+  {"gross": "Jedes Training zählt.", "klein": "Danke für eure Energie – jeden Tag."},
+  {"gross": "Stark zusammen.", "klein": "Danke an unsere Members für diese Community."}
+ ],
+ "eigene": [
+  {"src": "media/intro.mp4", "type": "video", "dur": 29, "name": "HUB10 Intro"}
+ ]
+}

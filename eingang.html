@@ -42,16 +42,15 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 #dots{display:flex;gap:8px;margin-top:22px}#dots i{width:26px;height:5px;background:#333}#dots i.on{background:var(--y)}
 
 /* Laufschrift unten (nur wenn in eingang.json fuer diesen Ort gesetzt) */
-#tick{display:none;position:absolute;left:0;bottom:0;width:1920px;height:72px;background:var(--y);color:#000;overflow:hidden;white-space:nowrap;z-index:5}
+#tick{display:none;position:absolute;left:0;bottom:0;width:1920px;height:72px;background:var(--y);color:#000;overflow:hidden;white-space:nowrap;z-index:5;contain:strict;transform:translateZ(0)}
 body.lt #tick{display:block}
 body.lt #today{height:198px;padding:20px 56px}
 body.lt #today h2{margin-bottom:14px}
 body.lt .chip{padding:12px 18px 10px}body.lt .chip .t{font-size:48px}
 body.lt #side{height:1008px;padding-bottom:36px}
-#tick .run{display:inline-block;will-change:transform;animation:run linear infinite}
+#tick .run{display:inline-block;will-change:transform;backface-visibility:hidden}
 #tick span{display:inline-block;font:400 44px/72px Anton,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding-right:60px}
 #tick span b{display:inline-block;width:14px;height:14px;background:#000;transform:rotate(45deg);margin:0 0 6px 60px;vertical-align:middle}
-@keyframes run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 </style></head><body>
 <div id="stage">
  <div id="media"></div>
@@ -80,7 +79,10 @@ function laufschrift(){ const T=info&&info.laufschrift&&info.laufschrift[ORT]; c
  document.body.classList.toggle('lt',!!on); if(!on) return; const key=JSON.stringify(T); if(key===ltKey) return; ltKey=key;
  const run=document.getElementById('run'); const one=T.map(t=>`<span>${t}<b></b></span>`).join('');
  run.innerHTML=one; let w=run.scrollWidth; let reps=1; while(w*reps<1920*1.2){reps++;}
- const half=one.repeat(reps); run.innerHTML=half+half; run.style.animationDuration=Math.round(run.scrollWidth/2/110)+'s';}
+ const half=one.repeat(reps); run.innerHTML=half+half; ltW=Math.round(run.scrollWidth/2); if(!ltRun){ltRun=true;requestAnimationFrame(ltStep);}}
+// genau 2 px pro Bild (60 Hz), ganze Pixel = ruhig auf dem Raspberry
+let ltW=0, ltX=0, ltRun=false;
+function ltStep(){ ltX-=2; if(ltX<=-ltW) ltX+=ltW; document.getElementById('run').style.transform='translate3d('+ltX+'px,0,0)'; requestAnimationFrame(ltStep);}
 async function load(){
  const l=await getJSON('lounge.json','hub10L'), e=await getJSON('eingang.json','hub10E');
  if((lounge&&l&&l.version!==lounge.version)||(info&&e&&e.version!==info.version)){location.reload();return;}

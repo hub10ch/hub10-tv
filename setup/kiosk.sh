@@ -23,7 +23,7 @@ while true; do
   "$BIN" --kiosk --noerrdialogs --disable-infobars --disable-session-crashed-bubble \\
     --no-first-run --password-store=basic --autoplay-policy=no-user-gesture-required \\
     --check-for-update-interval=31536000 --disable-features=Translate \\
-    --overscroll-history-navigation=0 --disable-pinch \\
+    --overscroll-history-navigation=0 --disable-pinch --ignore-gpu-blocklist --enable-gpu-rasterization \\
     "https://hub10ch.github.io/hub10-tv/\${SCREEN}.html"
   sleep 3
 done
