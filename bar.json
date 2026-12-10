@@ -1,5 +1,5 @@
 {
- "version": "2026-12-10-2",
+ "version": "2026-12-10-3",
  "stand": "Donnerstag, 10. Dezember",
  "news": [
   {
@@ -38,15 +38,18 @@
  "danke": [
   {
    "gross": "Danke, dass du da bist.",
-   "klein": "Ohne euch wäre das HUB10 nur eine Halle."
+   "klein": "Ohne euch wäre das HUB10 nur eine Halle.",
+   "bild": "media/danke/community.jpg"
   },
   {
    "gross": "Jedes Training zählt.",
-   "klein": "Danke für eure Energie – jeden Tag."
+   "klein": "Danke für eure Energie – jeden Tag.",
+   "bild": "media/danke/halle.jpg"
   },
   {
    "gross": "Stark zusammen.",
-   "klein": "Danke an unsere Members für diese Community."
+   "klein": "Danke an unsere Members für diese Community.",
+   "bild": "media/danke/quivelda.jpg"
   }
  ],
  "eigene": [
