@@ -44,6 +44,7 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 .dk .g{position:absolute;left:120px;top:230px;width:1250px;font:400 190px/1.02 Anton,sans-serif;text-transform:uppercase}
 .dk .k{position:absolute;left:126px;bottom:120px;font:700 44px Barlow;letter-spacing:.02em}
 .dk .lg{position:absolute;right:120px;top:120px;width:300px;filter:invert(1)}
+.dk .qv{position:absolute;right:120px;top:300px;width:300px;padding-top:34px;border-top:3px solid #000;text-align:center}.dk .qv img{height:150px;filter:brightness(0)}
 .dk .hb{position:absolute;left:120px;top:150px;width:150px;height:22px;background:repeating-linear-gradient(-55deg,#000 0 7px,transparent 7px 16px)}
 .dk .ghost{-webkit-text-stroke:3px rgba(0,0,0,.12);right:-20px;bottom:-90px;font-size:640px}
 body.isdk #dots i{background:rgba(0,0,0,.2)}body.isdk #dots i.on{background:#000}
@@ -111,7 +112,7 @@ function slideWx(){if(!wx||!wx.daily)return null;const c=wx.current,d=wx.daily,g
  return`<div class="bar"></div><div class="in"><div class="ghost">Wetter</div><div class="hatch"></div><div class="wt-h">WETTER WEINFELDEN</div>
  <div class="wt-now">${icon(g)}<div class="t">${Math.round(c.temperature_2m)}°</div><div class="d">${WTX[g]}<small>Jetzt · Max ${Math.round(d.temperature_2m_max[0])}° / Min ${Math.round(d.temperature_2m_min[0])}°</small></div></div>
  <div class="wt-days">${days}</div></div>`;}
-function slideDanke(k){return`<div class="dk"><div class="in"><div class="ghost">HUB10</div><div class="hb"></div><img class="lg" src="assets/logo.svg"><div class="g">${esc(k.gross)}</div><div class="k">${esc(k.klein)}</div></div></div>`;}
+function slideDanke(k){return`<div class="dk"><div class="in"><div class="ghost">HUB10</div><div class="hb"></div><img class="lg" src="assets/logo.svg"><div class="qv"><img src="quivelda.png" alt="CrossFit Quivelda"></div><div class="g">${esc(k.gross)}</div><div class="k">${esc(k.klein)}</div></div></div>`;}
 function playlist(){const N=(cfg&&cfg.news)||[],D=(cfg&&cfg.danke)||[],E=(cfg&&cfg.eigene)||[];const P=[];let di=0,ei=0;
  N.forEach((n,i)=>{P.push({k:'news',n,dur:13});
   if(i%2===1)P.push({k:'wx',dur:12});
