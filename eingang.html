@@ -9,31 +9,31 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 #stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:#0a0a0a}
 #media{position:absolute;left:0;top:0;width:1440px;height:810px;background:#000;overflow:hidden}
 .s{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .8s}.s.on{opacity:1}
-#today{position:absolute;left:0;top:810px;width:1440px;height:270px;box-sizing:border-box;padding:34px 56px;border-top:6px solid var(--y)}
-#today h2{margin:0 0 18px;font:800 28px BC,sans-serif;letter-spacing:.18em;color:var(--y)}
+#today{position:absolute;left:0;top:810px;width:1440px;height:270px;box-sizing:border-box;padding:34px 56px;border-top:1px solid #262626}
+#today h2{margin:0 0 18px;font:800 28px BC,sans-serif;letter-spacing:.18em;color:#8d8d88}
 #chips{display:flex;gap:16px;flex-wrap:nowrap}
 .chip{flex:1 1 0;min-width:0;max-width:300px;border:2px solid #333;padding:16px 18px 14px;position:relative}
 .chip .t{font:400 54px/1 Anton,sans-serif}
 .chip .p{font:700 20px Barlow;text-transform:uppercase;letter-spacing:.12em;color:#aaa;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chip.past{opacity:.28}
-.chip.next{border-color:var(--y);background:var(--y);color:#000}.chip.next .p{color:#000}
-.chip.now{border-color:var(--y)}.chip.now .t{color:var(--y)}
+.chip.next{border-color:var(--y)}
+.chip.now{border-color:#fff}
 .chip .tag{position:absolute;top:-14px;left:14px;background:#000;color:var(--y);font:800 16px BC;letter-spacing:.16em;padding:0 8px}
-.chip.next .tag{background:var(--y);color:#000;border:2px solid #000}
+.chip.next .tag{color:var(--y)}
 #none{font:500 30px Barlow;color:#888}
-#side{position:absolute;left:1440px;top:0;width:480px;height:1080px;box-sizing:border-box;padding:56px 48px;background:#000;border-left:6px solid var(--y);display:flex;flex-direction:column}
+#side{position:absolute;left:1440px;top:0;width:480px;height:1080px;box-sizing:border-box;padding:56px 48px;background:#000;border-left:1px solid #262626;display:flex;flex-direction:column}
 #logo{width:230px}
-#wk{margin-top:44px;font:800 30px BC;letter-spacing:.2em;color:var(--y)}
+#wk{margin-top:44px;font:800 30px BC;letter-spacing:.2em;color:#8d8d88}
 #wk2{font:400 74px/0.95 Anton,sans-serif;margin-top:6px}
 #clock{margin-top:44px;font:400 120px/1 Anton,sans-serif;letter-spacing:.01em}
 #date{font:700 26px Barlow;text-transform:uppercase;letter-spacing:.14em;color:#aaa;margin-top:10px}
 #wx{margin-top:26px;white-space:nowrap;display:flex;align-items:baseline;gap:18px}
-#wx .tp{font:400 64px/1 Anton,sans-serif;color:var(--y)}
+#wx .tp{font:400 64px/1 Anton,sans-serif;color:#fff}
 #wx .ds{font:700 24px Barlow;letter-spacing:.12em;text-transform:uppercase;color:#aaa}
 #hint{margin-top:auto;position:relative;height:370px}
 .h.q .ti{font:500 38px/1.25 Barlow;font-style:italic;color:#fff}
-.h.q .ti{border-left:6px solid var(--y);padding-left:22px;font-size:34px}
-.h .au{margin:18px 0 0 28px;font:400 40px/1 Anton,sans-serif}.h .au span{display:block;font:800 20px BC;letter-spacing:.2em;color:var(--y);text-transform:uppercase;margin-top:8px}
+.h.q .ti{border-left:4px solid #3a3a3a;padding-left:22px;font-size:34px}
+.h .au{margin:18px 0 0 28px;font:400 40px/1 Anton,sans-serif}.h .au span{display:block;font:800 20px BC;letter-spacing:.2em;color:#8d8d88;text-transform:uppercase;margin-top:8px}
 .h{position:absolute;inset:0;opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
 .h.on{opacity:1;transform:none}
 .h .k{font:800 22px BC;letter-spacing:.2em;color:var(--y)}
@@ -42,7 +42,7 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 #dots{display:flex;gap:8px;margin-top:22px}#dots i{width:26px;height:5px;background:#333}#dots i.on{background:var(--y)}
 
 /* Laufschrift unten (nur wenn in eingang.json fuer diesen Ort gesetzt) */
-#tick{display:none;position:absolute;left:0;bottom:0;width:1920px;height:72px;background:var(--y);color:#000;overflow:hidden;white-space:nowrap;z-index:5;contain:strict;transform:translateZ(0)}
+#tick{display:none;position:absolute;left:0;bottom:0;width:1920px;height:72px;background:#0d0d0d;color:#fff;border-top:1px solid #262626;box-sizing:border-box;overflow:hidden;white-space:nowrap;z-index:5;contain:strict;transform:translateZ(0)}
 body.lt #tick{display:block}
 body.lt #today{height:198px;padding:20px 56px}
 body.lt #today h2{margin-bottom:14px}
@@ -50,7 +50,7 @@ body.lt .chip{padding:12px 18px 10px}body.lt .chip .t{font-size:48px}
 body.lt #side{height:1008px;padding-bottom:36px}
 #tick .run{display:inline-block;will-change:transform;backface-visibility:hidden}
 #tick span{display:inline-block;font:400 44px/72px Anton,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding-right:60px}
-#tick span b{display:inline-block;width:14px;height:14px;background:#000;transform:rotate(45deg);margin:0 0 6px 60px;vertical-align:middle}
+#tick span b{display:inline-block;width:14px;height:10px;width:10px;background:var(--y);transform:rotate(45deg);margin:0 0 6px 60px;vertical-align:middle}
 </style></head><body>
 <div id="stage">
  <div id="media"></div>
