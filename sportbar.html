@@ -16,6 +16,13 @@ html,body{margin:0;background:#000;overflow:hidden;cursor:none;color:#fff;font-f
 .hatch{position:absolute;left:96px;top:96px;width:150px;height:22px;background:repeating-linear-gradient(-55deg,var(--y) 0 7px,transparent 7px 16px)}
 .ghost{position:absolute;right:-30px;bottom:-60px;font:400 520px/0.8 Anton,sans-serif;color:transparent;-webkit-text-stroke:3px #1e1e1e;text-transform:uppercase;white-space:nowrap;letter-spacing:-.01em}
 .bar{position:absolute;left:0;top:0;width:18px;height:100%;background:var(--y)}
+/* Bild-Hintergrund (abgedunkelt, Text bleibt lesbar) */
+.bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.2s}
+.bg.ok{opacity:1}
+.bg.ok ~ .in .ghost{display:none}
+.bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.96) 0%,rgba(10,10,10,.86) 45%,rgba(10,10,10,.55) 100%),linear-gradient(0deg,rgba(10,10,10,.9) 0%,rgba(10,10,10,0) 40%)}
+.bg.dk:after{background:linear-gradient(90deg,rgba(228,255,26,.97) 0%,rgba(228,255,26,.9) 50%,rgba(228,255,26,.35) 100%)}
+.bg.dk{filter:grayscale(1) contrast(1.1)}
 /* News */
 .kat{position:absolute;left:96px;top:150px;font:800 34px BC,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#000;background:var(--y);padding:6px 18px 4px}
 .ti{position:absolute;left:96px;top:236px;width:1120px;font:400 128px/0.98 Anton,sans-serif;text-transform:uppercase}
@@ -104,16 +111,20 @@ function ticker(){const N=(cfg&&cfg.news)||[];const box=document.getElementById(
 setInterval(ticker,7000);
 // Folien
 const WD=['So','Mo','Di','Mi','Do','Fr','Sa'];
-function slideNews(n){return`<div class="bar"></div><div class="in"><div class="ghost">${esc(n.kat)}</div><div class="hatch"></div>
+const BG={'ski alpin':'ski','ski':'ski','langlauf':'ski','biathlon':'ski','eishockey':'eishockey','unihockey':'unihockey','fussball':'fussball','tennis':'tennis','handball':'handball','leichtathletik':'leichtathletik','laufen':'leichtathletik'};
+function bgFor(n){const k=(n.bild||BG[String(n.kat||'').toLowerCase()]||'sport');return k.includes('/')?k:'media/bg/'+k+'.jpg';}
+function bgHtml(src,cls){return `<div class="bg ${cls||''}" data-src="${esc(src)}"></div>`;}
+function bgLoad(el){el.querySelectorAll('.bg[data-src]').forEach(b=>{const i=new Image();i.onload=()=>{b.style.backgroundImage=`url("${b.dataset.src}")`;b.classList.add('ok')};i.src=b.dataset.src;});}
+function slideNews(n){return`${bgHtml(bgFor(n))}<div class="bar"></div><div class="in"><div class="ghost">${esc(n.kat)}</div><div class="hatch"></div>
  <div class="kat">${esc(n.kat)}</div><div class="ti">${esc(n.titel)}</div><div class="tx">${esc(n.text)}</div>
  ${n.zahl?`<div class="big"><div class="z">${esc(n.zahl)}</div><div class="zl">${esc(n.zahl_lab||'')}</div></div>`:''}
  <div class="src"><b>HUB10 SPORT</b>Quelle: ${esc(n.quelle||'')} · ${esc(cfg.stand||'')}</div></div>`;}
 function slideWx(){if(!wx||!wx.daily)return null;const c=wx.current,d=wx.daily,g=wgrp(c.weather_code);
  const days=d.time.map((t,i)=>{const dt=new Date(t+'T12:00:00');return`<div class="wd">${icon(wgrp(d.weather_code[i]))}<div><div class="n">${i===0?'Heute':WD[dt.getDay()]}</div><div class="r">${Math.round(d.temperature_2m_max[i])}°<span>${Math.round(d.temperature_2m_min[i])}°</span></div></div></div>`}).join('');
- return`<div class="bar"></div><div class="in"><div class="ghost">Wetter</div><div class="hatch"></div><div class="wt-h">WETTER WEINFELDEN</div>
+ return`${bgHtml('media/bg/wetter.jpg')}<div class="bar"></div><div class="in"><div class="ghost">Wetter</div><div class="hatch"></div><div class="wt-h">WETTER WEINFELDEN</div>
  <div class="wt-now">${icon(g)}<div class="t">${Math.round(c.temperature_2m)}°</div><div class="d">${WTX[g]}<small>Jetzt · Max ${Math.round(d.temperature_2m_max[0])}° / Min ${Math.round(d.temperature_2m_min[0])}°</small></div></div>
  <div class="wt-days">${days}</div></div>`;}
-function slideDanke(k){return`<div class="dk"><div class="in"><div class="ghost">HUB10</div><div class="hb"></div><img class="lg" src="assets/logo.svg"><div class="qv"><img src="quivelda.png" alt="CrossFit Quivelda"></div><div class="g">${esc(k.gross)}</div><div class="k">${esc(k.klein)}</div></div></div>`;}
+function slideDanke(k){return`<div class="dk">${k.bild?bgHtml(k.bild,'dk'):''}<div class="in"><div class="ghost">HUB10</div><div class="hb"></div><img class="lg" src="assets/logo.svg"><div class="qv"><img src="quivelda.png" alt="CrossFit Quivelda"></div><div class="g">${esc(k.gross)}</div><div class="k">${esc(k.klein)}</div></div></div>`;}
 function playlist(){const N=(cfg&&cfg.news)||[],D=(cfg&&cfg.danke)||[],E=(cfg&&cfg.eigene)||[];const P=[];let di=0,ei=0;
  N.forEach((n,i)=>{P.push({k:'news',n,dur:13});
   if(i%2===1)P.push({k:'wx',dur:12});
@@ -133,7 +144,7 @@ function show(){clearTimeout(timer);if(!cfg){timer=setTimeout(show,3000);return;
  else{if(!html){timer=setTimeout(show,50);return;}el.innerHTML=html;timer=setTimeout(show,it.dur*1000);}
  document.body.classList.toggle('isdk',it.k==='dk');
  document.body.classList.toggle('isvid',it.k==='md');
- document.getElementById('slides').appendChild(el);
+ document.getElementById('slides').appendChild(el); bgLoad(el);
  requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('on')));
  const o=cur;cur=el;if(o){o.classList.remove('on');setTimeout(()=>o.remove(),1000);}
  document.getElementById('dots').innerHTML=PL.map((_,i)=>`<i class="${i===pi-1?'on':''}"></i>`).join('');}
