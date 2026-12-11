@@ -1,38 +1,58 @@
 {
- "version": "2026-12-10-logos",
- "stand": "Donnerstag, 10. Dezember",
+ "version": "2026-12-11-news",
+ "stand": "Freitag, 11. Dezember",
  "news": [
   {
    "kat": "Unihockey",
-   "titel": "Nati direkt im WM-Viertelfinal",
-   "text": "Finnland schlägt Lettland 7:2 – damit zieht die Schweiz als Gruppenzweite ohne Umweg in die Viertelfinals ein.",
-   "zahl": "7:2",
-   "zahl_lab": "Finnland – Lettland",
+   "titel": "Nati im WM-Halbfinal",
+   "text": "In Tampere ringt die Schweiz die Slowakei in der Verlängerung 3:2 nieder. Steiner trifft zum Sieg, am Samstag folgt der Halbfinal.",
+   "zahl": "3:2",
+   "zahl_lab": "n.V. gegen Slowakei",
    "quelle": "SRF Sport"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "Nati schlägt Schweden 5:2",
+   "text": "Starker Auftakt in die Euro Hockey Tour in Zürich. Am Samstag wartet Tschechien, am Sonntag Weltmeister Finnland.",
+   "zahl": "5:2",
+   "zahl_lab": "Schweiz – Schweden",
+   "quelle": "watson / Keystone-SDA",
+   "bild": "media/news/2026-12-11_2.jpg",
+   "credit": "Foto: Albinfo / Wikimedia Commons, CC BY 4.0"
   },
   {
    "kat": "Ski alpin",
-   "titel": "Speed-Wochenende in Beaver Creek",
-   "text": "Die Frauen fahren in Colorado um die ersten Abfahrtspunkte. Priska Ming-Nufer gibt nach ihrer Verletzung ihr Comeback.",
-   "zahl": "USA",
-   "zahl_lab": "Beaver Creek",
-   "quelle": "SRF Sport"
+   "titel": "Abfahrt der Frauen in Beaver Creek",
+   "text": "Heute Abend steht in Colorado die erste Weltcup-Abfahrt des Wochenendes an. Start ist um 19 Uhr Schweizer Zeit.",
+   "zahl": "19:00",
+   "zahl_lab": "Abfahrt Beaver Creek",
+   "quelle": "SRF Sport",
+   "bild": "media/news/2026-12-11_3.jpg",
+   "credit": "Foto: Rudi Riet / Wikimedia Commons, CC BY-SA 2.0"
   },
   {
-   "kat": "Tennis",
-   "titel": "Schweizer Meisterschaften in Biel",
-   "text": "Bis Sonntag spielen die besten Schweizerinnen und Schweizer um die nationalen Titel der Aktiven.",
-   "zahl": "9.–13.",
-   "zahl_lab": "Dezember, Biel",
-   "quelle": "Swiss Tennis"
+   "kat": "Springreiten",
+   "titel": "Fuchs gewinnt in Genf",
+   "text": "Martin Fuchs holt sich am CHI Genf die Trophée de Genève zum zweiten Mal. Edouard Schmitz macht den Schweizer Doppelerfolg perfekt.",
+   "zahl": "1.",
+   "zahl_lab": "Trophée de Genève",
+   "quelle": "watson / Keystone-SDA"
   },
   {
-   "kat": "Handball",
-   "titel": "Kriens-Luzern bleibt das Mass",
-   "text": "Nach 14 Runden führt Kriens-Luzern die NLA mit dem Punktemaximum an, Kadetten Schaffhausen folgt mit vier Punkten Rückstand.",
-   "zahl": "28",
-   "zahl_lab": "Punkte aus 14 Spielen",
-   "quelle": "SRF Sport"
+   "kat": "Skicross",
+   "titel": "Fanny Smith auf dem Podest",
+   "text": "Zum Weltcup-Auftakt in Val Thorens fährt die Waadtländerin aufs Podest. Bei den Männern wird Sandro Lohner Vierter.",
+   "zahl": "Podest",
+   "zahl_lab": "Weltcup Val Thorens",
+   "quelle": "watson / Keystone-SDA"
+  },
+  {
+   "kat": "Biathlon",
+   "titel": "Gasparin in den Top 10",
+   "text": "Aita Gasparin läuft im Sprint von Le Grand-Bornand auf Rang 10. Amy Baserga wird 14., Lea Meier 18.",
+   "zahl": "10.",
+   "zahl_lab": "Sprint Le Grand-Bornand",
+   "quelle": "watson / Keystone-SDA"
   }
  ],
  "danke": [
