@@ -1,58 +1,50 @@
 {
- "version": "2026-12-11-news",
- "stand": "Freitag, 11. Dezember",
+ "version": "2026-12-12-news",
+ "stand": "Samstag, 12. Dezember",
  "news": [
   {
+   "kat": "Ski alpin",
+   "titel": "Odermatt greift in Val d'Isère an",
+   "text": "Heute steht der Riesenslalom auf dem Programm, morgen der Slalom. Odermatt liegt im Gesamtweltcup nur 8 Punkte hinter Leader Braathen.",
+   "zahl": "10:00",
+   "zahl_lab": "1. Lauf RS Val d'Isère",
+   "quelle": "Blick"
+  },
+  {
    "kat": "Unihockey",
-   "titel": "Nati im WM-Halbfinal",
-   "text": "In Tampere ringt die Schweiz die Slowakei in der Verlängerung 3:2 nieder. Steiner trifft zum Sieg, am Samstag folgt der Halbfinal.",
-   "zahl": "3:2",
-   "zahl_lab": "n.V. gegen Slowakei",
-   "quelle": "SRF Sport"
+   "titel": "WM-Halbfinal gegen Schweden",
+   "text": "Nach dem Krimi gegen die Slowakei trifft die Nati in Tampere heute Abend auf Rekordweltmeister Schweden. Es geht um den Finaleinzug.",
+   "zahl": "18:45",
+   "zahl_lab": "Halbfinal in Tampere",
+   "quelle": "swiss unihockey / SRF Sport"
   },
   {
    "kat": "Eishockey",
-   "titel": "Nati schlägt Schweden 5:2",
-   "text": "Starker Auftakt in die Euro Hockey Tour in Zürich. Am Samstag wartet Tschechien, am Sonntag Weltmeister Finnland.",
-   "zahl": "5:2",
-   "zahl_lab": "Schweiz – Schweden",
-   "quelle": "watson / Keystone-SDA",
+   "titel": "Nati heute gegen Tschechien",
+   "text": "Nach dem 5:2 gegen Schweden geht es an den Swiss Ice Hockey Games in Zürich weiter. Am Sonntag um 15:45 Uhr folgt Finnland.",
+   "zahl": "18:00",
+   "zahl_lab": "Schweiz – Tschechien",
+   "quelle": "SIHF / blue News",
    "bild": "media/news/2026-12-11_2.jpg",
    "credit": "Foto: Albinfo / Wikimedia Commons, CC BY 4.0"
   },
   {
+   "kat": "Langlauf",
+   "titel": "Teamsprint-Podest in Davos",
+   "text": "Janik Riebli und Valerio Grond laufen beim Heim-Weltcup auf Rang 3. Bei den Frauen holen Anja Weber und Alina Meier ihr bestes Teamsprint-Resultat.",
+   "zahl": "3.",
+   "zahl_lab": "Teamsprint Davos",
+   "quelle": "SRF Sport"
+  },
+  {
    "kat": "Ski alpin",
-   "titel": "Abfahrt der Frauen in Beaver Creek",
-   "text": "Heute Abend steht in Colorado die erste Weltcup-Abfahrt des Wochenendes an. Start ist um 19 Uhr Schweizer Zeit.",
-   "zahl": "19:00",
-   "zahl_lab": "Abfahrt Beaver Creek",
+   "titel": "Zweite Chance in Beaver Creek",
+   "text": "In der ersten Abfahrt war Corinne Suter als beste Schweizerin 13. Heute folgt die zweite Abfahrt, am Sonntag ein Super-G.",
+   "zahl": "13.",
+   "zahl_lab": "Suter, 1. Abfahrt",
    "quelle": "SRF Sport",
    "bild": "media/news/2026-12-11_3.jpg",
    "credit": "Foto: Rudi Riet / Wikimedia Commons, CC BY-SA 2.0"
-  },
-  {
-   "kat": "Springreiten",
-   "titel": "Fuchs gewinnt in Genf",
-   "text": "Martin Fuchs holt sich am CHI Genf die Trophée de Genève zum zweiten Mal. Edouard Schmitz macht den Schweizer Doppelerfolg perfekt.",
-   "zahl": "1.",
-   "zahl_lab": "Trophée de Genève",
-   "quelle": "watson / Keystone-SDA"
-  },
-  {
-   "kat": "Skicross",
-   "titel": "Fanny Smith auf dem Podest",
-   "text": "Zum Weltcup-Auftakt in Val Thorens fährt die Waadtländerin aufs Podest. Bei den Männern wird Sandro Lohner Vierter.",
-   "zahl": "Podest",
-   "zahl_lab": "Weltcup Val Thorens",
-   "quelle": "watson / Keystone-SDA"
-  },
-  {
-   "kat": "Biathlon",
-   "titel": "Gasparin in den Top 10",
-   "text": "Aita Gasparin läuft im Sprint von Le Grand-Bornand auf Rang 10. Amy Baserga wird 14., Lea Meier 18.",
-   "zahl": "10.",
-   "zahl_lab": "Sprint Le Grand-Bornand",
-   "quelle": "watson / Keystone-SDA"
   }
  ],
  "danke": [
