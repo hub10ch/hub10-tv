@@ -1,9 +1,9 @@
 {
- "version": "2026-12-08-1",
+ "version": "2026-12-13-1",
  "days": {
   "mo": [
    {
-    "src": "media/2026-12-07_Mo_Lounge.png",
+    "src": "media/2026-12-14_Mo_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
@@ -31,7 +31,7 @@
   ],
   "di": [
    {
-    "src": "media/2026-12-08_Di_Lounge.png",
+    "src": "media/2026-12-15_Di_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
@@ -59,7 +59,7 @@
   ],
   "mi": [
    {
-    "src": "media/2026-12-09_Mi_Lounge.png",
+    "src": "media/2026-12-16_Mi_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
@@ -87,7 +87,7 @@
   ],
   "do": [
    {
-    "src": "media/2026-12-10_Do_Lounge.png",
+    "src": "media/2026-12-17_Do_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
@@ -115,7 +115,7 @@
   ],
   "fr": [
    {
-    "src": "media/2026-12-11_Fr_Lounge.png",
+    "src": "media/2026-12-18_Fr_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
@@ -143,7 +143,7 @@
   ],
   "sa": [
    {
-    "src": "media/2026-12-12_Sa_Lounge.png",
+    "src": "media/2026-12-19_Sa_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
@@ -171,7 +171,7 @@
   ],
   "so": [
    {
-    "src": "media/2026-12-13_So_Lounge.png",
+    "src": "media/2026-12-20_So_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
