@@ -1,54 +1,66 @@
 {
- "version": "2026-12-13-news",
- "stand": "Sonntag, 13. Dezember",
+ "version": "2026-12-14-news",
+ "stand": "Montag, 14. Dezember",
  "news": [
   {
-   "kat": "Ski alpin",
-   "titel": "Meillard Zweiter in Val d'Isère",
-   "text": "Loïc Meillard fährt im Riesenslalom nur 0,44 s hinter Pinheiro Braathen aufs Podest, Odermatt wird Sechster. Heute folgt der Slalom.",
-   "zahl": "2.",
-   "zahl_lab": "RS Val d'Isère",
+   "kat": "Biathlon",
+   "titel": "Baserga auf dem Podest",
+   "text": "Amy Baserga läuft im Massenstart von Le Grand-Bornand mit nur einem Fehlschuss auf Rang 3 – ihr zweiter Weltcup-Podestplatz.",
+   "zahl": "3.",
+   "zahl_lab": "Massenstart Le Grand-Bornand",
    "quelle": "SRF Sport",
-   "bild": "media/news/2026-12-13_1.jpg",
-   "credit": "Foto: Jmex / Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "kat": "Unihockey",
-   "titel": "Nati spielt heute um WM-Bronze",
-   "text": "Nach dem 2:7 im Halbfinal gegen Schweden trifft die Schweiz in Tampere auf Finnland. Es wäre die erste WM-Medaille seit 2018.",
-   "zahl": "13:00",
-   "zahl_lab": "Schweiz – Finnland",
-   "quelle": "SRF Sport / blue News",
-   "bild": "media/news/2026-12-13_2.jpg",
-   "credit": "Foto: kallerna / Wikimedia Commons, CC BY-SA 4.0"
+   "bild": "media/news/2026-12-14_1.jpg",
+   "credit": "Foto: Shev123 / Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "kat": "Eishockey",
-   "titel": "1:3 gegen Tschechien",
-   "text": "Simon Knak trifft an den Swiss Ice Hockey Games in Zürich für die Nati. Zum Turnierabschluss wartet heute um 15:45 Uhr Finnland.",
-   "zahl": "1:3",
-   "zahl_lab": "Schweiz – Tschechien",
-   "quelle": "SwissHabs / Tages-Anzeiger",
+   "titel": "Nati schlägt Finnland 4:3",
+   "text": "Zum Abschluss des Heimturniers in Zürich trifft Denis Malgin in der Verlängerung. Die Schweiz holt zwei Siege aus drei Spielen.",
+   "zahl": "4:3",
+   "zahl_lab": "Schweiz – Finnland n.V.",
+   "quelle": "nau.ch / Bote der Urschweiz",
    "bild": "media/news/2026-12-11_2.jpg",
    "credit": "Foto: Albinfo / Wikimedia Commons, CC BY 4.0"
   },
   {
    "kat": "Ski alpin",
-   "titel": "Suter Sechste in Beaver Creek",
-   "text": "Corinne Suter ist in der zweiten Abfahrt erneut beste Schweizerin, Cornelia Hütter siegt wieder. Heute steht der erste Super-G der Saison an.",
+   "titel": "Suter Sechste, Grob Achte",
+   "text": "Im Super-G von Beaver Creek fährt Stefanie Grob auf Rang 8, ihr bestes Weltcup-Resultat. Corinne Suter wird Sechste, Goggia siegt.",
    "zahl": "6.",
-   "zahl_lab": "Suter, 2. Abfahrt",
-   "quelle": "Keystone-SDA / Bote der Urschweiz",
+   "zahl_lab": "Suter, Super-G Beaver Creek",
+   "quelle": "nau.ch",
    "bild": "media/news/2026-12-11_3.jpg",
    "credit": "Foto: Rudi Riet / Wikimedia Commons, CC BY-SA 2.0"
   },
   {
-   "kat": "Langlauf",
-   "titel": "Vier Schweizer in den Top 10",
-   "text": "Im Sprint von Davos wird Valerio Grond Sechster, dahinter folgen Riebli, Alder und Näff. Heute steht noch ein Massenstart über 5 km an.",
-   "zahl": "6.",
-   "zahl_lab": "Grond, Sprint Davos",
-   "quelle": "Blick"
+   "kat": "Fussball",
+   "titel": "Lugano wieder an der Spitze",
+   "text": "Mit einem 2:1 gegen Thun überholt Lugano die Young Boys wieder, die am Samstag Lausanne 5:1 geschlagen hatten. Zwei Punkte Vorsprung.",
+   "zahl": "42",
+   "zahl_lab": "Punkte Lugano",
+   "quelle": "nau.ch / blue News",
+   "bild": "media/news/2026-12-14_4.jpg",
+   "credit": "Foto: Vincenzo.togni / Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "kat": "Unihockey",
+   "titel": "Nati an der WM Vierte",
+   "text": "Im Bronzespiel von Tampere unterliegt die Schweiz Finnland 4:6. Jan Zaugg trifft doppelt, die Aufholjagd kommt zu spät.",
+   "zahl": "4:6",
+   "zahl_lab": "Schweiz – Finnland",
+   "quelle": "unihockey.ch / watson",
+   "bild": "media/news/2026-12-13_2.jpg",
+   "credit": "Foto: kallerna / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "kat": "Ski alpin",
+   "titel": "Speed-Woche in Gröden",
+   "text": "Auf der Saslong stehen ab Donnerstag zwei Abfahrten und ein Super-G der Männer an – inklusive Ersatzrennen für Beaver Creek.",
+   "zahl": "17.12.",
+   "zahl_lab": "Start Gröden",
+   "quelle": "Val Gardena (offiziell)",
+   "bild": "media/news/2026-12-14_6.jpg",
+   "credit": "Foto: Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0"
   }
  ],
  "danke": [
