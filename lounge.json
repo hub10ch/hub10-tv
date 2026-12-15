@@ -1,5 +1,5 @@
 {
- "version": "2026-12-13-1",
+ "version": "2026-12-15-tausch",
  "days": {
   "mo": [
    {
@@ -171,7 +171,7 @@
   ],
   "so": [
    {
-    "src": "media/2026-12-20_So_Lounge.png",
+    "src": "media/2026-12-20_So_Lounge.png?v=2",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
