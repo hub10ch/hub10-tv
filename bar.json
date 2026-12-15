@@ -1,7 +1,25 @@
 {
- "version": "2026-12-14-news",
- "stand": "Montag, 14. Dezember",
+ "version": "2026-12-15-news",
+ "stand": "Dienstag, 15. Dezember",
  "news": [
+  {
+   "kat": "Eishockey",
+   "titel": "Hischier ist NHL-Star der Woche",
+   "text": "Neun Skorerpunkte in drei Spielen: Nico Hischier wird zum besten NHL-Spieler der Woche gewählt. Timo Meier und Jonas Siegenthaler glänzen ebenfalls.",
+   "zahl": "9",
+   "zahl_lab": "Punkte in 3 Spielen",
+   "quelle": "NHL.com / Blick"
+  },
+  {
+   "kat": "Ski alpin",
+   "titel": "Speed-Woche in Gröden",
+   "text": "Auf der Saslong stehen ab Donnerstag zwei Abfahrten und ein Super-G der Männer an – inklusive Ersatzrennen für Beaver Creek.",
+   "zahl": "17.12.",
+   "zahl_lab": "Start Gröden",
+   "quelle": "Val Gardena (offiziell)",
+   "bild": "media/news/2026-12-14_6.jpg",
+   "credit": "Foto: Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0"
+  },
   {
    "kat": "Biathlon",
    "titel": "Baserga auf dem Podest",
@@ -11,6 +29,16 @@
    "quelle": "SRF Sport",
    "bild": "media/news/2026-12-14_1.jpg",
    "credit": "Foto: Shev123 / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "kat": "Fussball",
+   "titel": "Sion schlägt Basel 3:2",
+   "text": "Im Tourbillon gewinnt Sion ein spektakuläres Spiel gegen den FCB und festigt Rang 3. Lugano führt weiter vor YB.",
+   "zahl": "3:2",
+   "zahl_lab": "Sion – Basel",
+   "quelle": "Blick",
+   "bild": "media/news/2026-12-15_4.jpg",
+   "credit": "Foto: Espandero / Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "kat": "Eishockey",
@@ -23,26 +51,6 @@
    "credit": "Foto: Albinfo / Wikimedia Commons, CC BY 4.0"
   },
   {
-   "kat": "Ski alpin",
-   "titel": "Suter Sechste, Grob Achte",
-   "text": "Im Super-G von Beaver Creek fährt Stefanie Grob auf Rang 8, ihr bestes Weltcup-Resultat. Corinne Suter wird Sechste, Goggia siegt.",
-   "zahl": "6.",
-   "zahl_lab": "Suter, Super-G Beaver Creek",
-   "quelle": "nau.ch",
-   "bild": "media/news/2026-12-11_3.jpg",
-   "credit": "Foto: Rudi Riet / Wikimedia Commons, CC BY-SA 2.0"
-  },
-  {
-   "kat": "Fussball",
-   "titel": "Lugano wieder an der Spitze",
-   "text": "Mit einem 2:1 gegen Thun überholt Lugano die Young Boys wieder, die am Samstag Lausanne 5:1 geschlagen hatten. Zwei Punkte Vorsprung.",
-   "zahl": "42",
-   "zahl_lab": "Punkte Lugano",
-   "quelle": "nau.ch / blue News",
-   "bild": "media/news/2026-12-14_4.jpg",
-   "credit": "Foto: Vincenzo.togni / Wikimedia Commons, CC BY 4.0"
-  },
-  {
    "kat": "Unihockey",
    "titel": "Nati an der WM Vierte",
    "text": "Im Bronzespiel von Tampere unterliegt die Schweiz Finnland 4:6. Jan Zaugg trifft doppelt, die Aufholjagd kommt zu spät.",
@@ -51,16 +59,6 @@
    "quelle": "unihockey.ch / watson",
    "bild": "media/news/2026-12-13_2.jpg",
    "credit": "Foto: kallerna / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "kat": "Ski alpin",
-   "titel": "Speed-Woche in Gröden",
-   "text": "Auf der Saslong stehen ab Donnerstag zwei Abfahrten und ein Super-G der Männer an – inklusive Ersatzrennen für Beaver Creek.",
-   "zahl": "17.12.",
-   "zahl_lab": "Start Gröden",
-   "quelle": "Val Gardena (offiziell)",
-   "bild": "media/news/2026-12-14_6.jpg",
-   "credit": "Foto: Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0"
   }
  ],
  "danke": [
