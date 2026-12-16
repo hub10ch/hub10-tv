@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16-handtuch",
+ "version": "2026-12-16-ohne-handtuch",
  "days": {
   "mo": [
    {
@@ -7,12 +7,6 @@
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
-   },
-   {
-    "src": "media/handtuch.jpg",
-    "type": "image",
-    "dur": 15,
-    "name": "Handtücher"
    },
    {
     "src": "media/intro.mp4",
@@ -43,12 +37,6 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
-    "type": "image",
-    "dur": 15,
-    "name": "Handtücher"
-   },
-   {
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
@@ -75,12 +63,6 @@
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
-   },
-   {
-    "src": "media/handtuch.jpg",
-    "type": "image",
-    "dur": 15,
-    "name": "Handtücher"
    },
    {
     "src": "media/intro.mp4",
@@ -111,12 +93,6 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
-    "type": "image",
-    "dur": 15,
-    "name": "Handtücher"
-   },
-   {
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
@@ -143,12 +119,6 @@
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
-   },
-   {
-    "src": "media/handtuch.jpg",
-    "type": "image",
-    "dur": 15,
-    "name": "Handtücher"
    },
    {
     "src": "media/intro.mp4",
@@ -179,12 +149,6 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
-    "type": "image",
-    "dur": 15,
-    "name": "Handtücher"
-   },
-   {
     "src": "media/intro.mp4",
     "type": "video",
     "dur": 29,
@@ -211,12 +175,6 @@
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
-   },
-   {
-    "src": "media/handtuch.jpg",
-    "type": "image",
-    "dur": 15,
-    "name": "Handtücher"
    },
    {
     "src": "media/intro.mp4",
