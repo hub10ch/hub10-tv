@@ -208,4 +208,11 @@ function thanksScreen(p,n){
 window.addEventListener('resize',scale);
 document.fonts.ready.then(()=>{scale(); tick(); setInterval(tick,1000);});
 scale();
-</script></body></html>
+</script><script>/* HUB10: neue Version der Seite selbst nachladen (alle 5 Min pruefen) */
+(function(){if(location.protocol.indexOf('http')!==0)return;
+function hs(t){let h=0;for(let i=0;i<t.length;i++){h=(h*31+t.charCodeAt(i))|0}return t.length+':'+h}
+async function cur(){try{const r=await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)return null;return hs(await r.text())}catch(e){return null}}
+let base=null;cur().then(x=>base=x);
+setInterval(async()=>{const x=await cur();if(base&&x&&x!==base)location.reload();},300000);})();
+</script>
+</body></html>
