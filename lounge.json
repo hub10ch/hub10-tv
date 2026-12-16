@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16-handtuch-live",
+ "version": "2026-12-16-handtuch-foto",
  "days": {
   "mo": [
    {
@@ -9,9 +9,9 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
+    "src": "media/handtuch2.jpg",
     "type": "image",
-    "dur": 15,
+    "dur": 20,
     "name": "Handtücher"
    },
    {
@@ -43,9 +43,9 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
+    "src": "media/handtuch2.jpg",
     "type": "image",
-    "dur": 15,
+    "dur": 20,
     "name": "Handtücher"
    },
    {
@@ -77,9 +77,9 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
+    "src": "media/handtuch2.jpg",
     "type": "image",
-    "dur": 15,
+    "dur": 20,
     "name": "Handtücher"
    },
    {
@@ -111,9 +111,9 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
+    "src": "media/handtuch2.jpg",
     "type": "image",
-    "dur": 15,
+    "dur": 20,
     "name": "Handtücher"
    },
    {
@@ -145,9 +145,9 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
+    "src": "media/handtuch2.jpg",
     "type": "image",
-    "dur": 15,
+    "dur": 20,
     "name": "Handtücher"
    },
    {
@@ -179,9 +179,9 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
+    "src": "media/handtuch2.jpg",
     "type": "image",
-    "dur": 15,
+    "dur": 20,
     "name": "Handtücher"
    },
    {
@@ -213,9 +213,9 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/handtuch.jpg",
+    "src": "media/handtuch2.jpg",
     "type": "image",
-    "dur": 15,
+    "dur": 20,
     "name": "Handtücher"
    },
    {
