@@ -1,9 +1,11 @@
 {
- "version": "2026-12-10-8",
+ "version": "2026-12-16-laufschrift-handtuch",
  "laufschrift": {
   "eingang": [
    "Strassenschuhe bitte hier ausziehen",
-   "Please take off your street shoes here"
+   "Please take off your street shoes here",
+   "Handtuch nehmen – nach dem Training in den Wäschekorb",
+   "Grab a towel – after training into the laundry basket"
   ]
  },
  "hinweise": [
