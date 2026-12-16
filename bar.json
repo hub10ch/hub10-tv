@@ -1,64 +1,60 @@
 {
- "version": "2026-12-15-news",
- "stand": "Dienstag, 15. Dezember",
+ "version": "2026-12-16-news",
+ "stand": "Mittwoch, 16. Dezember",
  "news": [
   {
-   "kat": "Eishockey",
-   "titel": "Hischier ist NHL-Star der Woche",
-   "text": "Neun Skorerpunkte in drei Spielen: Nico Hischier wird zum besten NHL-Spieler der Woche gewählt. Timo Meier und Jonas Siegenthaler glänzen ebenfalls.",
-   "zahl": "9",
-   "zahl_lab": "Punkte in 3 Spielen",
-   "quelle": "NHL.com / Blick"
-  },
-  {
    "kat": "Ski alpin",
-   "titel": "Speed-Woche in Gröden",
-   "text": "Auf der Saslong stehen ab Donnerstag zwei Abfahrten und ein Super-G der Männer an – inklusive Ersatzrennen für Beaver Creek.",
-   "zahl": "17.12.",
-   "zahl_lab": "Start Gröden",
-   "quelle": "Val Gardena (offiziell)",
+   "titel": "Manser Zweiter im Gröden-Training",
+   "text": "Im ersten Training auf der Saslong fährt Sandro Manser auf Rang 2, Alexis Monney wird Vierter. Odermatt lässt es locker angehen. Morgen folgt die erste Abfahrt.",
+   "zahl": "2.",
+   "zahl_lab": "1. Training Gröden",
+   "quelle": "nau.ch",
    "bild": "media/news/2026-12-14_6.jpg",
    "credit": "Foto: Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0"
   },
   {
-   "kat": "Biathlon",
-   "titel": "Baserga auf dem Podest",
-   "text": "Amy Baserga läuft im Massenstart von Le Grand-Bornand mit nur einem Fehlschuss auf Rang 3 – ihr zweiter Weltcup-Podestplatz.",
-   "zahl": "3.",
-   "zahl_lab": "Massenstart Le Grand-Bornand",
-   "quelle": "SRF Sport",
-   "bild": "media/news/2026-12-14_1.jpg",
-   "credit": "Foto: Shev123 / Wikimedia Commons, CC BY-SA 3.0"
+   "kat": "Eishockey",
+   "titel": "Volle NL-Runde heute Abend",
+   "text": "Alle 14 Teams im Einsatz: Leader ZSC gastiert in Genf, Bern empfängt Lugano und Davos spielt gegen die SCL Tigers.",
+   "zahl": "19:45",
+   "zahl_lab": "7 Spiele National League",
+   "quelle": "hockeyfans.ch"
   },
   {
-   "kat": "Fussball",
-   "titel": "Sion schlägt Basel 3:2",
-   "text": "Im Tourbillon gewinnt Sion ein spektakuläres Spiel gegen den FCB und festigt Rang 3. Lugano führt weiter vor YB.",
-   "zahl": "3:2",
-   "zahl_lab": "Sion – Basel",
-   "quelle": "Blick",
-   "bild": "media/news/2026-12-15_4.jpg",
-   "credit": "Foto: Espandero / Wikimedia Commons, CC BY-SA 4.0"
+   "kat": "Ski alpin",
+   "titel": "Speed-Weekend in St. Moritz",
+   "text": "Die Frauen fahren am Freitag und Samstag je einen Super-G auf der Corviglia, am Sonntag folgt ein Riesenslalom. Heimrennen für das Swiss-Ski-Team.",
+   "zahl": "18.12.",
+   "zahl_lab": "1. Super-G St. Moritz",
+   "quelle": "watson"
+  },
+  {
+   "kat": "Snowboard",
+   "titel": "Parallelslalom-Weltcup in Davos",
+   "text": "Am Samstag fahren die besten Alpin-Snowboarder am Bolgen um Weltcuppunkte. Start ist um 11 Uhr, der Eintritt ist gratis.",
+   "zahl": "19.12.",
+   "zahl_lab": "Weltcup Davos, Bolgen",
+   "quelle": "Snowboard Weltcup Davos (offiziell)",
+   "bild": "media/news/2026-12-16_4.jpg",
+   "credit": "Foto: Sabrina Schreiber / Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "kat": "Eishockey",
-   "titel": "Nati schlägt Finnland 4:3",
-   "text": "Zum Abschluss des Heimturniers in Zürich trifft Denis Malgin in der Verlängerung. Die Schweiz holt zwei Siege aus drei Spielen.",
-   "zahl": "4:3",
-   "zahl_lab": "Schweiz – Finnland n.V.",
-   "quelle": "nau.ch / Bote der Urschweiz",
-   "bild": "media/news/2026-12-11_2.jpg",
-   "credit": "Foto: Albinfo / Wikimedia Commons, CC BY 4.0"
+   "titel": "Hischier ist NHL-Spieler der Woche",
+   "text": "Fünf Tore und vier Assists in drei Spielen: Der Devils-Captain wird von der NHL als bester Spieler der Woche ausgezeichnet.",
+   "zahl": "9",
+   "zahl_lab": "Punkte in 3 Spielen",
+   "quelle": "SRF Sport",
+   "bild": "media/news/2026-12-16_5.jpg",
+   "credit": "Foto: Pacmanghostx / Wikimedia Commons, CC BY-SA 3.0"
   },
   {
-   "kat": "Unihockey",
-   "titel": "Nati an der WM Vierte",
-   "text": "Im Bronzespiel von Tampere unterliegt die Schweiz Finnland 4:6. Jan Zaugg trifft doppelt, die Aufholjagd kommt zu spät.",
-   "zahl": "4:6",
-   "zahl_lab": "Schweiz – Finnland",
-   "quelle": "unihockey.ch / watson",
-   "bild": "media/news/2026-12-13_2.jpg",
-   "credit": "Foto: kallerna / Wikimedia Commons, CC BY-SA 4.0"
+   "kat": "Fussball",
+   "titel": "Lugano wieder an der Spitze",
+   "text": "Mit einem 2:1-Sieg in Thun übernimmt Lugano erneut die Tabellenführung der Super League. Am Wochenende steht die letzte Runde vor der Winterpause an.",
+   "zahl": "2:1",
+   "zahl_lab": "Thun – Lugano",
+   "quelle": "SRF Sport"
   }
  ],
  "danke": [
