@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16-handtuch-foto",
+ "version": "2026-12-17-fr-wod",
  "days": {
   "mo": [
    {
@@ -139,7 +139,7 @@
   ],
   "fr": [
    {
-    "src": "media/2026-12-18_Fr_Lounge.png",
+    "src": "media/2026-12-18_Fr_Lounge.png?v=2",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
