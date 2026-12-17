@@ -1,32 +1,50 @@
 {
- "version": "2026-12-16-news",
- "stand": "Mittwoch, 16. Dezember",
+ "version": "2026-12-17-news",
+ "stand": "Donnerstag, 17. Dezember",
  "news": [
   {
    "kat": "Ski alpin",
-   "titel": "Manser Zweiter im Gröden-Training",
-   "text": "Im ersten Training auf der Saslong fährt Sandro Manser auf Rang 2, Alexis Monney wird Vierter. Odermatt lässt es locker angehen. Morgen folgt die erste Abfahrt.",
-   "zahl": "2.",
-   "zahl_lab": "1. Training Gröden",
-   "quelle": "nau.ch",
+   "titel": "Gröden-Klassiker heute um 12 Uhr",
+   "text": "Wegen schlechter Wetterprognosen wird die grosse Saslong-Abfahrt vorgezogen. Im letzten Training fuhr Monney auf Rang 2, Odermatt auf Rang 4.",
+   "zahl": "12:00",
+   "zahl_lab": "Abfahrt Gröden",
+   "quelle": "Blick",
    "bild": "media/news/2026-12-14_6.jpg",
    "credit": "Foto: Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "kat": "Eishockey",
-   "titel": "Volle NL-Runde heute Abend",
-   "text": "Alle 14 Teams im Einsatz: Leader ZSC gastiert in Genf, Bern empfängt Lugano und Davos spielt gegen die SCL Tigers.",
-   "zahl": "19:45",
-   "zahl_lab": "7 Spiele National League",
-   "quelle": "hockeyfans.ch"
+   "titel": "Tigers fegen Davos mit 7:1 weg",
+   "text": "Kantersieg der SCL Tigers in Davos. Leader ZSC verliert in Genf 1:3, Bern schlägt Lugano 2:1 und Zug gewinnt 5:2 gegen Biel.",
+   "zahl": "1:7",
+   "zahl_lab": "Davos – SCL Tigers",
+   "quelle": "nau.ch",
+   "bild": "media/news/2026-12-17_2.jpg",
+   "credit": "Foto: snow-world.ch / Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "kat": "Ski alpin",
-   "titel": "Speed-Weekend in St. Moritz",
-   "text": "Die Frauen fahren am Freitag und Samstag je einen Super-G auf der Corviglia, am Sonntag folgt ein Riesenslalom. Heimrennen für das Swiss-Ski-Team.",
+   "titel": "Frauen-Speedrennen in St. Moritz",
+   "text": "Am Freitag und Samstag fahren die Frauen je einen Super-G auf der Corviglia, am Sonntag folgt ein Riesenslalom. Heimrennen für Swiss-Ski.",
    "zahl": "18.12.",
    "zahl_lab": "1. Super-G St. Moritz",
    "quelle": "watson"
+  },
+  {
+   "kat": "Langlauf",
+   "titel": "Riebli hört Ende Saison auf",
+   "text": "Der 28-jährige Sprint-Spezialist beendet nach diesem Winter seine Karriere. Im Weltcup stand er sechsmal auf dem Podest.",
+   "zahl": "6",
+   "zahl_lab": "Weltcup-Podestplätze",
+   "quelle": "SRF Sport"
+  },
+  {
+   "kat": "Handball",
+   "titel": "Kriens-Luzern weiter makellos",
+   "text": "16 Spiele, 16 Siege: Kriens-Luzern dominiert die Meisterschaft. Als Nächstes wartet der Spitzenkampf gegen die Kadetten Schaffhausen.",
+   "zahl": "16/16",
+   "zahl_lab": "Siege in der Liga",
+   "quelle": "SRF Sport"
   },
   {
    "kat": "Snowboard",
@@ -37,24 +55,6 @@
    "quelle": "Snowboard Weltcup Davos (offiziell)",
    "bild": "media/news/2026-12-16_4.jpg",
    "credit": "Foto: Sabrina Schreiber / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "kat": "Eishockey",
-   "titel": "Hischier ist NHL-Spieler der Woche",
-   "text": "Fünf Tore und vier Assists in drei Spielen: Der Devils-Captain wird von der NHL als bester Spieler der Woche ausgezeichnet.",
-   "zahl": "9",
-   "zahl_lab": "Punkte in 3 Spielen",
-   "quelle": "SRF Sport",
-   "bild": "media/news/2026-12-16_5.jpg",
-   "credit": "Foto: Pacmanghostx / Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "kat": "Fussball",
-   "titel": "Lugano wieder an der Spitze",
-   "text": "Mit einem 2:1-Sieg in Thun übernimmt Lugano erneut die Tabellenführung der Super League. Am Wochenende steht die letzte Runde vor der Winterpause an.",
-   "zahl": "2:1",
-   "zahl_lab": "Thun – Lugano",
-   "quelle": "SRF Sport"
   }
  ],
  "danke": [
