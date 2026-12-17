@@ -71,6 +71,14 @@ body.lt #shoe{display:flex}
 .nw .z{font:400 170px/0.9 Anton,Impact,sans-serif;color:var(--y)}
 .nw .zl{margin-top:16px;font:800 22px BC,Arial Narrow,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bbb}
 .nw .cr{position:absolute;right:28px;bottom:12px;font:500 13px Barlow,Arial,sans-serif;color:rgba(255,255,255,.55)}
+
+#shoebig{display:none;margin-top:auto;background:var(--y);color:#000;padding:24px 28px 22px}
+#shoebig svg{width:112px;height:70px;display:block}
+#shoebig .t{margin-top:10px;font:400 62px/0.95 Anton,Impact,sans-serif;text-transform:uppercase;hyphens:manual}
+#shoebig .x{margin-top:12px;font:700 21px/1.3 Barlow,Arial,sans-serif;letter-spacing:.04em}
+body.ein #wx,body.ein #hint,body.ein #dots,body.ein #shoe{display:none!important}
+body.ein #shoebig{display:block}
+body.ein #tick{padding-left:0}
 </style></head><body>
 <div id="stage">
  <div id="media"></div>
@@ -82,11 +90,12 @@ body.lt #shoe{display:flex}
   <div id="wk">HERZLICH</div><div id="wk2">WILLKOMMEN</div>
   <div id="clock">--:--</div><div id="date"></div><div id="wx"></div>
   <div id="hint"></div><div id="dots"></div>
+  <div id="shoebig"><svg viewBox="0 0 64 40"><path fill="#000" d="M3 29v-8c0-4 2-6 6-6h12l8-9c1.5-1.6 3.6-1.7 5.2-.2L45 16c9 2.5 15 5.5 16 10v3c0 3-2 5-5 5H8c-3 0-5-2-5-5z"/><path d="M2 38L62 2" stroke="#000" stroke-width="5"/><path d="M2 38L62 2" stroke="#E4FF1A" stroke-width="1.5"/></svg><div class="t">Strassen&shy;schuhe aus</div><div class="x">Bitte hier ausziehen<br>Please take off your shoes</div></div>
  </div>
 </div>
 <script>
 const DAYS=['so','mo','di','mi','do','fr','sa'];
-const ORT=new URLSearchParams(location.search).get('ort')||'eingang';
+const ORT=new URLSearchParams(location.search).get('ort')||'eingang';if(ORT==='eingang')document.body.classList.add('ein');
 const TZ='Europe/Zurich';
 function zNow(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:TZ,weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));
  return {day:DAYS[['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday)], min:(+p.hour%24)*60+(+p.minute), hm:p.hour%24+':'+p.minute};}
@@ -162,7 +171,19 @@ function show(){clearTimeout(timer);const L=(lounge&&lounge.days&&lounge.days[zN
  // Lounge: nach je 2 eigenen Inhalten eine Sport-News (12 s)
  if(ORT==='lounge'&&cnt>=2){const nw=newsEl(); if(nw){cnt=0; document.getElementById('media').appendChild(nw); requestAnimationFrame(()=>requestAnimationFrame(()=>{nw.classList.add('on');const o=cur;cur=nw;if(o){o.classList.remove('on');setTimeout(()=>o.remove(),900)}})); timer=setTimeout(show,12000); return;}}
  cnt++;
- if(idx>=L.length)idx=0; const it=L[idx++]; let el; const next=()=>show();
+ let it;
+ if(ORT==='eingang'){
+  // Eingang: wichtige Infos (prio) nach je 2 anderen Inhalten, HUB10-Video hoechstens alle 5 Min
+  const isP=x=>x.prio||x.name==='Handtücher';
+  const P=L.filter(isP), N=L.filter(x=>!isP(x));
+  window.__ec=(window.__ec||0); window.__lv=window.__lv||{};
+  if(P.length && window.__ec>=2){ it=P[(window.__pi=(window.__pi||0)+1)%P.length]; window.__ec=0; }
+  else { let tries=0; while(tries<N.length){ if(idx>=N.length)idx=0; const c=N[idx++]; tries++;
+      if(c.type==='video'&&window.__lv[c.src]&&Date.now()-window.__lv[c.src]<300000) continue; it=c; break; }
+    if(!it) it=P[0]||N[0]; window.__ec++; }
+  if(it.type==='video') window.__lv[it.src]=Date.now();
+ } else { if(idx>=L.length)idx=0; it=L[idx++]; }
+ let el; const next=()=>show();
  if(it.type==='video'){el=document.createElement('video');el.muted=true;el.playsInline=true;el.autoplay=true;el.src=(ORT!=='lounge'&&it.hq)?it.hq:it.src;el.onended=next;el.onerror=()=>{timer=setTimeout(next,500)};timer=setTimeout(next,((it.dur||30)+5)*1000);}
  else{el=document.createElement('img');el.src=it.src;el.onerror=()=>{clearTimeout(timer);timer=setTimeout(next,500)};timer=setTimeout(next,(it.dur||15)*1000);}
  el.className='s';document.getElementById('media').appendChild(el);
