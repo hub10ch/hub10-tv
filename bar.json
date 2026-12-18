@@ -1,49 +1,47 @@
 {
- "version": "2026-12-17-news",
- "stand": "Donnerstag, 17. Dezember",
+ "version": "2026-12-18-news",
+ "stand": "Freitag, 18. Dezember",
  "news": [
   {
    "kat": "Ski alpin",
-   "titel": "Gröden-Klassiker heute um 12 Uhr",
-   "text": "Wegen schlechter Wetterprognosen wird die grosse Saslong-Abfahrt vorgezogen. Im letzten Training fuhr Monney auf Rang 2, Odermatt auf Rang 4.",
-   "zahl": "12:00",
-   "zahl_lab": "Abfahrt Gröden",
-   "quelle": "Blick",
+   "titel": "Odermatt Zweiter in Gröden",
+   "text": "Dominik Paris gewinnt die verkürzte Saslong-Abfahrt 16 Hundertstel vor Odermatt. Von Allmen wird Fünfter, Monney Achter.",
+   "zahl": "2.",
+   "zahl_lab": "Odermatt, Abfahrt Gröden",
+   "quelle": "SRF Sport",
    "bild": "media/news/2026-12-14_6.jpg",
    "credit": "Foto: Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0"
   },
   {
-   "kat": "Eishockey",
-   "titel": "Tigers fegen Davos mit 7:1 weg",
-   "text": "Kantersieg der SCL Tigers in Davos. Leader ZSC verliert in Genf 1:3, Bern schlägt Lugano 2:1 und Zug gewinnt 5:2 gegen Biel.",
-   "zahl": "1:7",
-   "zahl_lab": "Davos – SCL Tigers",
-   "quelle": "nau.ch",
-   "bild": "media/news/2026-12-17_2.jpg",
-   "credit": "Foto: snow-world.ch / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "kat": "Ski alpin",
-   "titel": "Frauen-Speedrennen in St. Moritz",
-   "text": "Am Freitag und Samstag fahren die Frauen je einen Super-G auf der Corviglia, am Sonntag folgt ein Riesenslalom. Heimrennen für Swiss-Ski.",
-   "zahl": "18.12.",
-   "zahl_lab": "1. Super-G St. Moritz",
-   "quelle": "watson"
-  },
-  {
-   "kat": "Langlauf",
-   "titel": "Riebli hört Ende Saison auf",
-   "text": "Der 28-jährige Sprint-Spezialist beendet nach diesem Winter seine Karriere. Im Weltcup stand er sechsmal auf dem Podest.",
-   "zahl": "6",
-   "zahl_lab": "Weltcup-Podestplätze",
+   "kat": "Fussball",
+   "titel": "Lugano direkt im Achtelfinal",
+   "text": "Mit einem 2:0 gegen St. Truiden beendet Lugano die Ligaphase der Conference League auf Rang 4 und spart sich die Playoffs.",
+   "zahl": "2:0",
+   "zahl_lab": "Lugano – St. Truiden",
    "quelle": "SRF Sport"
   },
   {
+   "kat": "Ski alpin",
+   "titel": "Super-G-Tag in Gröden und St. Moritz",
+   "text": "Die Männer fahren heute um 12 Uhr einen Super-G auf der Saslong, die Frauen starten auf der Corviglia. Am Samstag folgt die zweite Gröden-Abfahrt.",
+   "zahl": "18.12.",
+   "zahl_lab": "Super-G Männer und Frauen",
+   "quelle": "SRF Sport"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "Kubalik-Hattrick beim Zuger Sieg",
+   "text": "Dominik Kubalik trifft dreimal, Zug schlägt Biel 5:2. Heute Abend spielen unter anderem die SCL Tigers gegen Lausanne.",
+   "zahl": "5:2",
+   "zahl_lab": "Zug – Biel",
+   "quelle": "nau.ch"
+  },
+  {
    "kat": "Handball",
-   "titel": "Kriens-Luzern weiter makellos",
-   "text": "16 Spiele, 16 Siege: Kriens-Luzern dominiert die Meisterschaft. Als Nächstes wartet der Spitzenkampf gegen die Kadetten Schaffhausen.",
-   "zahl": "16/16",
-   "zahl_lab": "Siege in der Liga",
+   "titel": "Winkler ist NLA-Rekordspieler",
+   "text": "Wacker Thuns Marc Winkler bestreitet sein 551. Spiel in der höchsten Liga – so viele wie noch keiner vor ihm.",
+   "zahl": "551",
+   "zahl_lab": "NLA-Spiele Marc Winkler",
    "quelle": "SRF Sport"
   },
   {
