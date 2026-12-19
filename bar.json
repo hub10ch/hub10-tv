@@ -1,58 +1,60 @@
 {
- "version": "2026-12-18-news",
- "stand": "Freitag, 18. Dezember",
+ "version": "2026-12-19-news",
+ "stand": "Samstag, 19. Dezember",
  "news": [
   {
    "kat": "Ski alpin",
-   "titel": "Odermatt Zweiter in Gröden",
-   "text": "Dominik Paris gewinnt die verkürzte Saslong-Abfahrt 16 Hundertstel vor Odermatt. Von Allmen wird Fünfter, Monney Achter.",
-   "zahl": "2.",
-   "zahl_lab": "Odermatt, Abfahrt Gröden",
-   "quelle": "SRF Sport",
+   "titel": "Gröden-Abfahrt heute um 12 Uhr",
+   "text": "Der Super-G vom Freitag fiel Schnee und Nebel zum Opfer. Heute soll die Abfahrt auf der Saslong steigen – sofern das Wetter mitspielt.",
+   "zahl": "12:00",
+   "zahl_lab": "Abfahrt Gröden",
+   "quelle": "nau.ch",
    "bild": "media/news/2026-12-14_6.jpg",
    "credit": "Foto: Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0"
   },
   {
-   "kat": "Fussball",
-   "titel": "Lugano direkt im Achtelfinal",
-   "text": "Mit einem 2:0 gegen St. Truiden beendet Lugano die Ligaphase der Conference League auf Rang 4 und spart sich die Playoffs.",
-   "zahl": "2:0",
-   "zahl_lab": "Lugano – St. Truiden",
-   "quelle": "SRF Sport"
-  },
-  {
    "kat": "Ski alpin",
-   "titel": "Super-G-Tag in Gröden und St. Moritz",
-   "text": "Die Männer fahren heute um 12 Uhr einen Super-G auf der Saslong, die Frauen starten auf der Corviglia. Am Samstag folgt die zweite Gröden-Abfahrt.",
-   "zahl": "18.12.",
-   "zahl_lab": "Super-G Männer und Frauen",
+   "titel": "Suter Sechste in St. Moritz",
+   "text": "Lauren Macuga gewinnt den Super-G auf der Corviglia. Corinne Suter ist beste Schweizerin, heute folgt am selben Ort ein zweiter Super-G.",
+   "zahl": "6.",
+   "zahl_lab": "Suter, Super-G St. Moritz",
    "quelle": "SRF Sport"
   },
   {
    "kat": "Eishockey",
-   "titel": "Kubalik-Hattrick beim Zuger Sieg",
-   "text": "Dominik Kubalik trifft dreimal, Zug schlägt Biel 5:2. Heute Abend spielen unter anderem die SCL Tigers gegen Lausanne.",
-   "zahl": "5:2",
-   "zahl_lab": "Zug – Biel",
-   "quelle": "nau.ch"
+   "titel": "SCB siegt in Zürich nach Verlängerung",
+   "text": "Marco Müller schiesst Bern zum 3:2 beim ZSC – der fünfte SCB-Sieg in Folge. Die SCL Tigers schlagen Lausanne 3:1.",
+   "zahl": "2:3",
+   "zahl_lab": "ZSC – SCB n.V.",
+   "quelle": "nau.ch",
+   "bild": "media/news/2026-12-19_3.jpg",
+   "credit": "Foto: Albinfo / Wikimedia Commons, CC BY 4.0"
   },
   {
-   "kat": "Handball",
-   "titel": "Winkler ist NLA-Rekordspieler",
-   "text": "Wacker Thuns Marc Winkler bestreitet sein 551. Spiel in der höchsten Liga – so viele wie noch keiner vor ihm.",
-   "zahl": "551",
-   "zahl_lab": "NLA-Spiele Marc Winkler",
-   "quelle": "SRF Sport"
+   "kat": "Fussball",
+   "titel": "Basel empfängt heute den FCZ",
+   "text": "Die Super League spielt die 18. Runde: Basel – Zürich um 20.30 Uhr. Leader Lugano tritt am Sonntag in Vaduz an.",
+   "zahl": "20:30",
+   "zahl_lab": "Basel – Zürich",
+   "quelle": "sportschau.de"
   },
   {
    "kat": "Snowboard",
-   "titel": "Parallelslalom-Weltcup in Davos",
-   "text": "Am Samstag fahren die besten Alpin-Snowboarder am Bolgen um Weltcuppunkte. Start ist um 11 Uhr, der Eintritt ist gratis.",
-   "zahl": "19.12.",
-   "zahl_lab": "Weltcup Davos, Bolgen",
+   "titel": "Snowboard-Weltcup heute in Davos",
+   "text": "Die besten Alpin-Snowboarder fahren am Bolgen einen Parallelslalom. Start ist um 11 Uhr, der Eintritt ist gratis.",
+   "zahl": "11:00",
+   "zahl_lab": "Parallelslalom Davos",
    "quelle": "Snowboard Weltcup Davos (offiziell)",
    "bild": "media/news/2026-12-16_4.jpg",
    "credit": "Foto: Sabrina Schreiber / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "Volles Programm in der National League",
+   "text": "Heute Abend um 19.45 Uhr stehen sieben Spiele an, darunter Ambri – ZSC, Zug – SCL Tigers und Bern – Ajoie.",
+   "zahl": "7",
+   "zahl_lab": "Spiele am Samstag",
+   "quelle": "hockeyfans.ch"
   }
  ],
  "danke": [
