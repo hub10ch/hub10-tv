@@ -137,16 +137,18 @@ const DATA = [{"dow": 0, "program": "CrossFit", "total": 60, "starts": ["06:00",
 const TX=80, TW=1760;
 function zurichNow(){
   try{
-    const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Zurich',weekday:'short',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+    const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Zurich',weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
     const p={}; f.formatToParts(new Date()).forEach(x=>p[x.type]=x.value);
     const dow={Mon:0,Tue:1,Wed:2,Thu:3,Fri:4,Sat:5,Sun:6}[p.weekday];
-    return {dow, sec:(+p.hour%24)*3600+(+p.minute)*60+(+p.second)};
+    return {dow, d:+p.day, m:+p.month, sec:(+p.hour%24)*3600+(+p.minute)*60+(+p.second)};
   }catch(e){const d=new Date(); return {dow:(d.getDay()+6)%7, sec:d.getHours()*3600+d.getMinutes()*60+d.getSeconds()};}
 }
 function toSec(hm){const [h,m]=hm.split(':').map(Number); return h*3600+m*60;}
 function pick(n){
   // aktive Klasse (CrossFit hat Vorrang), sonst naechste in 20 Min, sonst letzte von heute
-  const today=DATA.map((e,i)=>({e,i})).filter(x=>x.e.dow===n.dow);
+  // nur Eintraege mit dem heutigen Datum (alte Wochen nie zeigen)
+  const dok=e=>{ if(!n.d||!e.date) return true; const q=String(e.date).split('.'); return (+q[0])===n.d && (+q[1])===n.m; };
+  const today=DATA.map((e,i)=>({e,i})).filter(x=>x.e.dow===n.dow && dok(x.e));
   let act=[];
   for(const x of today) for(const s of x.e.starts){const st=toSec(s); if(n.sec>=st && n.sec<st+x.e.total*60) act.push({...x,el:n.sec-st,active:true});}
   if(act.length){act.sort((a,b)=>(a.e.program==='CrossFit'?0:1)-(b.e.program==='CrossFit'?0:1));
