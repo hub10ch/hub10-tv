@@ -1,9 +1,9 @@
 {
- "version": "2026-12-17-fr-wod",
+ "version": "2026-12-20-2140-mo",
  "days": {
   "mo": [
    {
-    "src": "media/2026-12-14_Mo_Lounge.png",
+    "src": "media/2026-12-21_Mo_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
