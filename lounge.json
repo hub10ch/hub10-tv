@@ -1,5 +1,5 @@
 {
- "version": "2026-12-20-2145-di2",
+ "version": "2026-12-20-2150-mi",
  "days": {
   "mo": [
    {
@@ -71,7 +71,7 @@
   ],
   "mi": [
    {
-    "src": "media/2026-12-16_Mi_Lounge.png",
+    "src": "media/2026-12-23_Mi_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
