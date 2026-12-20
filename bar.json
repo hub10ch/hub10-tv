@@ -1,60 +1,48 @@
 {
- "version": "2026-12-19-news",
- "stand": "Samstag, 19. Dezember",
+ "version": "2026-12-20-news",
+ "stand": "Sonntag, 20. Dezember",
  "news": [
   {
    "kat": "Ski alpin",
-   "titel": "Gröden-Abfahrt heute um 12 Uhr",
-   "text": "Der Super-G vom Freitag fiel Schnee und Nebel zum Opfer. Heute soll die Abfahrt auf der Saslong steigen – sofern das Wetter mitspielt.",
-   "zahl": "12:00",
-   "zahl_lab": "Abfahrt Gröden",
-   "quelle": "nau.ch",
-   "bild": "media/news/2026-12-14_6.jpg",
-   "credit": "Foto: Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0"
+   "titel": "Riesenslalom heute in St. Moritz",
+   "text": "Nach dem Wetterpech beim Super-G fahren die Frauen heute auf der Corviglia einen Riesenslalom. 1. Lauf um 9.30 Uhr, 2. Lauf um 12.30 Uhr.",
+   "zahl": "9:30",
+   "zahl_lab": "1. Lauf St. Moritz",
+   "quelle": "Blick"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "SCB gewinnt zum sechsten Mal",
+   "text": "Bern dreht gegen Ajoie einen 2:3-Rückstand und siegt 5:3, Marco Müller trifft mehrfach. Der SCB bleibt Zweiter hinter dem ZSC.",
+   "zahl": "5:3",
+   "zahl_lab": "SCB – Ajoie",
+   "quelle": "nau.ch"
   },
   {
    "kat": "Ski alpin",
-   "titel": "Suter Sechste in St. Moritz",
-   "text": "Lauren Macuga gewinnt den Super-G auf der Corviglia. Corinne Suter ist beste Schweizerin, heute folgt am selben Ort ein zweiter Super-G.",
-   "zahl": "6.",
-   "zahl_lab": "Suter, Super-G St. Moritz",
-   "quelle": "SRF Sport"
+   "titel": "Odermatt heute in Alta Badia",
+   "text": "Auf der Gran Risa steht der Riesenslalom der Männer an – mit Odermatt, Meillard und Tumler. Am Montag folgt dort ein Slalom.",
+   "zahl": "20.12.",
+   "zahl_lab": "RS Alta Badia",
+   "quelle": "sport.ch",
+   "bild": "media/news/2026-12-20_2.jpg",
+   "credit": "Foto: Asenoner / Wikimedia Commons, CC0"
   },
   {
    "kat": "Eishockey",
-   "titel": "SCB siegt in Zürich nach Verlängerung",
-   "text": "Marco Müller schiesst Bern zum 3:2 beim ZSC – der fünfte SCB-Sieg in Folge. Die SCL Tigers schlagen Lausanne 3:1.",
-   "zahl": "2:3",
-   "zahl_lab": "ZSC – SCB n.V.",
-   "quelle": "nau.ch",
-   "bild": "media/news/2026-12-19_3.jpg",
-   "credit": "Foto: Albinfo / Wikimedia Commons, CC BY 4.0"
-  },
-  {
-   "kat": "Fussball",
-   "titel": "Basel empfängt heute den FCZ",
-   "text": "Die Super League spielt die 18. Runde: Basel – Zürich um 20.30 Uhr. Leader Lugano tritt am Sonntag in Vaduz an.",
-   "zahl": "20:30",
-   "zahl_lab": "Basel – Zürich",
-   "quelle": "sportschau.de"
-  },
-  {
-   "kat": "Snowboard",
-   "titel": "Snowboard-Weltcup heute in Davos",
-   "text": "Die besten Alpin-Snowboarder fahren am Bolgen einen Parallelslalom. Start ist um 11 Uhr, der Eintritt ist gratis.",
-   "zahl": "11:00",
-   "zahl_lab": "Parallelslalom Davos",
-   "quelle": "Snowboard Weltcup Davos (offiziell)",
-   "bild": "media/news/2026-12-16_4.jpg",
-   "credit": "Foto: Sabrina Schreiber / Wikimedia Commons, CC BY-SA 4.0"
+   "titel": "Ambri dreht 2:5 gegen den ZSC",
+   "text": "Ambri liegt gegen Leader ZSC drei Tore zurück, gleicht in den Schlussminuten aus und gewinnt 6:5 nach Verlängerung.",
+   "zahl": "6:5",
+   "zahl_lab": "Ambri – ZSC n.V.",
+   "quelle": "nau.ch"
   },
   {
    "kat": "Eishockey",
-   "titel": "Volles Programm in der National League",
-   "text": "Heute Abend um 19.45 Uhr stehen sieben Spiele an, darunter Ambri – ZSC, Zug – SCL Tigers und Bern – Ajoie.",
-   "zahl": "7",
-   "zahl_lab": "Spiele am Samstag",
-   "quelle": "hockeyfans.ch"
+   "titel": "Kloten, Zug und Lausanne siegen",
+   "text": "Kloten schlägt Biel 6:3, Zug gewinnt gegen die SCL Tigers 4:2 und Lausanne bezwingt Lugano 5:2.",
+   "zahl": "6:3",
+   "zahl_lab": "Kloten – Biel",
+   "quelle": "nau.ch"
   }
  ],
  "danke": [
