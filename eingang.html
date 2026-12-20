@@ -125,7 +125,7 @@ function tick(){const d=new Date();
  document.getElementById('date').textContent=new Intl.DateTimeFormat('de-CH',{timeZone:TZ,weekday:'long',day:'numeric',month:'long'}).format(d);}
 setInterval(()=>{tick();renderToday();},15000);tick();
 // Klassen heute
-function renderToday(){ if(!info) return; const n=zNow(); const L=(info.klassen[n.day]||[]);
+function renderToday(){ if(!info) return; const n=zNow(); const KD=info.klassen_datum&&info.klassen_datum[ymdZ()]; const L=(KD||info.klassen[n.day]||[]);
  const c=document.getElementById('chips'); c.innerHTML='';
  if(!L.length){c.innerHTML='<div id="none">Heute keine Klassen – Open Gym nach Absprache.</div>';return;}
  const mins=L.map(([t])=>{const[h,m]=t.split(':');return +h*60+ +m;});

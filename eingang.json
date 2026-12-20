@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17-0812-layout",
+ "version": "2026-12-20-2210-feiertage",
  "laufschrift": {
   "eingang": [
    "Strassenschuhe bitte hier ausziehen",
@@ -310,5 +310,59 @@
    "titel": "Folge uns",
    "text": "Instagram @hub10.ch"
   }
- ]
+ ],
+ "klassen_datum": {
+  "2026-12-24": [
+   [
+    "08:30",
+    "Endurance"
+   ],
+   [
+    "09:45",
+    "CrossFit"
+   ]
+  ],
+  "2026-12-25": [
+   [
+    "08:30",
+    "CrossFit"
+   ],
+   [
+    "09:45",
+    "CrossFit"
+   ]
+  ],
+  "2026-12-26": [
+   [
+    "08:30",
+    "HYROX"
+   ]
+  ],
+  "2026-12-31": [
+   [
+    "08:30",
+    "Endurance"
+   ],
+   [
+    "09:45",
+    "CrossFit"
+   ]
+  ],
+  "2027-01-01": [
+   [
+    "08:30",
+    "CrossFit"
+   ],
+   [
+    "09:45",
+    "CrossFit"
+   ]
+  ],
+  "2027-01-02": [
+   [
+    "08:30",
+    "HYROX"
+   ]
+  ]
+ }
 }
