@@ -1,52 +1,56 @@
 {
- "version": "2026-12-21-news",
- "stand": "Montag, 21. Dezember",
+ "version": "2026-12-22-news",
+ "stand": "Dienstag, 22. Dezember",
  "news": [
   {
    "kat": "Ski alpin",
-   "titel": "Meillard Zweiter in Alta Badia",
-   "text": "Loïc Meillard fährt im Riesenslalom auf der Gran Risa aufs Podest, nur 0,17 Sekunden hinter Sieger Pinheiro Braathen. Odermatt wird Achter.",
-   "zahl": "2.",
-   "zahl_lab": "RS Alta Badia",
+   "titel": "Meillard gewinnt in Alta Badia",
+   "text": "Loïc Meillard holt im Nachtslalom seinen 10. Weltcupsieg, 0,48 s vor Noël. Mit Zenhäusern, Nef und Yule fahren vier Schweizer in die Top 12.",
+   "zahl": "1.",
+   "zahl_lab": "Slalom Alta Badia",
    "quelle": "SRF Sport",
    "bild": "media/news/2026-12-20_2.jpg",
    "credit": "Foto: Asenoner / Wikimedia Commons, CC0"
   },
   {
+   "kat": "Eishockey",
+   "titel": "Tigers eröffnen den Spengler Cup",
+   "text": "Am Samstag beginnt in Davos das Traditionsturnier. Die SCL Tigers starten um 15.10 Uhr gegen Adler Mannheim, der Final steigt an Silvester.",
+   "zahl": "26.12.",
+   "zahl_lab": "Start Spengler Cup",
+   "quelle": "hockeyfans.ch"
+  },
+  {
    "kat": "Ski alpin",
-   "titel": "Heute Abend Slalom in Alta Badia",
-   "text": "Die Männer fahren auf der Gran Risa den vierten Slalom des Winters. SRF zwei ist ab 17.30 Uhr live dabei.",
-   "zahl": "17:30",
-   "zahl_lab": "Slalom Alta Badia",
+   "titel": "Morgen Slalom in Campiglio",
+   "text": "Für die Slalom-Männer geht es schon am Mittwoch weiter: In Madonna di Campiglio tritt Meillard als frischer Sieger von Alta Badia an.",
+   "zahl": "23.12.",
+   "zahl_lab": "Slalom Campiglio",
    "quelle": "SRF Sport"
   },
   {
    "kat": "Eishockey",
-   "titel": "Hischier trifft beim Devils-Sieg",
-   "text": "New Jersey schlägt Boston 5:2, Nico Hischier erzielt sein 19. Saisontor. Timo Meier steuert zwei Assists bei.",
-   "zahl": "5:2",
-   "zahl_lab": "Devils – Bruins",
-   "quelle": "Keystone-SDA",
-   "bild": "media/news/2026-12-21_3.jpg",
-   "credit": "Foto: Djflem / Wikimedia Commons, CC0"
-  },
-  {
-   "kat": "Fussball",
-   "titel": "Sion siegt zum Jahresende in Thun",
-   "text": "Sion gewinnt beim FC Thun 1:0. Danach geht die Super League in die Winterpause, weiter geht es Mitte Januar.",
-   "zahl": "0:1",
-   "zahl_lab": "Thun – Sion",
-   "quelle": "nau.ch",
-   "bild": "media/news/2026-12-21_4.jpg",
-   "credit": "Foto: Vincenzo.togni / Wikimedia Commons, CC BY-SA 4.0"
-  },
-  {
-   "kat": "Fussball",
-   "titel": "Lugano nur 2:2 in Vaduz",
-   "text": "Lugano kommt in Vaduz trotz langer Überzahl nicht über ein Unentschieden hinaus.",
-   "zahl": "2:2",
-   "zahl_lab": "Vaduz – Lugano",
+   "titel": "Gottéron schlägt die Tigers",
+   "text": "Fribourg gewinnt dank Toren von Bertschy, Kapla und Dorthe 3:1. Die Tigers bleiben trotz Niederlage auf Rang 5.",
+   "zahl": "3:1",
+   "zahl_lab": "Gottéron – Tigers",
    "quelle": "nau.ch"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "Josi gewinnt das Schweizer Duell",
+   "text": "Nashville schlägt New Jersey 3:2. Roman Josi liefert zwei Assists, bei den Devils trifft Timo Meier doppelt.",
+   "zahl": "3:2",
+   "zahl_lab": "Predators – Devils",
+   "quelle": "nau.ch"
+  },
+  {
+   "kat": "Fussball",
+   "titel": "GC dreht das Spiel gegen Luzern",
+   "text": "Verteidiger Pllana trifft nach zwei Standards spät doppelt. GC gewinnt im Letzigrund 3:2, Luzern verspielt eine 2:1-Pausenführung.",
+   "zahl": "3:2",
+   "zahl_lab": "GC – Luzern",
+   "quelle": "regiofussball.ch"
   }
  ],
  "danke": [
