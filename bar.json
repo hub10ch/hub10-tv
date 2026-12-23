@@ -1,56 +1,54 @@
 {
- "version": "2026-12-22-news",
- "stand": "Dienstag, 22. Dezember",
+ "version": "2026-12-23-news",
+ "stand": "Mittwoch, 23. Dezember",
  "news": [
   {
    "kat": "Ski alpin",
-   "titel": "Meillard gewinnt in Alta Badia",
-   "text": "Loïc Meillard holt im Nachtslalom seinen 10. Weltcupsieg, 0,48 s vor Noël. Mit Zenhäusern, Nef und Yule fahren vier Schweizer in die Top 12.",
-   "zahl": "1.",
-   "zahl_lab": "Slalom Alta Badia",
-   "quelle": "SRF Sport",
-   "bild": "media/news/2026-12-20_2.jpg",
-   "credit": "Foto: Asenoner / Wikimedia Commons, CC0"
-  },
-  {
-   "kat": "Eishockey",
-   "titel": "Tigers eröffnen den Spengler Cup",
-   "text": "Am Samstag beginnt in Davos das Traditionsturnier. Die SCL Tigers starten um 15.10 Uhr gegen Adler Mannheim, der Final steigt an Silvester.",
-   "zahl": "26.12.",
-   "zahl_lab": "Start Spengler Cup",
-   "quelle": "hockeyfans.ch"
-  },
-  {
-   "kat": "Ski alpin",
-   "titel": "Morgen Slalom in Campiglio",
-   "text": "Für die Slalom-Männer geht es schon am Mittwoch weiter: In Madonna di Campiglio tritt Meillard als frischer Sieger von Alta Badia an.",
-   "zahl": "23.12.",
-   "zahl_lab": "Slalom Campiglio",
+   "titel": "Rast in Courchevel auf dem Podest",
+   "text": "Camille Rast fährt im Nachtslalom auf Rang 2, nur Lara Colturi ist schneller. Selina Egloff holt als 12. ihr bestes Weltcup-Resultat.",
+   "zahl": "2.",
+   "zahl_lab": "Slalom Courchevel",
    "quelle": "SRF Sport"
   },
   {
    "kat": "Eishockey",
-   "titel": "Gottéron schlägt die Tigers",
-   "text": "Fribourg gewinnt dank Toren von Bertschy, Kapla und Dorthe 3:1. Die Tigers bleiben trotz Niederlage auf Rang 5.",
-   "zahl": "3:1",
-   "zahl_lab": "Gottéron – Tigers",
-   "quelle": "nau.ch"
+   "titel": "Zug fertigt den SCB 5:1 ab",
+   "text": "Der EVZ beendet die Siegesserie der Berner deutlich und schiebt sich in der National League wieder auf Rang 2 hinter die ZSC Lions.",
+   "zahl": "5:1",
+   "zahl_lab": "Zug – Bern",
+   "quelle": "SRF Sport"
+  },
+  {
+   "kat": "Ski alpin",
+   "titel": "Heute Nachtslalom in Campiglio",
+   "text": "Alta-Badia-Sieger Loïc Meillard will nachdoppeln. Mit dabei sind auch Yule, Zenhäusern und Nef. Start um 17.45 Uhr, Finale um 21 Uhr.",
+   "zahl": "17:45",
+   "zahl_lab": "1. Lauf Campiglio",
+   "quelle": "Keystone-ATS"
   },
   {
    "kat": "Eishockey",
-   "titel": "Josi gewinnt das Schweizer Duell",
-   "text": "Nashville schlägt New Jersey 3:2. Roman Josi liefert zwei Assists, bei den Devils trifft Timo Meier doppelt.",
-   "zahl": "3:2",
-   "zahl_lab": "Predators – Devils",
-   "quelle": "nau.ch"
+   "titel": "ZSC gewinnt das Derby in Kloten",
+   "text": "Nach dem frühen Rückstand drehen Grant und Knak die Partie. Die Lions siegen 4:1 und beenden ihre Dezember-Baisse.",
+   "zahl": "4:1",
+   "zahl_lab": "Kloten – ZSC",
+   "quelle": "SRF Sport"
   },
   {
-   "kat": "Fussball",
-   "titel": "GC dreht das Spiel gegen Luzern",
-   "text": "Verteidiger Pllana trifft nach zwei Standards spät doppelt. GC gewinnt im Letzigrund 3:2, Luzern verspielt eine 2:1-Pausenführung.",
-   "zahl": "3:2",
-   "zahl_lab": "GC – Luzern",
-   "quelle": "regiofussball.ch"
+   "kat": "Eishockey",
+   "titel": "Ambri gewinnt Tessiner Derby",
+   "text": "Ambri holt in Lugano einen 0:2-Rückstand auf und entscheidet das Penaltyschiessen dank Nathan Schnarr. Es ist der vierte Derbysieg in Folge.",
+   "zahl": "4:3",
+   "zahl_lab": "Lugano – Ambri n.P.",
+   "quelle": "SRF Sport"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "Spengler Cup startet am Samstag",
+   "text": "In Davos treffen HCD, SCL Tigers, Frölunda, Mannheim, Ilves Tampere und ein US-College-Team aufeinander. Der Final steigt an Silvester.",
+   "zahl": "26.12.",
+   "zahl_lab": "Start Spengler Cup",
+   "quelle": "hockeyfans.ch"
   }
  ],
  "danke": [
