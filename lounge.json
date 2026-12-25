@@ -1,5 +1,5 @@
 {
- "version": "2026-12-20-2205-do2",
+ "version": "2026-12-25-0800-festtage",
  "days": {
   "mo": [
    {
@@ -7,6 +7,14 @@
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
+   },
+   {
+    "src": "media/festtage.jpg",
+    "type": "image",
+    "dur": 20,
+    "name": "Festtage",
+    "prio": true,
+    "bis": "2027-01-03"
    },
    {
     "src": "media/handtuch2.jpg",
@@ -43,6 +51,14 @@
     "name": "Tagesbild"
    },
    {
+    "src": "media/festtage.jpg",
+    "type": "image",
+    "dur": 20,
+    "name": "Festtage",
+    "prio": true,
+    "bis": "2027-01-03"
+   },
+   {
     "src": "media/handtuch2.jpg",
     "type": "image",
     "dur": 20,
@@ -75,6 +91,14 @@
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
+   },
+   {
+    "src": "media/festtage.jpg",
+    "type": "image",
+    "dur": 20,
+    "name": "Festtage",
+    "prio": true,
+    "bis": "2027-01-03"
    },
    {
     "src": "media/handtuch2.jpg",
@@ -111,6 +135,14 @@
     "name": "Tagesbild"
    },
    {
+    "src": "media/festtage.jpg",
+    "type": "image",
+    "dur": 20,
+    "name": "Festtage",
+    "prio": true,
+    "bis": "2027-01-03"
+   },
+   {
     "src": "media/handtuch2.jpg",
     "type": "image",
     "dur": 20,
@@ -143,6 +175,14 @@
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
+   },
+   {
+    "src": "media/festtage.jpg",
+    "type": "image",
+    "dur": 20,
+    "name": "Festtage",
+    "prio": true,
+    "bis": "2027-01-03"
    },
    {
     "src": "media/handtuch2.jpg",
@@ -179,6 +219,14 @@
     "name": "Tagesbild"
    },
    {
+    "src": "media/festtage.jpg",
+    "type": "image",
+    "dur": 20,
+    "name": "Festtage",
+    "prio": true,
+    "bis": "2027-01-03"
+   },
+   {
     "src": "media/handtuch2.jpg",
     "type": "image",
     "dur": 20,
@@ -211,6 +259,14 @@
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
+   },
+   {
+    "src": "media/festtage.jpg",
+    "type": "image",
+    "dur": 20,
+    "name": "Festtage",
+    "prio": true,
+    "bis": "2027-01-03"
    },
    {
     "src": "media/handtuch2.jpg",

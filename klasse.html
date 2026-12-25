@@ -267,14 +267,17 @@ function nextClassText(n){
     if(b) return (k===1?'Morgen':b.wd)+': '+b.p+' '+b.s;}
   return '';
 }
+function FEST(n){ if(!n||!n.m) { const t=zurichNow(); n={d:t.d,m:t.m}; } return (n.m===12&&n.d>=20)||(n.m===1&&n.d<=6); }
 function thanksScreen(p,n){
   const st=document.getElementById('stage'); const key='thx:'+p.i;
   if(shown===key) return;
   st.innerHTML=`<div id="pre" class="thx"><div class="pr-stripe"></div><img class="pr-lg" src="logo.svg"><img id="qv" src="quivelda.png">
     <div class="pr-dt"><b>${esc(p.e.weekday)}</b>${esc(p.e.date)} · ${esc(p.e.program)}</div>
-    <div class="tx-big">DANKE!</div><div class="tx-bar"></div>
+    ${FEST(n)?`<div class="tx-big" style="font-size:230px;white-space:nowrap">SCHÖNE FESTTAGE</div><div class="tx-bar"></div>
+    <div class="tx-sub">Danke, dass du da warst. Guten Rutsch!</div>
+    <div class="tx-line">Gewichte zurück <em>/</em> Wasser trinken <em>/</em> geniess die Feiertage</div>`:`<div class="tx-big">DANKE!</div><div class="tx-bar"></div>
     <div class="tx-sub">Schön, dass du da warst.</div>
-    <div class="tx-line">Gewichte zurück <em>/</em> Wasser trinken <em>/</em> gut erholen</div>
+    <div class="tx-line">Gewichte zurück <em>/</em> Wasser trinken <em>/</em> gut erholen</div>`}
     <div class="tx-next">${esc(nextClassText(n))}</div></div>`;
   shown=key;
 }

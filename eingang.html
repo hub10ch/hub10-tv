@@ -167,7 +167,7 @@ function newsEl(){const N=(bar&&bar.news)||[]; if(!N.length) return null; const 
 let cnt=0;
 let idx=0,cur=null,timer=null;
 function ymdZ(){try{const f=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Zurich',year:'numeric',month:'2-digit',day:'2-digit'});return f.format(new Date());}catch(e){return '';}}
-function show(){clearTimeout(timer);const TD=ymdZ();const L=((lounge&&lounge.days&&lounge.days[zNow().day])||[]).filter(it=>{const m=String(it.src||'').match(/(\d{4}-\d{2}-\d{2})_[A-Z][a-z]_Lounge/);return !m||!TD||m[1]===TD;});
+function show(){clearTimeout(timer);const TD=ymdZ();const L=((lounge&&lounge.days&&lounge.days[zNow().day])||[]).filter(it=>{const m=String(it.src||'').match(/(\d{4}-\d{2}-\d{2})_[A-Z][a-z]_Lounge/);return (!it.bis||!TD||TD<=it.bis)&&(!m||!TD||m[1]===TD);});
  if(!L.length){timer=setTimeout(show,10000);return;}
  // Lounge: nach je 2 eigenen Inhalten eine Sport-News (12 s)
  if(ORT==='lounge'&&cnt>=2){const nw=newsEl(); if(nw){cnt=0; document.getElementById('media').appendChild(nw); requestAnimationFrame(()=>requestAnimationFrame(()=>{nw.classList.add('on');const o=cur;cur=nw;if(o){o.classList.remove('on');setTimeout(()=>o.remove(),900)}})); timer=setTimeout(show,12000); return;}}
