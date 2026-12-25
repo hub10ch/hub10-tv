@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25-0810-winter",
+ "version": "2026-12-25-0815-logos",
  "days": {
   "mo": [
    {
@@ -9,7 +9,7 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/festtage.jpg?v=2",
+    "src": "media/festtage.jpg?v=3",
     "type": "image",
     "dur": 20,
     "name": "Festtage",
@@ -51,7 +51,7 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/festtage.jpg?v=2",
+    "src": "media/festtage.jpg?v=3",
     "type": "image",
     "dur": 20,
     "name": "Festtage",
@@ -93,7 +93,7 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/festtage.jpg?v=2",
+    "src": "media/festtage.jpg?v=3",
     "type": "image",
     "dur": 20,
     "name": "Festtage",
@@ -135,7 +135,7 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/festtage.jpg?v=2",
+    "src": "media/festtage.jpg?v=3",
     "type": "image",
     "dur": 20,
     "name": "Festtage",
@@ -177,7 +177,7 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/festtage.jpg?v=2",
+    "src": "media/festtage.jpg?v=3",
     "type": "image",
     "dur": 20,
     "name": "Festtage",
@@ -219,7 +219,7 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/festtage.jpg?v=2",
+    "src": "media/festtage.jpg?v=3",
     "type": "image",
     "dur": 20,
     "name": "Festtage",
@@ -261,7 +261,7 @@
     "name": "Tagesbild"
    },
    {
-    "src": "media/festtage.jpg?v=2",
+    "src": "media/festtage.jpg?v=3",
     "type": "image",
     "dur": 20,
     "name": "Festtage",
