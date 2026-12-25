@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25-0815-logos",
+ "version": "2026-12-25-0845-fr",
  "days": {
   "mo": [
    {
@@ -171,7 +171,7 @@
   ],
   "fr": [
    {
-    "src": "media/2026-12-18_Fr_Lounge.png?v=2",
+    "src": "media/2026-12-25_Fr_Lounge.png",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
