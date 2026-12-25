@@ -1,54 +1,46 @@
 {
- "version": "2026-12-24-news",
- "stand": "Donnerstag, 24. Dezember",
+ "version": "2026-12-25-news",
+ "stand": "Freitag, 25. Dezember",
  "news": [
   {
-   "kat": "Ski alpin",
-   "titel": "Nef fährt in Campiglio aufs Podest",
-   "text": "Tanguy Nef stösst im Nachtslalom von Rang 6 auf Platz 3 vor. Es ist der zweite Weltcup-Podestplatz seiner Karriere. Sieger wird Paco Rassat.",
-   "zahl": "3.",
-   "zahl_lab": "Slalom Campiglio",
-   "quelle": "Keystone-SDA / watson"
-  },
-  {
    "kat": "Eishockey",
-   "titel": "Spengler Cup: Tigers eröffnen",
-   "text": "Die SCL Tigers starten am Samstag gegen Adler Mannheim in ihren ersten Spengler Cup. Titelverteidiger HCD greift am Sonntag ins Turnier ein.",
+   "titel": "Spengler Cup: Start am Samstag",
+   "text": "Die SCL Tigers eröffnen das 98. Turnier um 15.10 Uhr gegen Adler Mannheim. Titelverteidiger HC Davos steigt am Sonntag um 20.15 Uhr ein.",
    "zahl": "15:10",
    "zahl_lab": "Tigers – Mannheim, 26.12.",
-   "quelle": "Spengler Cup"
+   "quelle": "Davos Klosters / Spengler Cup"
   },
   {
    "kat": "Eishockey",
-   "titel": "Niederreiter knackt 500 NHL-Punkte",
-   "text": "Nino Niederreiter trifft für Nashville gegen sein Ex-Team Winnipeg zum 2:2. Als fünfter Schweizer erreicht er 500 Skorerpunkte in der NHL.",
-   "zahl": "500",
-   "zahl_lab": "NHL-Skorerpunkte",
-   "quelle": "watson"
+   "titel": "U20-Nati startet gegen Kanada",
+   "text": "Das Team von Luca Cereda trifft in Edmonton in der Nacht auf Sonntag auf Gastgeber Kanada. Danach warten Norwegen, Tschechien und Lettland.",
+   "zahl": "27.12.",
+   "zahl_lab": "Schweiz – Kanada, 00 Uhr",
+   "quelle": "Swiss Ice Hockey"
   },
   {
    "kat": "Ski alpin",
-   "titel": "Mächler holt erste Weltcuppunkte",
-   "text": "Reto Mächler fährt in Madonna di Campiglio auf Rang 23 und punktet erstmals im Weltcup. Daniel Yule wird 15.",
-   "zahl": "23.",
-   "zahl_lab": "Mächler, Slalom",
-   "quelle": "nau.ch"
-  },
-  {
-   "kat": "Eishockey",
-   "titel": "Suter bringt St. Louis auf Kurs",
-   "text": "Pius Suter erzielt gegen Tampa Bay das 1:0, sein achtes Saisontor. Die Blues gewinnen 2:1 nach Penaltyschiessen.",
-   "zahl": "2:1",
-   "zahl_lab": "St. Louis – Tampa n.P.",
-   "quelle": "nau.ch"
-  },
-  {
-   "kat": "Ski alpin",
-   "titel": "Montag Abfahrt in Bormio",
-   "text": "Nach der Weihnachtspause rasen die Männer auf der Stelvio. Am Dienstag folgt ein Super-G, die Frauen fahren in Dachstein.",
+   "titel": "13 Schweizer rasen in Bormio",
+   "text": "Mit Odermatt, von Allmen und Rogentin reist Swiss-Ski in grosser Besetzung auf die Stelvio. Philipp Kälin steht vor seinem Weltcup-Debüt.",
    "zahl": "11:30",
    "zahl_lab": "Abfahrt Bormio, 28.12.",
-   "quelle": "watson"
+   "quelle": "nau.ch"
+  },
+  {
+   "kat": "Ski alpin",
+   "titel": "Frauen fahren in Gosau",
+   "text": "Statt in Lienz stehen für die Frauen ein Riesenslalom und ein Slalom in Gosau an. Swiss-Ski bietet insgesamt 17 Athletinnen auf.",
+   "zahl": "10:00",
+   "zahl_lab": "Riesenslalom Gosau, 28.12.",
+   "quelle": "nau.ch"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "Josi top unter den NHL-Schweizern",
+   "text": "Roman Josi hält bei 38 Skorerpunkten und gehört zu den besten fünf Verteidigern der Liga. Nico Hischier folgt mit 35 Punkten.",
+   "zahl": "38",
+   "zahl_lab": "Punkte Josi",
+   "quelle": "nau.ch"
   }
  ],
  "danke": [
