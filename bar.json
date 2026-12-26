@@ -1,46 +1,54 @@
 {
- "version": "2026-12-25-news",
- "stand": "Freitag, 25. Dezember",
+ "version": "2026-12-26-news",
+ "stand": "Samstag, 26. Dezember",
  "news": [
   {
    "kat": "Eishockey",
-   "titel": "Spengler Cup: Start am Samstag",
-   "text": "Die SCL Tigers eröffnen das 98. Turnier um 15.10 Uhr gegen Adler Mannheim. Titelverteidiger HC Davos steigt am Sonntag um 20.15 Uhr ein.",
+   "titel": "Spengler Cup startet heute",
+   "text": "Die SCL Tigers eröffnen das Turnier in Davos gegen Adler Mannheim – mit Rückkehrer Harri Pesonen. Titelverteidiger HCD greift am Sonntag ein.",
    "zahl": "15:10",
    "zahl_lab": "Tigers – Mannheim, 26.12.",
-   "quelle": "Davos Klosters / Spengler Cup"
+   "quelle": "watson"
   },
   {
    "kat": "Eishockey",
-   "titel": "U20-Nati startet gegen Kanada",
-   "text": "Das Team von Luca Cereda trifft in Edmonton in der Nacht auf Sonntag auf Gastgeber Kanada. Danach warten Norwegen, Tschechien und Lettland.",
-   "zahl": "27.12.",
-   "zahl_lab": "Schweiz – Kanada, 00 Uhr",
-   "quelle": "Swiss Ice Hockey"
+   "titel": "U20-Nati fordert Kanada",
+   "text": "Zum WM-Auftakt trifft die Schweizer U20 in der Nacht auf Sonntag auf Gastgeber Kanada. Danach folgen Norwegen, Tschechien und Lettland.",
+   "zahl": "00:00",
+   "zahl_lab": "Kanada – Schweiz, 27.12.",
+   "quelle": "watson"
   },
   {
    "kat": "Ski alpin",
-   "titel": "13 Schweizer rasen in Bormio",
-   "text": "Mit Odermatt, von Allmen und Rogentin reist Swiss-Ski in grosser Besetzung auf die Stelvio. Philipp Kälin steht vor seinem Weltcup-Debüt.",
+   "titel": "13 Speed-Asse fahren in Bormio",
+   "text": "Swiss-Ski schickt ein Grossaufgebot auf die Stelvio. Die Abfahrt der Männer steigt am Montag, am Dienstag folgt ein Super-G.",
    "zahl": "11:30",
    "zahl_lab": "Abfahrt Bormio, 28.12.",
-   "quelle": "nau.ch"
+   "quelle": "SRF Sport"
   },
   {
-   "kat": "Ski alpin",
-   "titel": "Frauen fahren in Gosau",
-   "text": "Statt in Lienz stehen für die Frauen ein Riesenslalom und ein Slalom in Gosau an. Swiss-Ski bietet insgesamt 17 Athletinnen auf.",
-   "zahl": "10:00",
-   "zahl_lab": "Riesenslalom Gosau, 28.12.",
-   "quelle": "nau.ch"
+   "kat": "Skispringen",
+   "titel": "Fünf Schweizer an der Tournee",
+   "text": "Deschwanden, Hauswirth, Imhof, Kesseli und Peier springen an der 75. Vierschanzentournee. Sina Arnet startet bei der ersten Frauen-Tournee.",
+   "zahl": "28.12.",
+   "zahl_lab": "Start Frauen Oberstdorf",
+   "quelle": "blue News / Keystone-SDA"
   },
   {
-   "kat": "Eishockey",
-   "titel": "Josi top unter den NHL-Schweizern",
-   "text": "Roman Josi hält bei 38 Skorerpunkten und gehört zu den besten fünf Verteidigern der Liga. Nico Hischier folgt mit 35 Punkten.",
-   "zahl": "38",
-   "zahl_lab": "Punkte Josi",
-   "quelle": "nau.ch"
+   "kat": "Fussball",
+   "titel": "Boxing Day mit Xhaka und Schär",
+   "text": "Sunderland mit Granit Xhaka gastiert um 16 Uhr bei Everton. Am Abend empfängt Newcastle mit Fabian Schär Manchester City.",
+   "zahl": "16:00",
+   "zahl_lab": "Everton – Sunderland",
+   "quelle": "watson"
+  },
+  {
+   "kat": "Langlauf",
+   "titel": "Tour de Ski erstmals in Frankreich",
+   "text": "Die Tour startet am Neujahrstag in Les Rousses, macht Halt in Oberstdorf und endet im Val di Fiemme mit dem Schlussanstieg.",
+   "zahl": "1.1.",
+   "zahl_lab": "Start Les Rousses",
+   "quelle": "FIS"
   }
  ],
  "danke": [
