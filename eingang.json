@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27-2230-woche1",
+ "version": "2026-12-27-2235-mo",
  "laufschrift": {
   "eingang": [
    "Strassenschuhe bitte hier ausziehen",
@@ -336,6 +336,28 @@
    [
     "08:30",
     "HYROX"
+   ]
+  ],
+  "2026-12-28": [
+   [
+    "12:00",
+    "CrossFit"
+   ],
+   [
+    "17:00",
+    "CrossFit"
+   ],
+   [
+    "18:15",
+    "CrossFit"
+   ],
+   [
+    "18:15",
+    "HYROX"
+   ],
+   [
+    "19:30",
+    "CrossFit"
    ]
   ],
   "2026-12-31": [

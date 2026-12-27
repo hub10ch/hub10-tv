@@ -1,9 +1,9 @@
 {
- "version": "2026-12-27-2230-woche1",
+ "version": "2026-12-27-2235-mo",
  "days": {
   "mo": [
    {
-    "src": "media/2026-12-28_Mo_Lounge.png",
+    "src": "media/2026-12-28_Mo_Lounge.png?v=2",
     "type": "image",
     "dur": 30,
     "name": "Tagesbild"
