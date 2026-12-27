@@ -1,46 +1,48 @@
 {
- "version": "2026-12-26-news",
- "stand": "Samstag, 26. Dezember",
+ "version": "2026-12-27-news",
+ "stand": "Sonntag, 27. Dezember",
  "news": [
   {
    "kat": "Eishockey",
-   "titel": "Spengler Cup startet heute",
-   "text": "Die SCL Tigers eröffnen das Turnier in Davos gegen Adler Mannheim – mit Rückkehrer Harri Pesonen. Titelverteidiger HCD greift am Sonntag ein.",
-   "zahl": "15:10",
-   "zahl_lab": "Tigers – Mannheim, 26.12.",
-   "quelle": "watson"
-  },
-  {
-   "kat": "Eishockey",
-   "titel": "U20-Nati fordert Kanada",
-   "text": "Zum WM-Auftakt trifft die Schweizer U20 in der Nacht auf Sonntag auf Gastgeber Kanada. Danach folgen Norwegen, Tschechien und Lettland.",
-   "zahl": "00:00",
-   "zahl_lab": "Kanada – Schweiz, 27.12.",
-   "quelle": "watson"
+   "titel": "HCD steigt heute in den Spengler Cup",
+   "text": "Titelverteidiger Davos trifft am Abend auf die U.S. Collegiate Selects, die zum Auftakt Frölunda nur knapp 3:4 unterlagen.",
+   "zahl": "20:15",
+   "zahl_lab": "HCD – Collegiate, 27.12.",
+   "quelle": "sport.ch",
+   "bild": "media/news/2026-12-27_1.jpg",
+   "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
   },
   {
    "kat": "Ski alpin",
-   "titel": "13 Speed-Asse fahren in Bormio",
-   "text": "Swiss-Ski schickt ein Grossaufgebot auf die Stelvio. Die Abfahrt der Männer steigt am Montag, am Dienstag folgt ein Super-G.",
+   "titel": "Bormio: Abfahrt am Montag",
+   "text": "Heute steht auf der Stelvio das letzte Training an. 13 Schweizer um Odermatt, von Allmen und Monney kämpfen danach um den Sieg.",
    "zahl": "11:30",
    "zahl_lab": "Abfahrt Bormio, 28.12.",
+   "quelle": "SKINEWS.CH"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "SCL Tigers starten mit Sieg",
+   "text": "Die Emmentaler schlagen Adler Mannheim zum Spengler-Cup-Auftakt 4:2. Am Montag wartet Ilves Tampere.",
+   "zahl": "4:2",
+   "zahl_lab": "Tigers – Mannheim",
    "quelle": "SRF Sport"
   },
   {
-   "kat": "Skispringen",
-   "titel": "Fünf Schweizer an der Tournee",
-   "text": "Deschwanden, Hauswirth, Imhof, Kesseli und Peier springen an der 75. Vierschanzentournee. Sina Arnet startet bei der ersten Frauen-Tournee.",
-   "zahl": "28.12.",
-   "zahl_lab": "Start Frauen Oberstdorf",
-   "quelle": "blue News / Keystone-SDA"
+   "kat": "Eishockey",
+   "titel": "U20-Nati: Lehrgeld gegen Kanada",
+   "text": "Zum WM-Auftakt in Edmonton unterliegt die Schweiz dem Gastgeber 3:7. In der Nacht auf Montag geht es gegen Norwegen.",
+   "zahl": "3:7",
+   "zahl_lab": "Kanada – Schweiz",
+   "quelle": "CTV News"
   },
   {
-   "kat": "Fussball",
-   "titel": "Boxing Day mit Xhaka und Schär",
-   "text": "Sunderland mit Granit Xhaka gastiert um 16 Uhr bei Everton. Am Abend empfängt Newcastle mit Fabian Schär Manchester City.",
-   "zahl": "16:00",
-   "zahl_lab": "Everton – Sunderland",
-   "quelle": "watson"
+   "kat": "Skispringen",
+   "titel": "Vierschanzentournee steht vor der Tür",
+   "text": "Fünf Schweizer Männer springen an der 75. Tournee. Sina Arnet ist bei der ersten Frauen-Tournee dabei.",
+   "zahl": "28.12.",
+   "zahl_lab": "Start Oberstdorf",
+   "quelle": "blue News / Keystone-SDA"
   },
   {
    "kat": "Langlauf",
