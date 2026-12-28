@@ -1,48 +1,48 @@
 {
- "version": "2026-12-27-news",
- "stand": "Sonntag, 27. Dezember",
+ "version": "2026-12-28-news",
+ "stand": "Montag, 28. Dezember",
  "news": [
   {
-   "kat": "Eishockey",
-   "titel": "HCD steigt heute in den Spengler Cup",
-   "text": "Titelverteidiger Davos trifft am Abend auf die U.S. Collegiate Selects, die zum Auftakt Frölunda nur knapp 3:4 unterlagen.",
-   "zahl": "20:15",
-   "zahl_lab": "HCD – Collegiate, 27.12.",
-   "quelle": "sport.ch",
-   "bild": "media/news/2026-12-27_1.jpg",
-   "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
-  },
-  {
    "kat": "Ski alpin",
-   "titel": "Bormio: Abfahrt am Montag",
-   "text": "Heute steht auf der Stelvio das letzte Training an. 13 Schweizer um Odermatt, von Allmen und Monney kämpfen danach um den Sieg.",
-   "zahl": "11:30",
+   "titel": "Bormio: Abfahrt heute",
+   "text": "Auf der Stelvio fuhr Alexis Monney im letzten Training die schnellste Zeit, wenn auch mit Torfehler. Am Dienstag folgt der Super-G.",
+   "zahl": "11:15",
    "zahl_lab": "Abfahrt Bormio, 28.12.",
-   "quelle": "SKINEWS.CH"
-  },
-  {
-   "kat": "Eishockey",
-   "titel": "SCL Tigers starten mit Sieg",
-   "text": "Die Emmentaler schlagen Adler Mannheim zum Spengler-Cup-Auftakt 4:2. Am Montag wartet Ilves Tampere.",
-   "zahl": "4:2",
-   "zahl_lab": "Tigers – Mannheim",
    "quelle": "SRF Sport"
   },
   {
    "kat": "Eishockey",
-   "titel": "U20-Nati: Lehrgeld gegen Kanada",
-   "text": "Zum WM-Auftakt in Edmonton unterliegt die Schweiz dem Gastgeber 3:7. In der Nacht auf Montag geht es gegen Norwegen.",
-   "zahl": "3:7",
-   "zahl_lab": "Kanada – Schweiz",
-   "quelle": "CTV News"
+   "titel": "U20-Nati: Erster WM-Sieg",
+   "text": "In Edmonton dreht die Schweiz gegen Norwegen ein 1:2 und gewinnt dank Marc Bissig in der Verlängerung. Am Dienstag wartet Tschechien.",
+   "zahl": "3:2",
+   "zahl_lab": "Schweiz – Norwegen n.V.",
+   "quelle": "Blick"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "Tigers spielen um den Gruppensieg",
+   "text": "Die SCL Tigers treffen am Spengler Cup auf Ilves Tampere. Der Sieger zieht direkt in den Halbfinal ein.",
+   "zahl": "15:10",
+   "zahl_lab": "Tigers – Ilves, 28.12.",
+   "quelle": "watson",
+   "bild": "media/news/2026-12-27_1.jpg",
+   "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
   },
   {
    "kat": "Skispringen",
-   "titel": "Vierschanzentournee steht vor der Tür",
-   "text": "Fünf Schweizer Männer springen an der 75. Tournee. Sina Arnet ist bei der ersten Frauen-Tournee dabei.",
-   "zahl": "28.12.",
-   "zahl_lab": "Start Oberstdorf",
-   "quelle": "blue News / Keystone-SDA"
+   "titel": "Frauen springen erstmals an der Tournee",
+   "text": "In Oberstdorf startet heute die erste Vierschanzentournee der Frauen. Am Abend folgt die Qualifikation der Männer.",
+   "zahl": "15:15",
+   "zahl_lab": "Frauen Oberstdorf, 28.12.",
+   "quelle": "Südostschweiz / Sportradar"
+  },
+  {
+   "kat": "Tennis",
+   "titel": "Bencic eröffnet den United Cup",
+   "text": "Die Schweiz mit Belinda Bencic und Jérôme Kym startet am Neujahrstag in Perth gegen Titelverteidiger Polen. Gruppengegner ist auch Deutschland.",
+   "zahl": "1.1.",
+   "zahl_lab": "Polen – Schweiz, Perth",
+   "quelle": "United Cup"
   },
   {
    "kat": "Langlauf",
