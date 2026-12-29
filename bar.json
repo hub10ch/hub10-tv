@@ -1,40 +1,54 @@
 {
- "version": "2026-12-28-news",
- "stand": "Montag, 28. Dezember",
+ "version": "2026-12-29-news",
+ "stand": "Dienstag, 29. Dezember",
  "news": [
   {
    "kat": "Ski alpin",
-   "titel": "Bormio: Abfahrt heute",
-   "text": "Auf der Stelvio fuhr Alexis Monney im letzten Training die schnellste Zeit, wenn auch mit Torfehler. Am Dienstag folgt der Super-G.",
-   "zahl": "11:15",
+   "titel": "Odermatt siegt erstmals in Bormio",
+   "text": "Marco Odermatt gewinnt die Abfahrt auf der Stelvio vor dem Kanadier Cameron Alexander. Alexis Monney fährt als Dritter ebenfalls aufs Podest.",
+   "zahl": "1.",
    "zahl_lab": "Abfahrt Bormio, 28.12.",
-   "quelle": "SRF Sport"
+   "quelle": "nau.ch",
+   "bild": "media/news/2026-12-29_1.jpg",
+   "credit": "Foto: Dispe / Wikimedia Commons, CC0"
   },
   {
    "kat": "Eishockey",
-   "titel": "U20-Nati: Erster WM-Sieg",
-   "text": "In Edmonton dreht die Schweiz gegen Norwegen ein 1:2 und gewinnt dank Marc Bissig in der Verlängerung. Am Dienstag wartet Tschechien.",
-   "zahl": "3:2",
-   "zahl_lab": "Schweiz – Norwegen n.V.",
-   "quelle": "Blick"
+   "titel": "Tigers im Spengler-Cup-Halbfinal",
+   "text": "Die SCL Tigers schlagen Ilves Tampere in Davos 2:0 und holen den Gruppensieg. Goalie Luca Boltshauser bleibt ohne Gegentor.",
+   "zahl": "2:0",
+   "zahl_lab": "Tigers – Ilves",
+   "quelle": "watson",
+   "bild": "media/news/2026-12-27_1.jpg",
+   "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
+  },
+  {
+   "kat": "Ski alpin",
+   "titel": "Heute Super-G auf der Stelvio",
+   "text": "Nach dem Abfahrtssieg greift Odermatt in Bormio auch im Super-G an. Es ist das letzte Speedrennen der Männer in diesem Jahr.",
+   "zahl": "29.12.",
+   "zahl_lab": "Super-G Bormio",
+   "quelle": "Blick",
+   "bild": "media/news/2026-12-29_1.jpg",
+   "credit": "Foto: Dispe / Wikimedia Commons, CC0"
   },
   {
    "kat": "Eishockey",
-   "titel": "Tigers spielen um den Gruppensieg",
-   "text": "Die SCL Tigers treffen am Spengler Cup auf Ilves Tampere. Der Sieger zieht direkt in den Halbfinal ein.",
+   "titel": "HCD im Viertelfinal gegen Ilves",
+   "text": "Titelverteidiger Davos trifft am Spengler Cup heute auf Ilves Tampere. Der Sieger zieht in den Halbfinal ein.",
    "zahl": "15:10",
-   "zahl_lab": "Tigers – Ilves, 28.12.",
+   "zahl_lab": "Davos – Ilves, 29.12.",
    "quelle": "watson",
    "bild": "media/news/2026-12-27_1.jpg",
    "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
   },
   {
    "kat": "Skispringen",
-   "titel": "Frauen springen erstmals an der Tournee",
-   "text": "In Oberstdorf startet heute die erste Vierschanzentournee der Frauen. Am Abend folgt die Qualifikation der Männer.",
-   "zahl": "15:15",
-   "zahl_lab": "Frauen Oberstdorf, 28.12.",
-   "quelle": "Südostschweiz / Sportradar"
+   "titel": "Kvandal gewinnt Tournee-Premiere",
+   "text": "Beim ersten Frauenspringen der Vierschanzentournee siegt die Norwegerin Eirin Maria Kvandal in Oberstdorf vor Nika Prevc.",
+   "zahl": "1.",
+   "zahl_lab": "Kvandal, Oberstdorf",
+   "quelle": "ZDF"
   },
   {
    "kat": "Tennis",
