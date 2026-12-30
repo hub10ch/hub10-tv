@@ -1,54 +1,42 @@
 {
- "version": "2026-12-29-news",
- "stand": "Dienstag, 29. Dezember",
+ "version": "2026-12-30-news",
+ "stand": "Mittwoch, 30. Dezember",
  "news": [
   {
    "kat": "Ski alpin",
-   "titel": "Odermatt siegt erstmals in Bormio",
-   "text": "Marco Odermatt gewinnt die Abfahrt auf der Stelvio vor dem Kanadier Cameron Alexander. Alexis Monney fährt als Dritter ebenfalls aufs Podest.",
-   "zahl": "1.",
-   "zahl_lab": "Abfahrt Bormio, 28.12.",
+   "titel": "Drei Schweizer auf dem Super-G-Podest",
+   "text": "In Bormio fährt Stefan Rogentin hinter Raphael Haaser auf Rang 2. Marco Odermatt und der 23-jährige Lenz Hächler teilen sich zeitgleich Platz 3.",
+   "zahl": "2.",
+   "zahl_lab": "Rogentin, Super-G Bormio",
    "quelle": "nau.ch",
    "bild": "media/news/2026-12-29_1.jpg",
    "credit": "Foto: Dispe / Wikimedia Commons, CC0"
   },
   {
    "kat": "Eishockey",
-   "titel": "Tigers im Spengler-Cup-Halbfinal",
-   "text": "Die SCL Tigers schlagen Ilves Tampere in Davos 2:0 und holen den Gruppensieg. Goalie Luca Boltshauser bleibt ohne Gegentor.",
-   "zahl": "2:0",
-   "zahl_lab": "Tigers – Ilves",
-   "quelle": "watson",
-   "bild": "media/news/2026-12-27_1.jpg",
-   "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
-  },
-  {
-   "kat": "Ski alpin",
-   "titel": "Heute Super-G auf der Stelvio",
-   "text": "Nach dem Abfahrtssieg greift Odermatt in Bormio auch im Super-G an. Es ist das letzte Speedrennen der Männer in diesem Jahr.",
-   "zahl": "29.12.",
-   "zahl_lab": "Super-G Bormio",
-   "quelle": "Blick",
-   "bild": "media/news/2026-12-29_1.jpg",
-   "credit": "Foto: Dispe / Wikimedia Commons, CC0"
-  },
-  {
-   "kat": "Eishockey",
-   "titel": "HCD im Viertelfinal gegen Ilves",
-   "text": "Titelverteidiger Davos trifft am Spengler Cup heute auf Ilves Tampere. Der Sieger zieht in den Halbfinal ein.",
-   "zahl": "15:10",
-   "zahl_lab": "Davos – Ilves, 29.12.",
-   "quelle": "watson",
+   "titel": "Tigers heute im Spengler-Cup-Halbfinal",
+   "text": "Die SCL Tigers spielen in Davos um 20.15 Uhr gegen die US Collegiate Selects. Der Final findet an Silvester um 12.10 Uhr statt.",
+   "zahl": "20:15",
+   "zahl_lab": "Tigers – US Collegiate",
+   "quelle": "Spengler Cup",
    "bild": "media/news/2026-12-27_1.jpg",
    "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
   },
   {
    "kat": "Skispringen",
-   "titel": "Kvandal gewinnt Tournee-Premiere",
-   "text": "Beim ersten Frauenspringen der Vierschanzentournee siegt die Norwegerin Eirin Maria Kvandal in Oberstdorf vor Nika Prevc.",
-   "zahl": "1.",
-   "zahl_lab": "Kvandal, Oberstdorf",
-   "quelle": "ZDF"
+   "titel": "Deschwanden zum Tournee-Start Vierter",
+   "text": "Gregor Deschwanden springt beim Auftakt der Vierschanzentournee in Oberstdorf auf Rang 4. Den Sieg holt der Norweger Marius Lindvik.",
+   "zahl": "4.",
+   "zahl_lab": "Deschwanden, Oberstdorf",
+   "quelle": "SRF Sport"
+  },
+  {
+   "kat": "Ski alpin",
+   "titel": "Kasper mit 30 erstmals auf dem Podest",
+   "text": "Vanessa Kasper wird im Riesenslalom von Gosau Dritte hinter Zrinka Ljutic und Alice Robinson. Camille Rast klassiert sich auf Rang 5.",
+   "zahl": "3.",
+   "zahl_lab": "Kasper, Riesenslalom Gosau",
+   "quelle": "SRF Sport"
   },
   {
    "kat": "Tennis",
