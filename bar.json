@@ -1,41 +1,47 @@
 {
- "version": "2026-12-30-news",
- "stand": "Mittwoch, 30. Dezember",
+ "version": "2026-12-31-news",
+ "stand": "Donnerstag, 31. Dezember",
  "news": [
   {
-   "kat": "Ski alpin",
-   "titel": "Drei Schweizer auf dem Super-G-Podest",
-   "text": "In Bormio fährt Stefan Rogentin hinter Raphael Haaser auf Rang 2. Marco Odermatt und der 23-jährige Lenz Hächler teilen sich zeitgleich Platz 3.",
-   "zahl": "2.",
-   "zahl_lab": "Rogentin, Super-G Bormio",
-   "quelle": "nau.ch",
-   "bild": "media/news/2026-12-29_1.jpg",
-   "credit": "Foto: Dispe / Wikimedia Commons, CC0"
-  },
-  {
    "kat": "Eishockey",
-   "titel": "Tigers heute im Spengler-Cup-Halbfinal",
-   "text": "Die SCL Tigers spielen in Davos um 20.15 Uhr gegen die US Collegiate Selects. Der Final findet an Silvester um 12.10 Uhr statt.",
-   "zahl": "20:15",
-   "zahl_lab": "Tigers – US Collegiate",
-   "quelle": "Spengler Cup",
+   "titel": "Spengler-Cup-Final heute in Davos",
+   "text": "Frölunda Göteborg trifft im Final auf die US Collegiate Selects. Die SCL Tigers verpassten den Final nach einem 1:5 im Halbfinal gegen die College-Auswahl.",
+   "zahl": "12:10",
+   "zahl_lab": "Frölunda – US Collegiate",
+   "quelle": "watson / nau.ch",
    "bild": "media/news/2026-12-27_1.jpg",
    "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
   },
   {
-   "kat": "Skispringen",
-   "titel": "Deschwanden zum Tournee-Start Vierter",
-   "text": "Gregor Deschwanden springt beim Auftakt der Vierschanzentournee in Oberstdorf auf Rang 4. Den Sieg holt der Norweger Marius Lindvik.",
-   "zahl": "4.",
-   "zahl_lab": "Deschwanden, Oberstdorf",
+   "kat": "Langlauf",
+   "titel": "Tour de Ski: Weber führt Swiss-Team an",
+   "text": "Anja Weber, Neunte im Gesamtweltcup, ist die Schweizer Teamleaderin. Los geht es am Neujahrstag in Les Rousses mit dem klassischen Sprint.",
+   "zahl": "1.1.",
+   "zahl_lab": "Sprint Les Rousses, 14.05 Uhr",
    "quelle": "SRF Sport"
   },
   {
-   "kat": "Ski alpin",
-   "titel": "Kasper mit 30 erstmals auf dem Podest",
-   "text": "Vanessa Kasper wird im Riesenslalom von Gosau Dritte hinter Zrinka Ljutic und Alice Robinson. Camille Rast klassiert sich auf Rang 5.",
-   "zahl": "3.",
-   "zahl_lab": "Kasper, Riesenslalom Gosau",
+   "kat": "Skispringen",
+   "titel": "Neujahrsspringen in Garmisch",
+   "text": "Heute um 16.30 Uhr steigt die Qualifikation, morgen um 16.30 Uhr das zweite Tournee-Springen. Gregor Deschwanden war zum Auftakt in Oberstdorf Vierter.",
+   "zahl": "1.1.",
+   "zahl_lab": "Garmisch-Partenkirchen",
+   "quelle": "SRF Sport"
+  },
+  {
+   "kat": "Skispringen",
+   "titel": "Frauen erstmals an der Tournee",
+   "text": "Nach 74 Jahren springen auch die Frauen an der Vierschanzentournee. Engelbergerin Sina Arnet ist als einzige Schweizerin dabei.",
+   "zahl": "5.1.",
+   "zahl_lab": "Entscheidung Bischofshofen",
+   "quelle": "SRF / Keystone-SDA"
+  },
+  {
+   "kat": "Eishockey",
+   "titel": "Niederreiter bereitet Ausgleich vor",
+   "text": "Nashville holt in Tampa dank Nino Niederreiters Assist zum 4:4 kurz vor Schluss noch den Sieg im Penaltyschiessen. Nico Hischier trifft für die Devils zum 20. Mal.",
+   "zahl": "5:4",
+   "zahl_lab": "Tampa – Nashville n.P.",
    "quelle": "SRF Sport"
   },
   {
@@ -45,14 +51,6 @@
    "zahl": "1.1.",
    "zahl_lab": "Polen – Schweiz, Perth",
    "quelle": "United Cup"
-  },
-  {
-   "kat": "Langlauf",
-   "titel": "Tour de Ski erstmals in Frankreich",
-   "text": "Die Tour startet am Neujahrstag in Les Rousses, macht Halt in Oberstdorf und endet im Val di Fiemme mit dem Schlussanstieg.",
-   "zahl": "1.1.",
-   "zahl_lab": "Start Les Rousses",
-   "quelle": "FIS"
   }
  ],
  "danke": [
