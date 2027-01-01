@@ -1,82 +1,86 @@
 {
- "version": "2026-12-31-news",
- "stand": "Donnerstag, 31. Dezember",
- "news": [
-  {
-   "kat": "Eishockey",
-   "titel": "Spengler-Cup-Final heute in Davos",
-   "text": "Frölunda Göteborg trifft im Final auf die US Collegiate Selects. Die SCL Tigers verpassten den Final nach einem 1:5 im Halbfinal gegen die College-Auswahl.",
-   "zahl": "12:10",
-   "zahl_lab": "Frölunda – US Collegiate",
-   "quelle": "watson / nau.ch",
-   "bild": "media/news/2026-12-27_1.jpg",
-   "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
-  },
-  {
-   "kat": "Langlauf",
-   "titel": "Tour de Ski: Weber führt Swiss-Team an",
-   "text": "Anja Weber, Neunte im Gesamtweltcup, ist die Schweizer Teamleaderin. Los geht es am Neujahrstag in Les Rousses mit dem klassischen Sprint.",
-   "zahl": "1.1.",
-   "zahl_lab": "Sprint Les Rousses, 14.05 Uhr",
-   "quelle": "SRF Sport"
-  },
-  {
-   "kat": "Skispringen",
-   "titel": "Neujahrsspringen in Garmisch",
-   "text": "Heute um 16.30 Uhr steigt die Qualifikation, morgen um 16.30 Uhr das zweite Tournee-Springen. Gregor Deschwanden war zum Auftakt in Oberstdorf Vierter.",
-   "zahl": "1.1.",
-   "zahl_lab": "Garmisch-Partenkirchen",
-   "quelle": "SRF Sport"
-  },
-  {
-   "kat": "Skispringen",
-   "titel": "Frauen erstmals an der Tournee",
-   "text": "Nach 74 Jahren springen auch die Frauen an der Vierschanzentournee. Engelbergerin Sina Arnet ist als einzige Schweizerin dabei.",
-   "zahl": "5.1.",
-   "zahl_lab": "Entscheidung Bischofshofen",
-   "quelle": "SRF / Keystone-SDA"
-  },
-  {
-   "kat": "Eishockey",
-   "titel": "Niederreiter bereitet Ausgleich vor",
-   "text": "Nashville holt in Tampa dank Nino Niederreiters Assist zum 4:4 kurz vor Schluss noch den Sieg im Penaltyschiessen. Nico Hischier trifft für die Devils zum 20. Mal.",
-   "zahl": "5:4",
-   "zahl_lab": "Tampa – Nashville n.P.",
-   "quelle": "SRF Sport"
-  },
-  {
-   "kat": "Tennis",
-   "titel": "Bencic eröffnet den United Cup",
-   "text": "Die Schweiz mit Belinda Bencic und Jérôme Kym startet am Neujahrstag in Perth gegen Titelverteidiger Polen. Gruppengegner ist auch Deutschland.",
-   "zahl": "1.1.",
-   "zahl_lab": "Polen – Schweiz, Perth",
-   "quelle": "United Cup"
-  }
- ],
- "danke": [
-  {
-   "gross": "Danke, dass du da bist.",
-   "klein": "Ohne euch wäre das HUB10 nur eine Halle.",
-   "bild": "media/danke/community.jpg"
-  },
-  {
-   "gross": "Jedes Training zählt.",
-   "klein": "Danke für eure Energie – jeden Tag.",
-   "bild": "media/danke/halle.jpg"
-  },
-  {
-   "gross": "Stark zusammen.",
-   "klein": "Danke an unsere Members für diese Community.",
-   "bild": "media/danke/quivelda.jpg"
-  }
- ],
- "eigene": [
-  {
-   "src": "media/intro.mp4",
-   "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
-   "type": "video",
-   "dur": 29,
-   "name": "HUB10 Intro"
-  }
- ]
+  "version": "2027-01-01-news",
+  "stand": "Freitag, 1. Januar",
+  "news": [
+    {
+      "kat": "Eishockey",
+      "titel": "US-College-Team holt den Spengler Cup",
+      "text": "Die US Collegiate Selects lagen im Final viermal zurück und schlugen Frölunda trotzdem 5:4. Ein Jahr nach der Finalniederlage gegen Davos ist der Pokal nun ihrer.",
+      "zahl": "5:4",
+      "zahl_lab": "US Collegiate – Frölunda",
+      "quelle": "SRF Sport",
+      "bild": "media/news/2026-12-27_1.jpg",
+      "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
+    },
+    {
+      "kat": "Skispringen",
+      "titel": "Neujahrsspringen heute in Garmisch",
+      "text": "Gregor Deschwanden zeigte in der Qualifikation als 19. die beste Schweizer Leistung. Im K.-o.-Duell trifft er um 16.30 Uhr auf Olympiasieger Philipp Raimund.",
+      "zahl": "16.30",
+      "zahl_lab": "Garmisch, 1. Durchgang",
+      "quelle": "SRF Sport",
+      "bild": "media/news/2027-01-01_1.jpg",
+      "credit": "Foto: Flocci Nivis / Wikimedia Commons, CC BY 4.0"
+    },
+    {
+      "kat": "Langlauf",
+      "titel": "Tour de Ski startet in Les Rousses",
+      "text": "Heute um 14.05 Uhr fällt mit dem klassischen Sprint der Startschuss. Die Tour hat neu acht Etappen in drei Ländern, Anja Weber führt das Swiss-Team an.",
+      "zahl": "14.05",
+      "zahl_lab": "Sprint klassisch",
+      "quelle": "SRF Sport",
+      "bild": "media/news/2027-01-01_2.jpg",
+      "credit": "Foto: Alexey M. / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "kat": "Tennis",
+      "titel": "United Cup: Schweiz gegen Polen",
+      "text": "Belinda Bencic eröffnet heute in Perth gegen Maja Chwalińska, danach spielt Jérôme Kym gegen Hubert Hurkacz. Am 3. Januar wartet Deutschland.",
+      "zahl": "1.1.",
+      "zahl_lab": "Polen – Schweiz, Perth",
+      "quelle": "SRF Sport / United Cup"
+    },
+    {
+      "kat": "Eishockey",
+      "titel": "U20-Nati steht im WM-Viertelfinal",
+      "text": "Die Schweizer Junioren hatten das Ticket für die K.-o.-Runde schon vorher sicher. Im letzten Gruppenspiel gab es ein 1:4 gegen Tschechien.",
+      "zahl": "1:4",
+      "zahl_lab": "Schweiz – Tschechien",
+      "quelle": "SRF Sport"
+    },
+    {
+      "kat": "Skispringen",
+      "titel": "Arnet steigert sich in Garmisch",
+      "text": "Die Engelbergerin Sina Arnet sprang an der ersten Frauen-Tournee 121,5 m und wurde 23. Die Entscheidung fällt am 5. Januar in Bischofshofen.",
+      "zahl": "23.",
+      "zahl_lab": "Sina Arnet, Garmisch",
+      "quelle": "SRF Sport"
+    }
+  ],
+  "danke": [
+    {
+      "gross": "Danke, dass du da bist.",
+      "klein": "Ohne euch wäre das HUB10 nur eine Halle.",
+      "bild": "media/danke/community.jpg"
+    },
+    {
+      "gross": "Jedes Training zählt.",
+      "klein": "Danke für eure Energie – jeden Tag.",
+      "bild": "media/danke/halle.jpg"
+    },
+    {
+      "gross": "Stark zusammen.",
+      "klein": "Danke an unsere Members für diese Community.",
+      "bild": "media/danke/quivelda.jpg"
+    }
+  ],
+  "eigene": [
+    {
+      "src": "media/intro.mp4",
+      "hq": "https://dsbackend.s3.amazonaws.com/media/7b26e90777644481909e7a2ee1d9cecf/acf43ba74f314b9cab353ffeb5423ebc/1/1080p.mp4",
+      "type": "video",
+      "dur": 29,
+      "name": "HUB10 Intro"
+    }
+  ]
 }
