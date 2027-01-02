@@ -1,60 +1,58 @@
 {
-  "version": "2027-01-01-news",
-  "stand": "Freitag, 1. Januar",
+  "version": "2027-01-02-news",
+  "stand": "Samstag, 2. Januar",
   "news": [
     {
-      "kat": "Eishockey",
-      "titel": "US-College-Team holt den Spengler Cup",
-      "text": "Die US Collegiate Selects lagen im Final viermal zurück und schlugen Frölunda trotzdem 5:4. Ein Jahr nach der Finalniederlage gegen Davos ist der Pokal nun ihrer.",
-      "zahl": "5:4",
-      "zahl_lab": "US Collegiate – Frölunda",
-      "quelle": "SRF Sport",
-      "bild": "media/news/2026-12-27_1.jpg",
-      "credit": "Foto: Abercio / Wikimedia Commons, CC BY-SA 2.0 de"
-    },
-    {
       "kat": "Skispringen",
-      "titel": "Neujahrsspringen heute in Garmisch",
-      "text": "Gregor Deschwanden zeigte in der Qualifikation als 19. die beste Schweizer Leistung. Im K.-o.-Duell trifft er um 16.30 Uhr auf Olympiasieger Philipp Raimund.",
-      "zahl": "16.30",
-      "zahl_lab": "Garmisch, 1. Durchgang",
-      "quelle": "SRF Sport",
+      "titel": "Deschwanden gewinnt in Garmisch",
+      "text": "Gregor Deschwanden siegte am Neujahrsspringen, das wegen starkem Wind nach einem Durchgang endete. Als erst vierter Schweizer gewinnt er dort.",
+      "zahl": "1.",
+      "zahl_lab": "Neujahrsspringen",
+      "quelle": "Keystone-SDA",
       "bild": "media/news/2027-01-01_1.jpg",
       "credit": "Foto: Flocci Nivis / Wikimedia Commons, CC BY 4.0"
     },
     {
-      "kat": "Langlauf",
-      "titel": "Tour de Ski startet in Les Rousses",
-      "text": "Heute um 14.05 Uhr fällt mit dem klassischen Sprint der Startschuss. Die Tour hat neu acht Etappen in drei Ländern, Anja Weber führt das Swiss-Team an.",
-      "zahl": "14.05",
-      "zahl_lab": "Sprint klassisch",
-      "quelle": "SRF Sport",
-      "bild": "media/news/2027-01-01_2.jpg",
-      "credit": "Foto: Alexey M. / Wikimedia Commons, CC BY-SA 4.0"
-    },
-    {
-      "kat": "Tennis",
-      "titel": "United Cup: Schweiz gegen Polen",
-      "text": "Belinda Bencic eröffnet heute in Perth gegen Maja Chwalińska, danach spielt Jérôme Kym gegen Hubert Hurkacz. Am 3. Januar wartet Deutschland.",
-      "zahl": "1.1.",
-      "zahl_lab": "Polen – Schweiz, Perth",
-      "quelle": "SRF Sport / United Cup"
+      "kat": "Ski alpin",
+      "titel": "Riesenslalom heute in Kranjska Gora",
+      "text": "Die Männer starten um 10 Uhr in den ersten Lauf, der zweite folgt um 13 Uhr. Am Sonntag steht am gleichen Ort ein Slalom auf dem Programm.",
+      "zahl": "10.00",
+      "zahl_lab": "Riesenslalom Männer",
+      "quelle": "watson"
     },
     {
       "kat": "Eishockey",
-      "titel": "U20-Nati steht im WM-Viertelfinal",
-      "text": "Die Schweizer Junioren hatten das Ticket für die K.-o.-Runde schon vorher sicher. Im letzten Gruppenspiel gab es ein 1:4 gegen Tschechien.",
-      "zahl": "1:4",
-      "zahl_lab": "Schweiz – Tschechien",
+      "titel": "U20-Nati heute im WM-Viertelfinal",
+      "text": "Nach dem 7:3 gegen Lettland trifft die Schweiz in Red Deer (Kanada) auf Finnland. Gespielt wird am Samstagabend Schweizer Zeit.",
+      "zahl": "2.1.",
+      "zahl_lab": "Finnland – Schweiz",
+      "quelle": "SRF Sport"
+    },
+    {
+      "kat": "Tennis",
+      "titel": "United Cup: Schweiz schlägt Polen",
+      "text": "Nach Bencics Auftaktniederlage drehten Jérôme Kym gegen Hurkacz und das Mixed Bencic/Paul die Partie. Am Sonntag wartet Deutschland.",
+      "zahl": "2:1",
+      "zahl_lab": "Schweiz – Polen, Perth",
       "quelle": "SRF Sport"
     },
     {
       "kat": "Skispringen",
-      "titel": "Arnet steigert sich in Garmisch",
-      "text": "Die Engelbergerin Sina Arnet sprang an der ersten Frauen-Tournee 121,5 m und wurde 23. Die Entscheidung fällt am 5. Januar in Bischofshofen.",
-      "zahl": "23.",
-      "zahl_lab": "Sina Arnet, Garmisch",
-      "quelle": "SRF Sport"
+      "titel": "Tournee: Deschwanden neu Zweiter",
+      "text": "Nach zwei von vier Springen liegt er 26,1 Punkte hinter dem Norweger Marius Lindvik. Am Sonntag geht es am Bergisel in Innsbruck weiter.",
+      "zahl": "2.",
+      "zahl_lab": "Tournee-Gesamtwertung",
+      "quelle": "Keystone-SDA / berkutschi"
+    },
+    {
+      "kat": "Langlauf",
+      "titel": "Grond im Halbfinal von Les Rousses",
+      "text": "Zum Auftakt der Tour de Ski kam der Davoser Valerio Grond im klassischen Sprint bis in den Halbfinal. Den Sieg holte Johannes Kläbo.",
+      "zahl": "1/2",
+      "zahl_lab": "Valerio Grond, Sprint",
+      "quelle": "Blick",
+      "bild": "media/news/2027-01-01_2.jpg",
+      "credit": "Foto: Alexey M. / Wikimedia Commons, CC BY-SA 4.0"
     }
   ],
   "danke": [
